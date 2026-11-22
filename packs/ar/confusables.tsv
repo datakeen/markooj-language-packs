@@ -1,0 +1,107 @@
+# Common Arabic misspellings for Markooj: wrong -> right, whole words only. Columns are separated by Tabs. See README.md.
+wrong	right	why	example_wrong	example_right
+الى	إلى	إلى (to) is written with a hamza under the alif. الى without it is a common slip.	ذهبت الى الجامعة	ذهبت إلى الجامعة
+هذة	هذه	هذه (this, f.) ends in ه, not in ة.	قرأت هذة الدراسة	قرأت هذه الدراسة
+هاذا	هذا	هذا is written without an alif after ه, although a long a is heard.	هاذا كتاب جديد	هذا كتاب جديد
+هاذه	هذه	هذه is written without an alif after ه, although a long a is heard.	هاذه نتيجة مهمة	هذه نتيجة مهمة
+هاؤلاء	هؤلاء	هؤلاء is written without an alif after ه, although a long a is heard.	هاؤلاء الطلاب	هؤلاء الطلاب
+ذالك	ذلك	ذلك is written without an alif after ذ, although a long a is heard.	بعد ذالك بدأنا	بعد ذلك بدأنا
+لاكن	لكن	لكن is written without an alif after ل, although a long a is heard.	الفكرة جيدة لاكن صعبة	الفكرة جيدة لكن صعبة
+هاكذا	هكذا	هكذا is written without an alif after ه, although a long a is heard.	هاكذا انتهى البحث	هكذا انتهى البحث
+اللذي	الذي	الذي has one ل. (اللذان and اللذين, for two people, have two.)	الكتاب اللذي قرأته	الكتاب الذي قرأته
+اللتي	التي	التي has one ل. (اللتان and اللتين, for two, have two.)	الدراسة اللتي نشرت	الدراسة التي نشرت
+شئ	شيء	شيء (thing) is written with ي before the final hamza on the line: شيء.	كل شئ جاهز	كل شيء جاهز
+شيئ	شيء	At the end of شيء the hamza stands alone on the line (ء), not on a ي seat.	كل شيئ جاهز	كل شيء جاهز
+جزئ	جزء	After a letter with sukun, a final hamza stands alone on the line: جزء.	هذا جزئ من البحث	هذا جزء من البحث
+تفائل	تفاؤل	In تفاؤل the hamza carries a damma, so it sits on و.	نظرة تفائل	نظرة تفاؤل
+قرائة	قراءة	After a long ا the hamza before ة stands alone on the line: قراءة.	قرائة النص	قراءة النص
+برائة	براءة	After a long ا the hamza before ة stands alone on the line: براءة.	برائة اختراع	براءة اختراع
+رأيس	رئيس	In رئيس the hamza carries a kasra, so it sits on ئ.	رأيس القسم	رئيس القسم
+سوأل	سؤال	In سؤال the hamza comes after a damma, so it sits on و: سؤال.	هذا سوأل صعب	هذا سؤال صعب
+مسؤل	مسؤول	مسؤول has a long u: write the و after the hamza.	هو مسؤل عن المشروع	هو مسؤول عن المشروع
+موتمر	مؤتمر	مؤتمر has a hamza on its و.	شارك في موتمر دولي	شارك في مؤتمر دولي
+إستاذ	أستاذ	أستاذ starts with a hamza above the alif (أ), not below it.	إستاذ الرياضيات	أستاذ الرياضيات
+حتي	حتى	حتى ends with alif maqsura ى (no dots). حتي is not a word.	انتظرت حتي المساء	انتظرت حتى المساء
+متي	متى	متى ends with alif maqsura ى (no dots). متي is not a word.	متي يبدأ الدرس؟	متى يبدأ الدرس؟
+مستشفي	مستشفى	مستشفى ends with alif maqsura ى (no dots).	ذهب إلى مستشفي الملك	ذهب إلى مستشفى الملك
+موسي	موسى	The name موسى ends with alif maqsura ى (no dots).	قال موسي	قال موسى
+عيسي	عيسى	The name عيسى ends with alif maqsura ى (no dots).	قال عيسي	قال عيسى
+مصطفي	مصطفى	The name مصطفى ends with alif maqsura ى (no dots).	قال مصطفي	قال مصطفى
+الخ	إلخ	إلخ (etc.) is short for إلى آخره and keeps the hamza of إلى.	الكتب والمجلات الخ	الكتب والمجلات إلخ
+لاسيما	لا سيما	لا سيما (especially) is two words.	لاسيما في الصيف	لا سيما في الصيف
+إسم	اسم	اسم (name) starts with a connecting alif and takes no hamza.	كتب إسم الطالب	كتب اسم الطالب
+إبن	ابن	ابن (son) starts with a connecting alif and takes no hamza.	إبن خالد	ابن خالد
+إمرأة	امرأة	امرأة (woman) starts with a connecting alif and takes no hamza.	إمرأة عاملة	امرأة عاملة
+إثنان	اثنان	اثنان (two) starts with a connecting alif and takes no hamza.	حضر إثنان فقط	حضر اثنان فقط
+إثنين	اثنين	اثنين (two) starts with a connecting alif and takes no hamza.	بعد إثنين	بعد اثنين
+إثنا	اثنا	اثنا (two, in twelve) starts with a connecting alif and takes no hamza.	إثنا عشر طالبا	اثنا عشر طالبا
+إستخدام	استخدام	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	إستخدام الحاسوب	استخدام الحاسوب
+إختبار	اختبار	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	نتائج إختبار	نتائج اختبار
+إجتماع	اجتماع	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	حضر إجتماع القسم	حضر اجتماع القسم
+إجتماعي	اجتماعي	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	تواصل إجتماعي	تواصل اجتماعي
+إقتصاد	اقتصاد	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	علم إقتصاد	علم اقتصاد
+إقتصادي	اقتصادي	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	نمو إقتصادي	نمو اقتصادي
+إحتمال	احتمال	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	هناك إحتمال كبير	هناك احتمال كبير
+إنتشار	انتشار	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	سرعة إنتشار المرض	سرعة انتشار المرض
+إنتقال	انتقال	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	مرحلة إنتقال	مرحلة انتقال
+إنتخابات	انتخابات	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	نتائج إنتخابات	نتائج انتخابات
+إعتماد	اعتماد	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	تم إعتماد الخطة	تم اعتماد الخطة
+إهتمام	اهتمام	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	موضع إهتمام	موضع اهتمام
+إختلاف	اختلاف	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	سبب إختلاف النتائج	سبب اختلاف النتائج
+إستثمار	استثمار	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	فرص إستثمار	فرص استثمار
+إستعمال	استعمال	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	طريقة إستعمال	طريقة استعمال
+إستمرار	استمرار	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	مع إستمرار الدراسة	مع استمرار الدراسة
+إرتفاع	ارتفاع	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	سبب إرتفاع الأسعار	سبب ارتفاع الأسعار
+إنخفاض	انخفاض	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	سبب إنخفاض الحرارة	سبب انخفاض الحرارة
+إحترام	احترام	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	مع إحترام الرأي	مع احترام الرأي
+إتفاق	اتفاق	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	وقع إتفاق	وقع اتفاق
+إتصال	اتصال	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	وسائل إتصال	وسائل اتصال
+إكتشاف	اكتشاف	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	تاريخ إكتشاف النفط	تاريخ اكتشاف النفط
+إختيار	اختيار	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	سبب إختيار الموضوع	سبب اختيار الموضوع
+إمتحان	امتحان	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	نتيجة إمتحان	نتيجة امتحان
+إنتظار	انتظار	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	قائمة إنتظار	قائمة انتظار
+إستنتاج	استنتاج	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	يمكن إستنتاج	يمكن استنتاج
+إستبانة	استبانة	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	وزعت إستبانة	وزعت استبانة
+إنتهى	انتهى	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	إنتهى الدرس	انتهى الدرس
+إستطاع	استطاع	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	إستطاع الباحث	استطاع الباحث
+إستخدم	استخدم	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	إستخدم الباحث	استخدم الباحث
+أستخدام	استخدام	In this word the first alif is a hamzat wasl (a connecting alif) and takes no hamza. Verbal nouns of the patterns افتعال، انفعال and استفعال (such as استخدام، اختبار، اجتماع) start this way.	أستخدام الحاسوب	استخدام الحاسوب
+الجامعه	الجامعة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	في الجامعه	في الجامعة
+المدرسه	المدرسة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	في المدرسه	في المدرسة
+الدراسه	الدراسة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	نتائج الدراسه	نتائج الدراسة
+النتيجه	النتيجة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	كانت النتيجه جيدة	كانت النتيجة جيدة
+الطريقه	الطريقة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	هذه الطريقه أسرع	هذه الطريقة أسرع
+الحكومه	الحكومة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	قرار الحكومه	قرار الحكومة
+المملكه	المملكة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	في المملكه	في المملكة
+المنطقه	المنطقة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	سكان المنطقه	سكان المنطقة
+اللغه	اللغة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	قواعد اللغه	قواعد اللغة
+الصفحه	الصفحة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	في الصفحه الأولى	في الصفحة الأولى
+المرحله	المرحلة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	في المرحله الثانية	في المرحلة الثانية
+المشكله	المشكلة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	حل المشكله	حل المشكلة
+العربيه	العربية	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	اللغة العربيه	اللغة العربية
+السعوديه	السعودية	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	في السعوديه	في السعودية
+الحياه	الحياة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	جودة الحياه	جودة الحياة
+المدينه	المدينة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	وسط المدينه	وسط المدينة
+الكليه	الكلية	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	عميد الكليه	عميد الكلية
+العينه	العينة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	حجم العينه	حجم العينة
+الفرضيه	الفرضية	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	اختبار الفرضيه	اختبار الفرضية
+الدوله	الدولة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	ميزانية الدوله	ميزانية الدولة
+الدرجه	الدرجة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	حصل على الدرجه	حصل على الدرجة
+العلاقه	العلاقة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	طبيعة العلاقه	طبيعة العلاقة
+الخطه	الخطة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	تنفيذ الخطه	تنفيذ الخطة
+المقاله	المقالة	With ال in front, a word cannot end in the pronoun ه (his), so the last letter here is teh marbuta ة, written with two dots.	كاتب المقاله	كاتب المقالة
+انتاج	إنتاج	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	زيادة انتاج القمح	زيادة إنتاج القمح
+ادارة	إدارة	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	كلية ادارة الأعمال	كلية إدارة الأعمال
+اكثر	أكثر	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	هذا اكثر دقة	هذا أكثر دقة
+اقل	أقل	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	تكلفة اقل	تكلفة أقل
+افضل	أفضل	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	النتيجة افضل	النتيجة أفضل
+ايضا	أيضا	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	درسنا ايضا	درسنا أيضا
+اخرى	أخرى	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	مرة اخرى	مرة أخرى
+اسئلة	أسئلة	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	أجاب عن اسئلة	أجاب عن أسئلة
+اهمية	أهمية	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	تبرز اهمية الدراسة	تبرز أهمية الدراسة
+اهداف	أهداف	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	من اهداف الدراسة	من أهداف الدراسة
+اساسي	أساسي	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	شرط اساسي	شرط أساسي
+اسباب	أسباب	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	من اسباب المشكلة	من أسباب المشكلة
+اطار	إطار	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	في اطار المشروع	في إطار المشروع
+احصاء	إحصاء	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	علم احصاء	علم إحصاء
+اجابة	إجابة	In careful and formal writing this word keeps its hamza at the start. Dropping it is common in quick messages but counts as a spelling mistake in academic text.	كتب اجابة	كتب إجابة

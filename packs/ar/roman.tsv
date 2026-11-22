@@ -1,0 +1,76 @@
+# Roman letters to Arabic letters for Roman typing in Markooj. Columns are separated by Tabs. Most likely letters first, separated by |.
+roman	letters	note
+a	ا|َ|ع|أ	short a is usually not written (a fatha); a long a is ا
+aa	ا|آ|عا	long a
+b	ب	
+p	ب	Arabic has no p; loanwords use ب
+t	ت|ط|ة	ط is the heavy t
+th	ث|ذ	th as in thin is ث; th as in this is ذ
+j	ج	
+g	ج|ق|غ	many Saudis say g for ق; Egyptians say g for ج
+h	ه|ح|ة	ح is the strong h
+kh	خ	
+d	د|ض	ض is the heavy d
+dh	ذ|ض|ظ	
+r	ر	
+z	ز|ظ|ذ	South Asian readers often say z for ذ and ظ
+s	س|ص|ث	ص is the heavy s
+sh	ش	
+gh	غ	
+f	ف	
+v	ف	Arabic has no v; loanwords use ف
+q	ق	
+k	ك|ق	
+l	ل	
+m	م	
+n	ن	
+w	و	
+u	ُ|و	short u is usually not written (a damma); a long u is و
+uu	و	long u
+oo	و	long u
+o	ُ|و	Arabic has no o; it is read as u
+y	ي	
+i	ِ|ي|إ	short i is usually not written (a kasra); a long i is ي
+ii	ي	long i
+ee	ي	long i
+e	ِ|ي|ة|ع	Arabic has no e; it is read as i or as the end of ة
+ah	ة|ه|اه	a word ending in ah usually ends in ة
+at	ة|ات	ة before another word, or the plural ending ات
+ai	ي|اي	as in bayt
+ay	ي|اي	as in bayt
+aw	و|او	as in yawm
+au	و|او	as in yawm
+ou	و	
+al	ال	the article
+el	ال	the article, as often spelled
+ch	ش|تش	Arabic has no ch sound; loanwords use تش or ش
+c	ك|س	
+x	كس	
+an	ً|ان	tanween: the -an ending (أيضًا)
+un	ٌ|ون	tanween: the -un ending
+in	ٍ|ين	tanween: the -in ending
+'	ء|ع	a break in the word: hamza or ayn
+2	ء|أ|إ|ئ|ؤ	chat spelling (Arabizi) for hamza
+3	ع	chat spelling (Arabizi) for ع
+3'	غ	chat spelling (Arabizi) for غ
+5	خ	chat spelling (Arabizi) for خ
+6	ط	chat spelling (Arabizi) for ط
+6'	ظ	chat spelling (Arabizi) for ظ
+7	ح	chat spelling (Arabizi) for ح
+8	ق|غ	chat spelling (Arabizi): ق in the Gulf, غ elsewhere
+9	ص	chat spelling (Arabizi) for ص
+bb	بّ	a doubled letter is one letter with shadda
+dd	دّ|ضّ	a doubled letter is one letter with shadda
+ff	فّ	a doubled letter is one letter with shadda
+jj	جّ	a doubled letter is one letter with shadda
+kk	كّ|قّ	a doubled letter is one letter with shadda
+ll	لّ	a doubled letter is one letter with shadda
+mm	مّ	a doubled letter is one letter with shadda
+nn	نّ	a doubled letter is one letter with shadda
+qq	قّ	a doubled letter is one letter with shadda
+rr	رّ	a doubled letter is one letter with shadda
+ss	سّ|صّ|ثّ	a doubled letter is one letter with shadda
+tt	تّ|طّ|ةّ	a doubled letter is one letter with shadda
+ww	وّ	a doubled letter is one letter with shadda
+yy	يّ	a doubled letter is one letter with shadda
+zz	زّ|ظّ|ذّ	a doubled letter is one letter with shadda

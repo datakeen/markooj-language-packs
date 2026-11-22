@@ -1,0 +1,24 @@
+{
+  "code": "pnb",
+  "name": "Punjabi (Shahmukhi)",
+  "nativeName": "پنجابی",
+  "region": "Pakistan (Shahmukhi script, Lahore standard)",
+  "dir": "rtl",
+  "version": "2.0.0",
+  "font": {
+    "family": "Noto Nastaliq Urdu",
+    "bundled": true,
+    "lineHeight": 2.15
+  },
+  "digits": "urdu",
+  "spelling": {
+    "mode": "near-miss"
+  },
+  "clitics": {
+    "prefix": [],
+    "suffix": []
+  },
+  "license": "CC-BY-SA-4.0",
+  "note": "Starter word list, rules, common misspellings and style hints written from scratch for Markooj. Every entry is a draft (status seed) until a native speaker checks it. Words with the retroflex ݨ are listed in that form; the same word written with ن is an accepted variant, not an error.",
+  "maintainers": []
+}

@@ -1,0 +1,74 @@
+name: Suggest a word or a fix
+description: A missing word, a wrong spelling, a wrong suggestion, or better aarab. No coding needed.
+title: "[Word] "
+labels: ["word"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. Fill in what you know; empty boxes are fine.
+        One word (or one fix) per suggestion is easiest to review.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Urdu (اردو)
+        - Arabic (العربية)
+        - Punjabi, Shahmukhi (پنجابی)
+        - Persian (فارسی)
+        - Another language
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this about?
+      options:
+        - A missing word
+        - A word that is spelled wrong in the list
+        - Markooj underlines a correct word
+        - Markooj suggests a wrong fix
+        - Aarab (zabar, zer, pesh, shadd, jazm)
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: word
+    attributes:
+      label: The word as you see it
+      description: Copy it from your document if you can.
+      placeholder: "مثلاً: ذیادہ"
+  - type: input
+    id: correct
+    attributes:
+      label: Correct spelling
+      placeholder: "زیادہ"
+  - type: input
+    id: aarab
+    attributes:
+      label: With aarab (optional)
+      description: The same word with zabar, zer, pesh, shadd or jazm.
+      placeholder: "زِیادہ"
+  - type: input
+    id: roman
+    attributes:
+      label: Roman spelling (optional)
+      description: How people type it in Roman letters. Several are fine, separated by |
+      placeholder: "ziyada | zyada"
+  - type: input
+    id: meaning
+    attributes:
+      label: Meaning in English (optional)
+      placeholder: "more, a lot"
+  - type: textarea
+    id: example
+    attributes:
+      label: Example sentence or source (optional)
+      description: A sentence that uses the word, or a dictionary that shows it.
+  - type: checkboxes
+    id: native
+    attributes:
+      label: About you
+      options:
+        - label: I speak or write this language every day.

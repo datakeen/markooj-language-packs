@@ -1,0 +1,9 @@
+# Persian writing rules for Markooj. One rule per row; columns are separated by Tabs. See docs/FORMAT.md.
+# In find, replace, wrong and right, \u200C stands for the half space (zero-width non-joiner).
+id	category	type	find	replace	message	why	wrong	right	safe
+farsi-yeh	correctness	text	ي	ی	Use the Persian letter ی	Persian writes yeh as ی (U+06CC). The Arabic ي (U+064A) looks almost the same but breaks search, sorting and spelling.	علي	علی	yes
+keheh	correctness	text	ك	ک	Use the Persian letter ک	Persian writes kaf as ک (U+06A9). The Arabic ك (U+0643) breaks search and spelling.	كتاب	کتاب	yes
+arabic-comma	punctuation	regex	([\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF])[ \t]*,(?=[ \t]|$)	$1،	Use the Persian comma ،	After a word in Arabic script, the comma is ، (U+060C). The Latin comma looks wrong and may sit on the wrong side.	کتاب, دفتر	کتاب، دفتر	yes
+arabic-question-mark	punctuation	regex	([\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF])[ \t]*\?	$1؟	Use the Persian question mark ؟	Questions in Arabic script end with ؟ (U+061F), which is the mirror image of ?.	حالت چطور است?	حالت چطور است؟	yes
+arabic-semicolon	punctuation	regex	([\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF])[ \t]*;	$1؛	Use the Persian semicolon ؛	In Arabic script the semicolon is ؛ (U+061B).	اول; دوم	اول؛ دوم	yes
+persian-mi-half-space	correctness	regex	(^|[\s])(ن?می) (?=[\u0600-\u06FF])	$1$2\u200C	Join می to the verb with a half space	In Persian, the prefix می is joined to the verb with a zero-width non-joiner (half space, U+200C), not a space.	می روم	می\u200Cروم	yes

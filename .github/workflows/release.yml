@@ -1,0 +1,74 @@
+# Publishes the language packs: builds every pack and uploads the zips and index.json to the GitHub release
+# with the tag "packs". Markooj downloads them from
+#   https://github.com/datakeen/markooj-language-packs/releases/download/packs/index.json
+# The release is created when it does not exist yet, files with the same name are replaced, and the release is
+# never marked "Latest" (Markooj's own installers live in the datakeen/markooj repository).
+name: Publish packs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packs/**'
+      - 'tools/**'
+      - 'licenses/**'
+      - 'package.json'
+      - 'package-lock.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-packs
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Keep downloaded word lists between runs
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: sources-${{ hashFiles('packs/*/pack.json') }}
+          restore-keys: sources-
+
+      - name: Check and test
+        run: |
+          npm run check
+          npm test
+
+      - name: Build the packs
+        run: npm run build
+
+      - name: Publish to the "packs" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if ! gh release view packs >/dev/null 2>&1; then
+            gh release create packs \
+              --title "Language packs" \
+              --notes "Language packs for Markooj. Markooj installs them from File > Options > Language. Each zip is listed in index.json with its size and SHA-256. Built automatically from the packs folder." \
+              --target "${GITHUB_SHA}" \
+              --latest=false
+          fi
+          # zips first, then index.json, so the list never points to a file that is not there yet
+          gh release upload packs dist/*.zip --clobber
+          gh release upload packs dist/index.json --clobber
+          gh release edit packs --latest=false
+          echo "Published:" && ls -l dist

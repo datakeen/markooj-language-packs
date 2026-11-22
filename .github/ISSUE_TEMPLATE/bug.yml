@@ -1,0 +1,50 @@
+name: Something does not work
+description: A pack does not install, a build fails, or a check gives a confusing message.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry about the trouble. A few details help us find it quickly.
+        For a missing or wrong word, the "Suggest a word or a fix" form is easier.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Installing a pack in Markooj
+        - Spelling or writing suggestions in Markooj
+        - The automatic check on GitHub (a red cross on my change)
+        - Building the packs on my computer
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Urdu
+        - Arabic
+        - Punjabi (Shahmukhi)
+        - Persian
+        - All or none
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw. Copy any message word for word.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Markooj version (Help > About) and pack version (File > Options > Language), if you know them.
+      placeholder: "Markooj 1.1.0, Urdu pack 2.1.0"
+  - type: input
+    id: system
+    attributes:
+      label: Computer
+      placeholder: "Windows 11, macOS 15, Ubuntu 24.04 …"

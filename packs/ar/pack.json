@@ -1,0 +1,24 @@
+{
+  "code": "ar",
+  "name": "Arabic",
+  "nativeName": "العربية",
+  "region": "Saudi Arabia (Modern Standard Arabic)",
+  "dir": "rtl",
+  "version": "2.0.0",
+  "font": {
+    "family": "Noto Naskh Arabic",
+    "bundled": true,
+    "lineHeight": 1.85
+  },
+  "digits": "arabic",
+  "spelling": {
+    "mode": "near-miss"
+  },
+  "clitics": {
+    "prefix": ["و", "ف", "ب", "ل", "ك", "س", "ال", "وال", "بال", "فال", "كال", "لل", "ولل", "فلل", "وب", "ول", "وك", "فب", "فل", "وس", "فس"],
+    "suffix": ["ه", "ها", "هم", "هما", "هن", "ك", "كم", "كن", "كما", "ي", "نا", "ني", "ا", "وا", "وه", "وها", "وهم", "ونا", "ون", "ين", "ان", "ات", "تم"]
+  },
+  "license": "CC-BY-SA-4.0",
+  "note": "Starter word list, rules, common misspellings and style hints written from scratch for Markooj. Every entry is a draft (status seed) until a native speaker checks it.",
+  "maintainers": []
+}

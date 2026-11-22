@@ -1,0 +1,2455 @@
+word	aarab	roman	freq	pos	meaning	status	note
+میں		main|mein|mai	5	pron	I	seed	also postposition: in (same spelling; no marks needed)
+ہم	ہَم	hum|ham	5	pron	we	seed	
+تم	تُم	tum	5	pron	you (familiar)	seed	
+آپ		aap|ap	5	pron	you (polite); oneself	seed	
+تو		tu|to	5	pron	you (intimate); then, so (particle)	seed	تُو = you, تو = then (most common)
+وہ		woh|wo|vo|voh|wuh	5	pron	he, she, it, that, they	seed	
+یہ		yeh|ye|yah|yih	5	pron	this, he, she, it, they	seed	
+اس		us|is|iss	5	pron	that, this (oblique singular)	seed	اُس = that, اِس = this
+ان		un|in	5	pron	those, these, them (oblique plural)	seed	اُن = those, اِن = these
+انہوں		unhon|inhon|unhoon	4	pron	they (with نے)	seed	also written انھوں
+انھوں		unhon|inhon	3	pron	they (with نے)	seed	also written انہوں
+انہیں		unhen|inhen|unhein|inhain	4	pron	them, to them	seed	also written انھیں
+انھیں		unhen|inhen	3	pron	them, to them	seed	also written انہیں
+اسے		use|ise|usay|isay	4	pron	him, her, it (to him/her)	seed	اُسے = to that one, اِسے = to this one
+اسی		usi|isi|assi|assee	4	pron|num	that very, this very; eighty	seed	اُسی / اِسی
+انہی		unhi|inhi	3	pron	those very	seed	also written انھی
+یہی		yahi|yehi	4	pron	this very	seed	
+وہی		wohi|wahi|vohi	4	pron	that very, the same	seed	
+مجھ	مُجھ	mujh	4	pron	me (oblique, before سے، پر، میں)	seed	
+مجھے	مُجھے	mujhe|mujhay	5	pron	me, to me	seed	
+ہمیں		hamen|hamein|humein|hamain	4	pron	us, to us	seed	
+تمہیں		tumhen|tumhein	4	pron	you, to you	seed	also written تمھیں
+تمھیں		tumhen	2	pron	you, to you	seed	also written تمہیں
+تجھ	تُجھ	tujh	3	pron	you (intimate, oblique)	seed	
+تجھے	تُجھے	tujhe	3	pron	you (intimate), to you	seed	
+میرا		mera	5	pron	my (m sg)	seed	
+میری		meri	5	pron	my (f)	seed	
+میرے		mere|meray	5	pron	my (m pl, oblique)	seed	
+ہمارا		hamara	5	pron	our (m sg)	seed	
+ہماری		hamari	5	pron	our (f)	seed	
+ہمارے		hamare|hamaray	5	pron	our (m pl, oblique)	seed	
+تمہارا		tumhara	4	pron	your (m sg)	seed	also written تمھارا
+تمہاری		tumhari	4	pron	your (f)	seed	also written تمھاری
+تمہارے		tumhare|tumharay	4	pron	your (m pl, oblique)	seed	also written تمھارے
+تمھارا		tumhara	2	pron	your (m sg)	seed	also written تمہارا
+تمھاری		tumhari	2	pron	your (f)	seed	also written تمہاری
+تمھارے		tumhare	2	pron	your (m pl, oblique)	seed	also written تمہارے
+تیرا		tera	3	pron	your (intimate, m sg)	seed	
+تیری		teri	3	pron	your (intimate, f)	seed	
+تیرے		tere|teray	3	pron	your (intimate, m pl, oblique)	seed	
+اپنا		apna	5	pron|verb	one's own (m sg); adopt (stem: with کر، سکنا، چکنا)	seed	
+اپنی		apni	5	pron	one's own (f)	seed	
+اپنے		apne|apnay	5	pron	one's own (m pl, oblique)	seed	
+آپس		aapas|apas	3	pron	one another (آپس میں)	seed	
+خود		khud	5	pron	self, oneself	seed	
+کون		kaun|kon	5	pron	who	seed	
+کس		kis	5	pron	whom, which (oblique)	seed	
+کسے		kise|kisay	3	pron	whom, to whom	seed	
+کیا		kya|kia|kiya	5	pron|verb	what; question word; did (past of کرنا, m sg)	seed	
+کچھ		kuch|kuchh	5	pron	some, something	seed	
+کوئی		koi	5	pron	someone, any	seed	
+کسی		kisi	5	pron	someone, any (oblique)	seed	
+سب		sab	5	pron	all, everyone	seed	
+ہر		har	5	pron	every, each	seed	
+جو		jo	5	pron	who, which, that (relative)	seed	
+جس		jis	5	pron	whom, which (relative, oblique)	seed	
+جن		jin	4	pron	whom, which (relative, oblique plural); jinn	seed	
+جنہوں		jinhon	3	pron	who (relative, with نے)	seed	also written جنھوں
+جنہیں		jinhen	3	pron	whom, to whom (relative plural)	seed	also written جنھیں
+جسے		jise|jisay	3	pron	whom, to whom (relative)	seed	
+ایسا		aisa|esa	5	pron	such, like this (m sg)	seed	
+ایسی		aisi|esi	5	pron	such, like this (f)	seed	
+ایسے		aise|aisay|esay	5	pron	such (m pl, oblique); in this way	seed	
+ویسا		waisa|vaisa	3	pron	like that (m sg)	seed	
+ویسی		waisi|vaisi	3	pron	like that (f)	seed	
+ویسے		waise|vaise|waisay	4	pron	like that; by the way	seed	
+جیسا		jaisa	4	pron	as, like (m sg)	seed	
+جیسی		jaisi	4	pron	as, like (f)	seed	
+جیسے		jaise|jaisay|jese	5	pron	as, like, such as	seed	
+کیسا		kaisa|kesa	4	pron	how, what kind (m sg)	seed	
+کیسی		kaisi|kesi	4	pron	how, what kind (f)	seed	
+کیسے		kaise|kaisay|kese	5	pron	how	seed	
+اتنا		itna	4	pron	this much, so much (m sg)	seed	
+اتنی		itni	4	pron	this much (f)	seed	
+اتنے		itne|itnay	4	pron	this many (m pl, oblique)	seed	
+جتنا		jitna	3	pron	as much as (m sg)	seed	
+جتنی		jitni	3	pron	as much as (f)	seed	
+جتنے		jitne|jitnay	3	pron	as many as	seed	
+کتنا		kitna	4	pron	how much (m sg)	seed	
+کتنی		kitni	4	pron	how much (f)	seed	
+کتنے		kitne|kitnay	4	pron	how many	seed	
+دونوں		donon|dono	4	pron	both	seed	
+تینوں		teenon|tino	3	pron	all three	seed	
+سبھی		sabhi	3	pron	all, everyone	seed	
+چند	چَند	chand	4	pron	a few, some	seed	
+کئی		kai	4	pron	several, many	seed	
+متعدد	مُتَعَدِّد	mutaddid	3	pron	numerous, several	seed	
+بعض	بَعْض	baaz|baz	4	pron	some, certain	seed	
+کا		ka	5	postp	of ('s) (m sg)	seed	
+کی		ki	5	postp|verb	of ('s) (f); did (past of کرنا, f)	seed	
+کے		ke|kay	5	postp	of ('s) (m pl, oblique)	seed	
+کو		ko	5	postp	to, for (object marker)	seed	
+سے		se|say	5	postp	from, with, by, than	seed	
+نے		ne|nay	5	postp	ergative marker (with past transitive verbs)	seed	
+پر		par|per|pe	5	postp	on, at; but (conj)	seed	
+پہ		pe|peh	3	postp	on (informal form of پر)	seed	
+تک		tak	5	postp	until, up to	seed	
+لیے		liye|liay|lie	5	postp|verb	for (کے لیے); took (past, m pl)	seed	also written لئے
+لئے		liye|liay|lie	4	postp|verb	for (کے لئے); took (past, m pl)	seed	variant spelling of لیے
+ساتھ		sath|saath	5	postp	with, together	seed	
+بغیر	بَغَیر	baghair|bagair|bagher	4	postp	without	seed	
+بارے		baare|bare|baray	5	postp	about (کے بارے میں)	seed	
+بعد	بَعْد	baad|bad	5	postp	after	seed	
+پہلے		pehle|pehlay|pahle	5	postp	before, earlier	seed	
+اندر		andar	4	postp	inside	seed	
+باہر		bahar|baahar	4	postp	outside	seed	
+اوپر		upar|oopar	4	postp	above, up	seed	
+نیچے		neeche|niche|neechay	4	postp	below, down	seed	
+پاس		paas|pas	5	postp	near, with (in one's possession)	seed	
+قریب	قَرِیب	qareeb|kareeb|qarib	4	postp	near; about	seed	
+دور	دَور	door|dur|daur|dor	4	postp|noun-m	far; era, period, round	seed	دُور (door) = far
+سامنے		samne|saamne|samnay	4	postp	in front of	seed	
+پیچھے		peeche|pichhe|peechay	4	postp	behind	seed	
+طرف	طَرَف	taraf	5	postp	side, direction (کی طرف = toward)	seed	
+ذریعے		zariye|zariay|zarie	4	postp	by means of (کے ذریعے)	seed	
+خلاف	خِلاف	khilaf|khilaaf	4	postp	against	seed	
+مطابق	مُطابِق	mutabiq	4	postp	according to	seed	
+علاوہ	عِلاوہ	ilawa|alawa|ilaawa	5	postp	besides, apart from	seed	
+دوران		dauran|doran	4	postp	during	seed	
+درمیان		darmiyan|darmian	4	postp	between, among	seed	
+بجائے		bajaye|bajae	3	postp	instead of	seed	
+سمیت		samet	3	postp	including, together with	seed	
+تحت	تَحْت	taht|tehat	4	postp	under (کے تحت)	seed	
+بابت		babat	2	postp	regarding	seed	
+مقابلے		muqable|muqablay|muqabley	3	postp	compared to (کے مقابلے میں)	seed	
+مانند		manind	2	postp	like, similar to	seed	
+جانب		janib	3	postp	side, toward	seed	
+باعث		bais|baais	3	postp	because of (کے باعث)	seed	
+خاطر		khatir	3	postp	for the sake of	seed	
+بیچ		beech|bich|bech	3	postp|verb	middle, between; sell (stem: with کر، سکنا، چکنا)	seed	
+سوا		siwa|siva|sawa|sava	3	postp|num	except; one and a quarter, plus a quarter	seed	
+تلے		tale|talay	2	postp	under	seed	
+بمقابلہ		bamuqabla	2	postp	versus	seed	
+بذریعہ		bazariya	2	postp	by way of, via	seed	
+بشمول		bashmool	2	postp	including	seed	
+برعکس		baraks|bar aks	3	postp	contrary to, unlike	seed	
+اور		aur|or	5	conj	and	seed	
+یا		ya	5	conj	or	seed	
+لیکن		lekin	5	conj	but	seed	
+مگر	مَگَر	magar	4	conj	but	seed	
+بلکہ		balke|balkay|balki	4	conj	but rather	seed	
+کہ		ke|keh|kay|ki|kah	5	conj	that (conjunction)	seed	the stem of کہنا (say) is written کہہ
+کیونکہ		kyunke|kyunki|kyonke	5	conj	because	seed	also written کیوں کہ
+چونکہ		chunke|chunki	3	conj	since, because	seed	also written چوں کہ
+اگر	اَگَر	agar	5	conj	if	seed	
+اگرچہ		agarche|agarcha	3	conj	although	seed	
+جب		jab	5	conj	when	seed	
+تب		tab	3	conj	then	seed	
+جبکہ		jabke|jabki	4	conj	whereas, while	seed	also written جب کہ
+تاکہ		taake|taki|takay	4	conj	so that	seed	also written تا کہ
+لہذا	لِہٰذا	lehaza|lihaza	4	conj	therefore	seed	often written لہٰذا with the standing alif mark
+ورنہ		warna|varna	4	conj	otherwise	seed	
+نیز		neez	3	conj	also, moreover	seed	
+یعنی		yani|yaani	4	conj	that is, i.e.	seed	
+حالانکہ		halanke|halanki	3	conj	although, even though	seed	also written حالاں کہ
+چاہے		chahe|chahay|chaahe|chaahay	5	conj|verb	whether, even if; want (past m pl; subjunctive sg)	seed	
+خواہ		khwah	3	conj	whether	seed	
+البتہ		albatta	3	conj	however	seed	
+بہرحال		beharhaal|baharhal|beharhal	3	conj	anyway, in any case	seed	
+تاہم		taham	4	conj	however, nevertheless	seed	
+چنانچہ		chunanche|chunancha	3	conj	accordingly, so	seed	
+پس		pas	2	conj	so, therefore	seed	
+و		o|wa	4	conj	and (in pairs: اعداد و شمار، تحقیق و ترقی)	seed	
+جوں		jun|joon	2	conj	as (جوں ہی = as soon as)	seed	
+نہیں		nahi|nahin|nai|nahee|nahein	5	part	no, not	seed	
+نہ		na	5	part	not, nor	seed	
+مت		mat	4	part	don't (with commands)	seed	
+بھی		bhi|bhee	5	part	also, too, even	seed	
+ہی		hi	5	part	only, just (emphatic)	seed	
+جی		ji|jee	4	part	yes; respectful particle	seed	
+ہاں		haan|han	4	part	yes	seed	
+کاش		kaash|kash	2	part	if only	seed	
+بس		bas	4	part	enough, just, only; bus	seed	
+فقط	فَقَط	faqat	2	part	only	seed	
+ذرا		zara	4	part	a little, just	seed	
+گا		ga	5	part	will (future, m sg, as in ہو گا)	seed	
+گی		gi	5	part	will (future, f, as in ہو گی)	seed	
+گے		ge|gay	5	part	will (future, m pl, as in ہوں گے)	seed	
+فی		fi|fee	3	part	per, in (فی صد، فی الحال)	seed	
+از		az	3	part	from (Persian; کم از کم)	seed	
+بلا		bila|bula	2	part|verb	without (بلا شبہ، بلا وجہ); call, invite (stem: with کر، سکنا، چکنا)	seed	
+بے		be	4	part	without, -less (بے شک، بے کار)	seed	
+غیر	غَیر	ghair|gair	4	part	non-, un-, other (غیر ملکی، غیر سرکاری)	seed	
+نا		na	3	part	un-, not (prefix word: نا ممکن)	seed	
+وغیرہ		waghaira|wagaira|waghera	4	part	etc., and so on	seed	
+واہ		wah|waah	3	part	bravo (interjection); Wah (town)	seed	
+یہاں		yahan|yahaan|yehan	5	adv	here	seed	
+وہاں		wahan|wahaan|vahan	5	adv	there	seed	
+کہاں		kahan|kahaan	5	adv	where	seed	
+جہاں		jahan|jahaan	4	adv	where (relative)	seed	
+ادھر		idhar|udhar	4	adv	here, this way / there, that way	seed	اِدھر = here, اُدھر = there
+کدھر		kidhar	3	adv	where, which way	seed	
+جدھر		jidhar	2	adv	wherever	seed	
+اب		ab	5	adv	now	seed	
+ابھی		abhi	5	adv	right now, just now, still	seed	
+کب		kab	5	adv	when	seed	
+کبھی		kabhi	5	adv	sometimes, ever	seed	
+ہمیشہ	ہَمیشہ	hamesha	5	adv	always	seed	
+اکثر	اَکْثَر	aksar	4	adv	often, mostly	seed	
+عموما	عُموماً	umuman|umooman	3	adv	usually, generally	seed	standard spelling with tanween: عموماً
+خصوصا	خُصوصاً	khususan|khusoosan	3	adv	especially	seed	standard spelling with tanween: خصوصاً
+مثلا	مَثَلاً	maslan	4	adv	for example	seed	standard spelling with tanween: مثلاً
+فورا	فَوراً	fauran|foran	4	adv	immediately	seed	standard spelling with tanween: فوراً
+یقینا	یَقِیناً	yaqeenan|yaqinan	3	adv	certainly	seed	standard spelling with tanween: یقیناً
+غالبا	غالِباً	ghaliban|galiban	3	adv	probably	seed	standard spelling with tanween: غالباً
+تقریبا	تَقْرِیباً	taqreeban|takriban	4	adv	approximately, almost	seed	standard spelling with tanween: تقریباً
+اصولا	اُصولاً	usoolan|usulan	2	adv	in principle	seed	standard spelling with tanween: اصولاً
+نسبتا	نِسْبَتاً	nisbatan	3	adv	relatively	seed	standard spelling with tanween: نسبتاً
+ظاہرا	ظاہِراً	zahiran	2	adv	apparently	seed	standard spelling with tanween: ظاہراً
+فطرتا	فِطْرَتاً	fitratan	2	adv	by nature	seed	standard spelling with tanween: فطرتاً
+عملا	عَمَلاً	amalan	2	adv	in practice	seed	standard spelling with tanween: عملاً
+آج		aaj|aj	5	adv	today	seed	
+کل		kal	5	adv	tomorrow; yesterday	seed	کُل (kul) = total, whole
+پرسوں		parson|parsoon	3	adv	day after tomorrow; day before yesterday	seed	
+جلدی		jaldi	4	adv	quickly; hurry	seed	
+جلد	جَلْد	jald	4	adv	soon	seed	جِلد (jild) = skin; volume of a book
+آہستہ		aahista|ahista|ahsta	3	adv	slowly	seed	
+بہت		bohat|bahut|bohot|boht|bhot	5	adv	very, many, a lot	seed	
+زیادہ	زِیادہ	zyada|ziada|ziyada|zayada	5	adv	more, much	seed	
+کم	کَم	kam	5	adv	less, few, little	seed	
+کافی		kafi|kaafi	4	adv	enough, quite; coffee	seed	
+بالکل	بِالْکُل	bilkul	4	adv	completely, exactly	seed	
+ضرور	ضَرُور	zaroor|zarur	4	adv	certainly, surely	seed	
+شاید		shayad	4	adv	perhaps, maybe	seed	
+صرف	صِرْف	sirf	5	adv	only	seed	
+واقعی		waqai|waqaee|waqayi	3	adv	really, truly	seed	
+دراصل		darasal|dar asal	4	adv	actually, in fact	seed	
+یوں		yun|yoon|yunh	3	adv	thus, like this	seed	
+کیوں		kyun|kyon|kiun|kiyon	5	adv	why	seed	
+کیونکر		kyunkar	2	adv	how, why	seed	
+پھر		phir|fir	5	adv	then, again	seed	
+دوبارہ		dobara|dobaara	4	adv	again	seed	
+اچانک		achanak	3	adv	suddenly	seed	
+آخرکار		aakhirkar|akhirkar	2	adv	finally, at last	seed	
+بالآخر		bilaakhir|bil akhir	2	adv	eventually, at last	seed	
+آگے		aage|agay|aagay	4	adv	ahead, forward, further	seed	
+مزید	مَزِید	mazeed|mazid	5	adv	further, more, additional	seed	
+مسلسل	مُسَلْسَل	musalsal	3	adv	continuously	seed	
+باقاعدہ		baqaida|baqayda	3	adv	regularly, properly	seed	
+بخوبی		bakhubi|bakhoobi	2	adv	well, thoroughly	seed	
+بلاشبہ		bilashuba|bila shuba	3	adv	undoubtedly	seed	
+بیشک		beshak|be shak	3	adv	certainly, of course	seed	also written بے شک
+روزانہ		rozana	3	adv	daily	seed	
+سالانہ		salana|saalana	3	adv	annually, annual	seed	
+ماہانہ		mahana|maahana	2	adv	monthly	seed	
+اکیلے		akele|akelay	3	adv	alone	seed	
+یکساں		yaksan|yaksaan	2	adv	equally, uniform	seed	
+براہ		barah|baraah	3	adv	by way of (براہ راست، براہ کرم)	seed	
+راست		raast|rast	2	adv	straight, direct (براہ راست)	seed	
+الحال		alhaal|alhal	2	adv	at present (فی الحال)	seed	
+فیصد		feesad|fisad|feesadi	4	adv	percent	seed	also written فی صد
+بارہا		baraha	2	adv	repeatedly	seed	
+قطعا	قَطْعاً	qatan	2	adv	absolutely, at all (with negatives)	seed	standard spelling with tanween: قطعاً
+ہرگز		hargiz	3	adv	never, by no means (with negatives)	seed	
+کہیں		kahin|kaheen|kehen|kehain|kehein|kahen|kahain|kahein	4	adv|verb	somewhere, anywhere; say (subjunctive/polite pl; past f pl)	seed	
+یکدم		yakdam	2	adv	suddenly	seed	
+ہے		hai|he|hay|hae	5	verb	is	seed	
+ہیں		hain|hen|hein	5	verb	are	seed	
+ہوں		hun|hoon|hon	5	verb	am; may be (subjunctive)	seed	
+ہو		ho	5	verb	are (with تم); be (subjunctive)	seed	
+تھا		tha	5	verb	was (m sg)	seed	
+تھی		thi	5	verb	was (f sg)	seed	
+تھے		the|thay	5	verb	were (m pl)	seed	
+تھیں		thin|theen	4	verb	were (f pl)	seed	
+ہونا		hona	5	verb	to be, to happen	seed	
+ہونے		hone|honay	5	verb	being, happening (oblique infinitive)	seed	
+ہونی		honi	3	verb	to be, to happen (f infinitive)	seed	
+ہوتا		hota	5	verb	is, happens (habitual, m sg)	seed	
+ہوتی		hoti	5	verb	is, happens (habitual, f)	seed	
+ہوتے		hote|hotay	5	verb	are, happen (habitual, m pl)	seed	
+ہوتیں		hotin|hoteen	3	verb	are, happen (habitual, f pl)	seed	
+ہوا	ہُوا	hua|huwa|howa	5	verb	happened, became (m sg); air, wind	seed	ہَوا (hawa) = air, wind, a feminine noun
+ہوئی		hui|huee|hoi	5	verb	happened, became (f)	seed	
+ہوئے		hue|huay|hoye|hoe	5	verb	happened, became (m pl)	seed	
+ہوئیں		huin|hoin	3	verb	happened, became (f pl)	seed	
+ہوگا		hoga	5	verb	will be (m sg)	seed	also written ہو گا
+ہوگی		hogi	5	verb	will be (f)	seed	also written ہو گی
+ہونگے		honge|hongay	3	verb	will be (pl)	seed	standard spelling: ہوں گے
+ہوکر		hokar	3	verb	having been	seed	also written ہو کر
+چاہیے		chahiye|chahie|chahiay|chaahiye|chaahie	5	verb	should, ought to; is needed; want (polite imperative)	seed	also written چاہئے
+چاہئے		chahiye|chahie	4	verb	should, ought to; is needed	seed	variant spelling of چاہیے
+کر		kar	5	verb	do (stem); having done (conjunctive: پڑھ کر = having read)	seed	
+کرکے		karke|kar ke	4	verb	having done; by doing	seed	also written کر کے
+کیے		kiye|kiay|kie	4	verb	did (past of کرنا, m pl)	seed	also written کئے
+کئے		kiye|kie	3	verb	did (past of کرنا, m pl)	seed	variant spelling of کیے
+کیں		kin|keen	3	verb	did (past of کرنا, f pl)	seed	
+کیجیے		kijiye|kijie	3	verb	please do (polite imperative)	seed	also written کیجئے
+کیجئے		kijiye|kijie	3	verb	please do (polite imperative)	seed	variant spelling of کیجیے
+دینا		dena	5	verb	to give; to let	seed	
+دینے		dene|denay	5	verb	giving (oblique infinitive)	seed	
+دینی		deeni|dini	3	verb	to give (f infinitive); religious (adj)	seed	دِینی (deeni) = religious
+دیتا		deta	5	verb	gives (habitual, m sg)	seed	
+دیتی		deti	5	verb	gives (habitual, f)	seed	
+دیتے		dete|detay	5	verb	give (habitual, m pl)	seed	
+دیتیں		detin|deteen	2	verb	give (habitual, f pl)	seed	
+دیا		diya|dia	5	verb	gave (past, m sg); oil lamp	seed	
+دی		di|dee	5	verb	gave (past, f)	seed	
+دیے		diye|diay|die	4	verb	gave (past, m pl)	seed	also written دیئے
+دیئے		diye|die	3	verb	gave (past, m pl)	seed	variant spelling of دیے
+دیں		den|dein|dain	4	verb	give (subjunctive, polite pl); gave (f pl)	seed	
+دے		de|day|dey	5	verb	give (stem; subjunctive sg)	seed	
+دوں		doon|dun	3	verb	may I give (subjunctive, I)	seed	
+دو		do	5	verb|num	give (imperative, tum); two	seed	
+دیجیے		dijiye|dijie	3	verb	please give (polite imperative)	seed	also written دیجئے
+دیجئے		dijiye|dijie	2	verb	please give (polite imperative)	seed	variant spelling of دیجیے
+لینا		lena	5	verb	to take	seed	
+لینے		lene|lenay	5	verb	taking (oblique infinitive)	seed	
+لینی		leni	3	verb	to take (f infinitive)	seed	
+لیتا		leta	5	verb	takes (habitual, m sg)	seed	
+لیتی		leti	5	verb	takes (habitual, f)	seed	
+لیتے		lete|letay	5	verb	take (habitual, m pl)	seed	
+لیتیں		letin|leteen	2	verb	take (habitual, f pl)	seed	
+لیا		liya|lia	5	verb	took (past, m sg)	seed	
+لی		li|lee	5	verb	took (past, f)	seed	
+لیں		len|lein	4	verb	take (subjunctive, polite pl); took (f pl)	seed	
+لے		le|lay|ley	5	verb	take (stem; subjunctive sg)	seed	
+لوں		loon|lun	3	verb	may I take (subjunctive, I)	seed	
+لو		lo	4	verb	take (imperative, tum)	seed	
+لیجیے		lijiye|lijie	3	verb	please take (polite imperative)	seed	also written لیجئے
+لیجئے		lijiye|lijie	2	verb	please take (polite imperative)	seed	variant spelling of لیجیے
+کہہ		keh|kah	4	verb	say (stem: کہہ کر، کہہ سکتے)	seed	the stem of کہنا is written کہہ
+رہا		raha|reha	5	verb	-ing (progressive helper, m sg: کر رہا ہے); stay, live, remain (past, m sg)	seed	
+رہی		rahi|rehi	5	verb	-ing (progressive helper, f: کر رہی ہے); stay, live, remain (past, f sg)	seed	
+رہے		rahe|rehe|rahay|rehay	5	verb	-ing (progressive helper, m pl: کر رہے ہیں); stay, live, remain (past m pl; subjunctive sg)	seed	
+گیا		gaya|gya	5	verb	went (past of جانا, m sg); passive helper (کیا گیا)	seed	
+گئی		gai|gayi|gaee	5	verb	went (past of جانا, f); passive helper (کی گئی)	seed	
+گئے		gaye|gae|gay	5	verb	went (past of جانا, m pl); passive helper (کیے گئے)	seed	
+گئیں		gain|gayin	3	verb	went (past of جانا, f pl)	seed	
+چکا		chuka	4	verb	already done (completive helper, m sg: کر چکا)	seed	
+چکی		chuki	4	verb	already done (completive helper, f)	seed	
+چکے		chuke|chukay	4	verb	already done (completive helper, m pl)	seed	
+چکیں		chukin|chuken	2	verb	already done (completive helper, f pl)	seed	
+پینا		peena|pina	3	verb	to drink	seed	
+پینے		peene|pine	3	verb	drinking (oblique infinitive)	seed	
+پیتا		peeta|pita	3	verb	drinks (habitual, m sg)	seed	
+پیتی		peeti|piti	3	verb	drinks (habitual, f)	seed	
+پیتے		peete|pite	3	verb	drink (habitual, m pl)	seed	
+پیا		piya|pia	3	verb	drank (past, m sg)	seed	
+پی		pi|pee	3	verb	drink (stem); drank (f)	seed	
+پیو		piyo|pio	2	verb	drink (imperative, tum)	seed	
+جینا		jeena|jina	3	verb	to live (be alive)	seed	
+سونا		sona	4	verb	to sleep; gold	seed	
+سونے		sone|sonay	4	verb	sleeping (oblique infinitive); of gold	seed	
+سوتا		sota	3	verb	sleeps (habitual, m sg)	seed	
+سوتی		soti	3	verb	sleeps (habitual, f); cotton (adj)	seed	
+سوتے		sote|sotay	3	verb	sleep (habitual, m pl)	seed	
+سویا		soya	3	verb	slept (past, m sg)	seed	
+سوئی		soi|sui	3	verb	slept (past, f); needle	seed	
+سوئے		soye|soe	3	verb	slept (past, m pl)	seed	
+سو		so|sau	5	verb|num	sleep (stem: سو جانا); hundred	seed	
+رونا		rona	3	verb	to cry, to weep	seed	
+رونے		rone|ronay	3	verb	crying (oblique infinitive)	seed	
+روتا		rota	3	verb	cries (habitual, m sg)	seed	
+روتی		roti	3	verb	cries (habitual, f)	seed	
+روتے		rote|rotay	3	verb	cry (habitual, m pl)	seed	
+رویا		roya	2	verb	cried (past, m sg)	seed	
+روئے		roye|roe	2	verb	cried (past, m pl)	seed	
+رو		ro	2	verb	cry (stem)	seed	
+دھونا		dhona	2	verb	to wash	seed	
+دھوتا		dhota	2	verb	washes (habitual, m sg)	seed	
+دھویا		dhoya	2	verb	washed (past, m sg)	seed	
+دھو		dho	2	verb	wash (stem)	seed	
+کھونا		khona	3	verb	to lose	seed	
+کھوتا		khota	2	verb	loses (habitual, m sg)	seed	
+کھویا		khoya	2	verb	lost (past, m sg)	seed	
+کھوئی		khoi	2	verb	lost (past, f)	seed	
+کھوئے		khoye|khoe	2	verb	lost (past, m pl)	seed	
+کھو		kho	3	verb	lose (stem)	seed	
+چھونا		chhoona|chhuna	2	verb	to touch	seed	
+چھوا		chhua	2	verb	touched (past, m sg)	seed	
+کرنا		karna	5	verb	to do	seed	
+کرنے		karne|karnay	5	verb	do (oblique infinitive: do-ing)	seed	
+کرتا		karta	5	verb	do (habitual, m sg)	seed	
+کرتی		karti	5	verb	do (habitual, f)	seed	
+کرتے		karte|kartay	5	verb	do (habitual, m pl)	seed	
+کرے		kare|karay	5	verb	do (subjunctive sg)	seed	the past m pl of کرنا is کیے
+کریں		karen|karain|karein	4	verb	do (subjunctive/polite pl)	seed	the past f pl of کرنا is کیں
+کروں		karun|karoon	3	verb	do (subjunctive, I)	seed	
+کرو		karo	4	verb	do (imperative, tum)	seed	
+کرنی		karni	3	verb	to do (f infinitive)	seed	
+دیکھنا		dekhna	5	verb	to see, look	seed	
+دیکھنے		dekhne|dekhnay	5	verb	see, look (oblique infinitive: see, look-ing)	seed	
+دیکھتا		dekhta	5	verb	see, look (habitual, m sg)	seed	
+دیکھتی		dekhti	5	verb	see, look (habitual, f)	seed	
+دیکھتے		dekhte|dekhtay	5	verb	see, look (habitual, m pl)	seed	
+دیکھا		dekha	5	verb	see, look (past, m sg)	seed	
+دیکھی		dekhi	4	verb	see, look (past, f sg)	seed	
+دیکھے		dekhe|dekhay	5	verb	see, look (past m pl; subjunctive sg)	seed	
+دیکھیں		dekhen|dekhain|dekhein	4	verb	see, look (subjunctive/polite pl; past f pl)	seed	
+دیکھوں		dekhun|dekhoon	3	verb	see, look (subjunctive, I)	seed	
+دیکھو		dekho	4	verb	see, look (imperative, tum)	seed	
+دیکھیے		dekhiye|dekhie	3	verb	see, look (polite imperative)	seed	
+دیکھ		dekh	4	verb	see, look (stem: with کر، سکنا، چکنا)	seed	
+دیکھنی		dekhni	3	verb	to see, look (f infinitive)	seed	
+لکھنا		likhna	4	verb	to write	seed	
+لکھنے		likhne|likhnay	4	verb	write (oblique infinitive: write-ing)	seed	
+لکھتا		likhta	4	verb	write (habitual, m sg)	seed	
+لکھتی		likhti	4	verb	write (habitual, f)	seed	
+لکھتے		likhte|likhtay	4	verb	write (habitual, m pl)	seed	
+لکھا		likha	4	verb	write (past, m sg)	seed	
+لکھی		likhi	3	verb	write (past, f sg)	seed	
+لکھے		likhe|likhay	4	verb	write (past m pl; subjunctive sg)	seed	
+لکھیں		likhen|likhain|likhein	3	verb	write (subjunctive/polite pl; past f pl)	seed	
+لکھو		likho	3	verb	write (imperative, tum)	seed	
+لکھ		likh	3	verb	write (stem: with کر، سکنا، چکنا)	seed	
+پڑھنا		parhna|padhna	4	verb	to read, study	seed	
+پڑھنے		parhne|parhnay|padhne|padhnay	4	verb	read, study (oblique infinitive: read, study-ing)	seed	
+پڑھتا		parhta|padhta	4	verb	read, study (habitual, m sg)	seed	
+پڑھتی		parhti|padhti	4	verb	read, study (habitual, f)	seed	
+پڑھتے		parhte|parhtay|padhte|padhtay	4	verb	read, study (habitual, m pl)	seed	
+پڑھا		parha|padha	4	verb	read, study (past, m sg); teach (stem: with کر، سکنا، چکنا)	seed	
+پڑھی		parhi|padhi	3	verb	read, study (past, f sg)	seed	
+پڑھے		parhe|parhay|padhe|padhay	4	verb	read, study (past m pl; subjunctive sg)	seed	
+پڑھیں		parhen|parhain|parhein|padhen|padhain|padhein	3	verb	read, study (subjunctive/polite pl; past f pl)	seed	
+پڑھو		parho|padho	3	verb	read, study (imperative, tum)	seed	
+پڑھ		parh|padh	3	verb	read, study (stem: with کر، سکنا، چکنا)	seed	
+سمجھنا		samajhna|samjhna	5	verb	to understand	seed	
+سمجھنے		samajhne|samajhnay|samjhne|samjhnay	5	verb	understand (oblique infinitive: understand-ing)	seed	
+سمجھتا		samajhta|samjhta	5	verb	understand (habitual, m sg)	seed	
+سمجھتی		samajhti|samjhti	5	verb	understand (habitual, f)	seed	
+سمجھتے		samajhte|samajhtay|samjhte|samjhtay	5	verb	understand (habitual, m pl)	seed	
+سمجھا		samajha|samjha	5	verb	understand (past, m sg); explain (stem: with کر، سکنا، چکنا)	seed	
+سمجھی		samajhi|samjhi	4	verb	understand (past, f sg)	seed	
+سمجھے		samajhe|samajhay|samjhe|samjhay	5	verb	understand (past m pl; subjunctive sg)	seed	
+سمجھیں		samajhen|samajhain|samajhein|samjhen|samjhain|samjhein	4	verb	understand (subjunctive/polite pl; past f pl)	seed	
+سمجھوں		samajhun|samajhoon|samjhun|samjhoon	3	verb	understand (subjunctive, I)	seed	
+سمجھو		samajho|samjho	4	verb	understand (imperative, tum)	seed	
+سمجھیے		samajhiye|samajhie|samjhiye|samjhie	3	verb	understand (polite imperative)	seed	
+سمجھ		samajh|samjh	4	verb	understand (stem: with کر، سکنا، چکنا)	seed	
+سمجھنی		samajhni|samjhni	3	verb	to understand (f infinitive)	seed	
+بولنا		bolna	4	verb	to speak	seed	
+بولنے		bolne|bolnay	4	verb	speak (oblique infinitive: speak-ing)	seed	
+بولتا		bolta	4	verb	speak (habitual, m sg)	seed	
+بولتی		bolti	4	verb	speak (habitual, f)	seed	
+بولتے		bolte|boltay	4	verb	speak (habitual, m pl)	seed	
+بولا		bola	4	verb	speak (past, m sg)	seed	
+بولی		boli	3	verb	speak (past, f sg)	seed	
+بولے		bole|bolay	4	verb	speak (past m pl; subjunctive sg)	seed	
+بولیں		bolen|bolain|bolein	3	verb	speak (subjunctive/polite pl; past f pl)	seed	
+بولو		bolo	3	verb	speak (imperative, tum)	seed	
+بول		bol	3	verb	speak (stem: with کر، سکنا، چکنا)	seed	
+سننا		sunna	4	verb	to hear, listen	seed	
+سننے		sunne|sunnay	4	verb	hear, listen (oblique infinitive: hear, listen-ing)	seed	
+سنتا		sunta	4	verb	hear, listen (habitual, m sg)	seed	
+سنتی		sunti	4	verb	hear, listen (habitual, f)	seed	
+سنتے		sunte|suntay	4	verb	hear, listen (habitual, m pl)	seed	
+سنا		suna	4	verb	hear, listen (past, m sg); tell (a story), recite (stem: with کر، سکنا، چکنا)	seed	
+سنی		suni	3	verb	hear, listen (past, f sg)	seed	
+سنے		sune|sunay	4	verb	hear, listen (past m pl; subjunctive sg)	seed	
+سنیں		sunen|sunain|sunein	3	verb	hear, listen (subjunctive/polite pl; past f pl)	seed	
+سنو		suno	3	verb	hear, listen (imperative, tum)	seed	
+سن		sun	3	verb	hear, listen (stem: with کر، سکنا، چکنا)	seed	
+ملنا		milna	5	verb	to meet, get, be found	seed	
+ملنے		milne|milnay	5	verb	meet, get, be found (oblique infinitive: meet, get, be found-ing)	seed	
+ملتا		milta	5	verb	meet, get, be found (habitual, m sg)	seed	
+ملتی		milti	5	verb	meet, get, be found (habitual, f)	seed	
+ملتے		milte|miltay	5	verb	meet, get, be found (habitual, m pl)	seed	
+ملا		mila	5	verb	meet, get, be found (past, m sg); mix, connect (stem: with کر، سکنا، چکنا)	seed	
+ملی		mili	4	verb	meet, get, be found (past, f sg)	seed	
+ملے		mile|milay	5	verb	meet, get, be found (past m pl; subjunctive sg)	seed	
+ملیں		milen|milain|milein	4	verb	meet, get, be found (subjunctive/polite pl; past f pl)	seed	
+ملوں		milun|miloon	3	verb	meet, get, be found (subjunctive, I)	seed	
+ملو		milo	4	verb	meet, get, be found (imperative, tum)	seed	
+ملیے		miliye|milie	3	verb	meet, get, be found (polite imperative)	seed	
+مل		mil	4	verb	meet, get, be found (stem: with کر، سکنا، چکنا)	seed	
+رکھنا		rakhna	5	verb	to keep, put	seed	
+رکھنے		rakhne|rakhnay	5	verb	keep, put (oblique infinitive: keep, put-ing)	seed	
+رکھتا		rakhta	5	verb	keep, put (habitual, m sg)	seed	
+رکھتی		rakhti	5	verb	keep, put (habitual, f)	seed	
+رکھتے		rakhte|rakhtay	5	verb	keep, put (habitual, m pl)	seed	
+رکھا		rakha	5	verb	keep, put (past, m sg)	seed	
+رکھی		rakhi	4	verb	keep, put (past, f sg)	seed	
+رکھے		rakhe|rakhay	5	verb	keep, put (past m pl; subjunctive sg)	seed	
+رکھیں		rakhen|rakhain|rakhein	4	verb	keep, put (subjunctive/polite pl; past f pl)	seed	
+رکھوں		rakhun|rakhoon	3	verb	keep, put (subjunctive, I)	seed	
+رکھو		rakho	4	verb	keep, put (imperative, tum)	seed	
+رکھیے		rakhiye|rakhie	3	verb	keep, put (polite imperative)	seed	
+رکھ		rakh	4	verb	keep, put (stem: with کر، سکنا، چکنا)	seed	
+رکھنی		rakhni	3	verb	to keep, put (f infinitive)	seed	
+لگنا		lagna	5	verb	to seem, be attached, begin	seed	
+لگنے		lagne|lagnay	5	verb	seem, be attached, begin (oblique infinitive: seem, be attached, begin-ing)	seed	
+لگتا		lagta	5	verb	seem, be attached, begin (habitual, m sg)	seed	
+لگتی		lagti	5	verb	seem, be attached, begin (habitual, f)	seed	
+لگتے		lagte|lagtay	5	verb	seem, be attached, begin (habitual, m pl)	seed	
+لگا		laga	5	verb	seem, be attached, begin (past, m sg); apply, attach, plant (stem: with کر، سکنا، چکنا)	seed	
+لگی		lagi	4	verb	seem, be attached, begin (past, f sg)	seed	
+لگے		lage|lagay	5	verb	seem, be attached, begin (past m pl; subjunctive sg)	seed	
+لگیں		lagen|lagain|lagein	4	verb	seem, be attached, begin (subjunctive/polite pl; past f pl)	seed	
+لگوں		lagun|lagoon	3	verb	seem, be attached, begin (subjunctive, I)	seed	
+لگو		lago	4	verb	seem, be attached, begin (imperative, tum)	seed	
+لگ		lag	4	verb	seem, be attached, begin (stem: with کر، سکنا، چکنا)	seed	
+چلنا		chalna	5	verb	to walk, go, move	seed	
+چلنے		chalne|chalnay	5	verb	walk, go, move (oblique infinitive: walk, go, move-ing)	seed	
+چلتا		chalta	5	verb	walk, go, move (habitual, m sg)	seed	
+چلتی		chalti	5	verb	walk, go, move (habitual, f)	seed	
+چلتے		chalte|chaltay	5	verb	walk, go, move (habitual, m pl)	seed	
+چلا		chala	5	verb	walk, go, move (past, m sg); run, drive, operate (stem: with کر، سکنا، چکنا)	seed	
+چلی		chali	4	verb	walk, go, move (past, f sg)	seed	
+چلے		chale|chalay	5	verb	walk, go, move (past m pl; subjunctive sg)	seed	
+چلیں		chalen|chalain|chalein	4	verb	walk, go, move (subjunctive/polite pl; past f pl)	seed	
+چلوں		chalun|chaloon	3	verb	walk, go, move (subjunctive, I)	seed	
+چلو		chalo	4	verb	walk, go, move (imperative, tum)	seed	
+چلیے		chaliye|chalie	3	verb	walk, go, move (polite imperative)	seed	
+چل		chal	4	verb	walk, go, move (stem: with کر، سکنا، چکنا)	seed	
+بیٹھنا		baithna|bethna	4	verb	to sit	seed	
+بیٹھنے		baithne|baithnay|bethne|bethnay	4	verb	sit (oblique infinitive: sit-ing)	seed	
+بیٹھتا		baithta|bethta	4	verb	sit (habitual, m sg)	seed	
+بیٹھتی		baithti|bethti	4	verb	sit (habitual, f)	seed	
+بیٹھتے		baithte|baithtay|bethte|bethtay	4	verb	sit (habitual, m pl)	seed	
+بیٹھا		baitha|betha	4	verb	sit (past, m sg)	seed	
+بیٹھی		baithi|bethi	3	verb	sit (past, f sg)	seed	
+بیٹھے		baithe|baithay|bethe|bethay	4	verb	sit (past m pl; subjunctive sg)	seed	
+بیٹھیں		baithen|baithain|baithein|bethen|bethain|bethein	3	verb	sit (subjunctive/polite pl; past f pl)	seed	
+بیٹھو		baitho|betho	3	verb	sit (imperative, tum)	seed	
+بیٹھ		baith|beth	3	verb	sit (stem: with کر، سکنا، چکنا)	seed	
+اٹھنا		uthna	4	verb	to rise, get up	seed	
+اٹھنے		uthne|uthnay	4	verb	rise, get up (oblique infinitive: rise, get up-ing)	seed	
+اٹھتا		uthta	4	verb	rise, get up (habitual, m sg)	seed	
+اٹھتی		uthti	4	verb	rise, get up (habitual, f)	seed	
+اٹھتے		uthte|uthtay	4	verb	rise, get up (habitual, m pl)	seed	
+اٹھا		utha	4	verb	rise, get up (past, m sg); lift, raise (stem: with کر، سکنا، چکنا)	seed	
+اٹھی		uthi	3	verb	rise, get up (past, f sg)	seed	
+اٹھے		uthe|uthay	4	verb	rise, get up (past m pl; subjunctive sg)	seed	
+اٹھیں		uthen|uthain|uthein	3	verb	rise, get up (subjunctive/polite pl; past f pl)	seed	
+اٹھو		utho	3	verb	rise, get up (imperative, tum)	seed	
+اٹھ		uth	3	verb	rise, get up (stem: with کر، سکنا، چکنا)	seed	
+سوچنا		sochna	4	verb	to think	seed	
+سوچنے		sochne|sochnay	4	verb	think (oblique infinitive: think-ing)	seed	
+سوچتا		sochta	4	verb	think (habitual, m sg)	seed	
+سوچتی		sochti	4	verb	think (habitual, f)	seed	
+سوچتے		sochte|sochtay	4	verb	think (habitual, m pl)	seed	
+سوچا		socha	4	verb	think (past, m sg)	seed	
+سوچی		sochi	3	verb	think (past, f sg)	seed	
+سوچے		soche|sochay	4	verb	think (past m pl; subjunctive sg)	seed	
+سوچیں		sochen|sochain|sochein	3	verb	think (subjunctive/polite pl; past f pl)	seed	
+سوچو		socho	3	verb	think (imperative, tum)	seed	
+سوچ		soch	4	verb|noun-f	think (stem: with کر، سکنا، چکنا); thinking, thought	seed	
+پوچھنا		poochhna|puchhna|poochna	4	verb	to ask	seed	
+پوچھنے		poochhne|poochhnay|puchhne|puchhnay|poochne|poochnay	4	verb	ask (oblique infinitive: ask-ing)	seed	
+پوچھتا		poochhta|puchhta|poochta	4	verb	ask (habitual, m sg)	seed	
+پوچھتی		poochhti|puchhti|poochti	4	verb	ask (habitual, f)	seed	
+پوچھتے		poochhte|poochhtay|puchhte|puchhtay|poochte|poochtay	4	verb	ask (habitual, m pl)	seed	
+پوچھا		poochha|puchha|poocha	4	verb	ask (past, m sg)	seed	
+پوچھی		poochhi|puchhi|poochi	3	verb	ask (past, f sg)	seed	
+پوچھے		poochhe|poochhay|puchhe|puchhay|pooche|poochay	4	verb	ask (past m pl; subjunctive sg)	seed	
+پوچھیں		poochhen|poochhain|poochhein|puchhen|puchhain|puchhein|poochen|poochain|poochein	3	verb	ask (subjunctive/polite pl; past f pl)	seed	
+پوچھو		poochho|puchho|poocho	3	verb	ask (imperative, tum)	seed	
+پوچھ		poochh|puchh|pooch	3	verb	ask (stem: with کر، سکنا، چکنا)	seed	
+جاننا		jaanna|janna	4	verb	to know	seed	
+جاننے		jaanne|jaannay|janne|jannay	4	verb	know (oblique infinitive: know-ing)	seed	
+جانتا		jaanta|janta	4	verb	know (habitual, m sg)	seed	
+جانتی		jaanti|janti	4	verb	know (habitual, f)	seed	
+جانتے		jaante|jaantay|jante|jantay	4	verb	know (habitual, m pl)	seed	
+جانی		jaani|jani	3	verb	know (past, f sg)	seed	
+جانے		jaane|jaanay|jane|janay	5	verb	know (past m pl; subjunctive sg); go (oblique infinitive: go-ing)	seed	
+جانیں		jaanen|jaanain|jaanein|janen|janain|janein	3	verb	know (subjunctive/polite pl; past f pl)	seed	
+جانو		jaano|jano	3	verb	know (imperative, tum)	seed	
+جان		jaan|jan	3	verb	know (stem: with کر، سکنا، چکنا)	seed	
+ماننا		maanna|manna	4	verb	to accept, agree	seed	
+ماننے		maanne|maannay|manne|mannay	4	verb	accept, agree (oblique infinitive: accept, agree-ing)	seed	
+مانتا		maanta|manta	4	verb	accept, agree (habitual, m sg)	seed	
+مانتی		maanti|manti	4	verb	accept, agree (habitual, f)	seed	
+مانتے		maante|maantay|mante|mantay	4	verb	accept, agree (habitual, m pl)	seed	
+مانا		maana|mana	4	verb	accept, agree (past, m sg)	seed	
+مانی		maani|mani	3	verb	accept, agree (past, f sg)	seed	
+مانے		maane|maanay|mane|manay	4	verb	accept, agree (past m pl; subjunctive sg)	seed	
+مانیں		maanen|maanain|maanein|manen|manain|manein	3	verb	accept, agree (subjunctive/polite pl; past f pl)	seed	
+مانو		maano|mano	3	verb	accept, agree (imperative, tum)	seed	
+مان		maan|man	3	verb	accept, agree (stem: with کر، سکنا، چکنا)	seed	
+بننا		banna	5	verb	to become, be made	seed	
+بننے		banne|bannay	5	verb	become, be made (oblique infinitive: become, be made-ing)	seed	
+بنتا		banta	5	verb	become, be made (habitual, m sg)	seed	
+بنتی		banti	5	verb	become, be made (habitual, f)	seed	
+بنتے		bante|bantay	5	verb	become, be made (habitual, m pl)	seed	
+بنا		bana	5	verb	become, be made (past, m sg); make (stem: with کر، سکنا، چکنا)	seed	
+بنی		bani	4	verb	become, be made (past, f sg)	seed	
+بنے		bane|banay	5	verb	become, be made (past m pl; subjunctive sg)	seed	
+بنیں		banen|banain|banein	4	verb	become, be made (subjunctive/polite pl; past f pl)	seed	
+بنوں		banun|banoon	3	verb	become, be made (subjunctive, I)	seed	
+بنو		bano	4	verb	become, be made (imperative, tum)	seed	
+بن		ban	4	verb	become, be made (stem: with کر، سکنا، چکنا)	seed	
+رہنا		rehna|rahna	5	verb	to stay, live, remain	seed	
+رہنے		rehne|rehnay|rahne|rahnay	5	verb	stay, live, remain (oblique infinitive: stay, live, remain-ing)	seed	
+رہتا		rehta|rahta	5	verb	stay, live, remain (habitual, m sg)	seed	
+رہتی		rehti|rahti	5	verb	stay, live, remain (habitual, f)	seed	
+رہتے		rehte|rehtay|rahte|rahtay	5	verb	stay, live, remain (habitual, m pl)	seed	
+رہیں		rehen|rehain|rehein|rahen|rahain|rahein	4	verb	stay, live, remain (subjunctive/polite pl; past f pl)	seed	
+رہوں		rehun|rehoon|rahun|rahoon	3	verb	stay, live, remain (subjunctive, I)	seed	
+رہو		reho|raho	4	verb	stay, live, remain (imperative, tum)	seed	
+رہیے		rehiye|rehie|rahiye|rahie	3	verb	stay, live, remain (polite imperative)	seed	
+رہ		reh|rah	4	verb	stay, live, remain (stem: with کر، سکنا، چکنا)	seed	
+کہنا		kehna|kahna	5	verb	to say	seed	
+کہنے		kehne|kehnay|kahne|kahnay	5	verb	say (oblique infinitive: say-ing)	seed	
+کہتا		kehta|kahta	5	verb	say (habitual, m sg)	seed	
+کہتی		kehti|kahti	5	verb	say (habitual, f)	seed	
+کہتے		kehte|kehtay|kahte|kahtay	5	verb	say (habitual, m pl)	seed	
+کہا		keha|kaha	5	verb	say (past, m sg)	seed	
+کہی		kehi|kahi	4	verb	say (past, f sg)	seed	
+کہے		kehe|kehay|kahe|kahay	5	verb	say (past m pl; subjunctive sg)	seed	
+کہوں		kehun|kehoon|kahun|kahoon	3	verb	say (subjunctive, I)	seed	
+کہو		keho|kaho	4	verb	say (imperative, tum)	seed	
+کہیے		kehiye|kehie|kahiye|kahie	3	verb	say (polite imperative)	seed	
+پہنچنا		pahunchna|pohanchna|pohnchna	4	verb	to reach, arrive	seed	
+پہنچنے		pahunchne|pahunchnay|pohanchne|pohanchnay|pohnchne|pohnchnay	4	verb	reach, arrive (oblique infinitive: reach, arrive-ing)	seed	
+پہنچتا		pahunchta|pohanchta|pohnchta	4	verb	reach, arrive (habitual, m sg)	seed	
+پہنچتی		pahunchti|pohanchti|pohnchti	4	verb	reach, arrive (habitual, f)	seed	
+پہنچتے		pahunchte|pahunchtay|pohanchte|pohanchtay|pohnchte|pohnchtay	4	verb	reach, arrive (habitual, m pl)	seed	
+پہنچا		pahuncha|pohancha|pohncha	4	verb	reach, arrive (past, m sg); deliver, convey (stem: with کر، سکنا، چکنا)	seed	
+پہنچی		pahunchi|pohanchi|pohnchi	3	verb	reach, arrive (past, f sg)	seed	
+پہنچے		pahunche|pahunchay|pohanche|pohanchay|pohnche|pohnchay	4	verb	reach, arrive (past m pl; subjunctive sg)	seed	
+پہنچیں		pahunchen|pahunchain|pahunchein|pohanchen|pohanchain|pohanchein|pohnchen|pohnchain|pohnchein	3	verb	reach, arrive (subjunctive/polite pl; past f pl)	seed	
+پہنچو		pahuncho|pohancho|pohncho	3	verb	reach, arrive (imperative, tum)	seed	
+پہنچ		pahunch|pohanch|pohnch	3	verb	reach, arrive (stem: with کر، سکنا، چکنا)	seed	
+نکلنا		nikalna	4	verb	to come out, emerge	seed	
+نکلنے		nikalne|nikalnay	4	verb	come out, emerge (oblique infinitive: come out, emerge-ing)	seed	
+نکلتا		nikalta	4	verb	come out, emerge (habitual, m sg)	seed	
+نکلتی		nikalti	4	verb	come out, emerge (habitual, f)	seed	
+نکلتے		nikalte|nikaltay	4	verb	come out, emerge (habitual, m pl)	seed	
+نکلا		nikla|nikala	4	verb	come out, emerge (past, m sg)	seed	
+نکلی		nikli|nikali	3	verb	come out, emerge (past, f sg)	seed	
+نکلے		nikle|niklay|nikale	4	verb	come out, emerge (past m pl; subjunctive sg)	seed	
+نکلیں		niklen|niklein|nikalen	3	verb	come out, emerge (subjunctive/polite pl; past f pl)	seed	
+نکلو		niklo|nikalo	3	verb	come out, emerge (imperative, tum)	seed	
+نکل		nikal	3	verb	come out, emerge (stem: with کر، سکنا، چکنا)	seed	
+بدلنا		badalna	4	verb	to change	seed	
+بدلنے		badalne|badalnay	4	verb	change (oblique infinitive: change-ing)	seed	
+بدلتا		badalta	4	verb	change (habitual, m sg)	seed	
+بدلتی		badalti	4	verb	change (habitual, f)	seed	
+بدلتے		badalte|badaltay	4	verb	change (habitual, m pl)	seed	
+بدلا		badla|badala	4	verb	change (past, m sg)	seed	
+بدلی		badli|badali	3	verb	change (past, f sg)	seed	
+بدلے		badle|badlay|badale	4	verb	change (past m pl; subjunctive sg)	seed	
+بدلیں		badlen|badlein|badalen	3	verb	change (subjunctive/polite pl; past f pl)	seed	
+بدلو		badlo|badalo	3	verb	change (imperative, tum)	seed	
+بدل		badal	3	verb	change (stem: with کر، سکنا، چکنا)	seed	
+بڑھنا		barhna|badhna	4	verb	to grow, increase	seed	
+بڑھنے		barhne|barhnay|badhne|badhnay	4	verb	grow, increase (oblique infinitive: grow, increase-ing)	seed	
+بڑھتا		barhta|badhta	4	verb	grow, increase (habitual, m sg)	seed	
+بڑھتی		barhti|badhti	4	verb	grow, increase (habitual, f)	seed	
+بڑھتے		barhte|barhtay|badhte|badhtay	4	verb	grow, increase (habitual, m pl)	seed	
+بڑھا		barha|badha	4	verb	grow, increase (past, m sg); increase (something) (stem: with کر، سکنا، چکنا)	seed	
+بڑھی		barhi|badhi	3	verb	grow, increase (past, f sg)	seed	
+بڑھے		barhe|barhay|badhe|badhay	4	verb	grow, increase (past m pl; subjunctive sg)	seed	
+بڑھیں		barhen|barhain|barhein|badhen|badhain|badhein	3	verb	grow, increase (subjunctive/polite pl; past f pl)	seed	
+بڑھو		barho|badho	3	verb	grow, increase (imperative, tum)	seed	
+بڑھ		barh|badh	3	verb	grow, increase (stem: with کر، سکنا، چکنا)	seed	
+گرنا		girna	3	verb	to fall	seed	
+گرنے		girne|girnay	3	verb	fall (oblique infinitive: fall-ing)	seed	
+گرتا		girta	3	verb	fall (habitual, m sg)	seed	
+گرتی		girti	3	verb	fall (habitual, f)	seed	
+گرتے		girte|girtay	3	verb	fall (habitual, m pl)	seed	
+گرا		gira	3	verb	fall (past, m sg)	seed	
+گرے		gire|giray	3	verb	fall (past m pl; subjunctive sg)	seed	
+گر		gir	2	verb	fall (stem: with کر، سکنا، چکنا)	seed	
+مرنا		marna	3	verb	to die	seed	
+مرنے		marne|marnay	3	verb	die (oblique infinitive: die-ing)	seed	
+مرتا		marta	3	verb	die (habitual, m sg)	seed	
+مرتی		marti	3	verb	die (habitual, f)	seed	
+مرتے		marte|martay	3	verb	die (habitual, m pl)	seed	
+مرا		mara	3	verb	die (past, m sg)	seed	
+مرے		mare|maray	3	verb	die (past m pl; subjunctive sg)	seed	
+مر		mar	2	verb	die (stem: with کر، سکنا، چکنا)	seed	
+جیتنا		jeetna|jitna	3	verb	to win	seed	
+جیتنے		jeetne|jeetnay|jitne|jitnay	3	verb	win (oblique infinitive: win-ing)	seed	
+جیتتا		jeetta|jitta	3	verb	win (habitual, m sg)	seed	
+جیتتی		jeetti|jitti	3	verb	win (habitual, f)	seed	
+جیتتے		jeette|jeettay|jitte|jittay	3	verb	win (habitual, m pl)	seed	
+جیتا		jeeta|jita	3	verb	win (past, m sg)	seed	
+جیتے		jeete|jeetay|jite|jitay	3	verb	win (past m pl; subjunctive sg)	seed	
+جیت		jeet|jit	2	verb	win (stem: with کر، سکنا، چکنا)	seed	
+کھیلنا		khelna	4	verb	to play	seed	
+کھیلنے		khelne|khelnay	4	verb	play (oblique infinitive: play-ing)	seed	
+کھیلتا		khelta	4	verb	play (habitual, m sg)	seed	
+کھیلتی		khelti	4	verb	play (habitual, f)	seed	
+کھیلتے		khelte|kheltay	4	verb	play (habitual, m pl)	seed	
+کھیلا		khela	4	verb	play (past, m sg)	seed	
+کھیلی		kheli	3	verb	play (past, f sg)	seed	
+کھیلے		khele|khelay	4	verb	play (past m pl; subjunctive sg)	seed	
+کھیلیں		khelen|khelain|khelein	3	verb	play (subjunctive/polite pl; past f pl)	seed	
+کھیلو		khelo	3	verb	play (imperative, tum)	seed	
+کھیل		khel	4	verb|noun-m	play (stem: with کر، سکنا، چکنا); game, sport	seed	
+سیکھنا		seekhna|sikhna	4	verb	to learn	seed	
+سیکھنے		seekhne|seekhnay|sikhne|sikhnay	4	verb	learn (oblique infinitive: learn-ing)	seed	
+سیکھتا		seekhta|sikhta	4	verb	learn (habitual, m sg)	seed	
+سیکھتی		seekhti|sikhti	4	verb	learn (habitual, f)	seed	
+سیکھتے		seekhte|seekhtay|sikhte|sikhtay	4	verb	learn (habitual, m pl)	seed	
+سیکھا		seekha|sikha	4	verb	learn (past, m sg)	seed	
+سیکھی		seekhi|sikhi	3	verb	learn (past, f sg)	seed	
+سیکھے		seekhe|seekhay|sikhe|sikhay	4	verb	learn (past m pl; subjunctive sg)	seed	
+سیکھیں		seekhen|seekhain|seekhein|sikhen|sikhain|sikhein	3	verb	learn (subjunctive/polite pl; past f pl)	seed	
+سیکھو		seekho|sikho	3	verb	learn (imperative, tum)	seed	
+سیکھ		seekh|sikh	3	verb	learn (stem: with کر، سکنا، چکنا)	seed	
+ڈھونڈنا		dhoondna|dhundna	3	verb	to search, look for	seed	
+ڈھونڈنے		dhoondne|dhoondnay|dhundne|dhundnay	3	verb	search, look for (oblique infinitive: search, look for-ing)	seed	
+ڈھونڈتا		dhoondta|dhundta	3	verb	search, look for (habitual, m sg)	seed	
+ڈھونڈتی		dhoondti|dhundti	3	verb	search, look for (habitual, f)	seed	
+ڈھونڈتے		dhoondte|dhoondtay|dhundte|dhundtay	3	verb	search, look for (habitual, m pl)	seed	
+ڈھونڈا		dhoonda|dhunda	3	verb	search, look for (past, m sg)	seed	
+ڈھونڈے		dhoonde|dhoonday|dhunde|dhunday	3	verb	search, look for (past m pl; subjunctive sg)	seed	
+ڈھونڈ		dhoond|dhund	2	verb	search, look for (stem: with کر، سکنا، چکنا)	seed	
+رکنا		rukna	3	verb	to stop, halt	seed	
+رکنے		rukne|ruknay	3	verb	stop, halt (oblique infinitive: stop, halt-ing)	seed	
+رکتا		rukta	3	verb	stop, halt (habitual, m sg)	seed	
+رکتی		rukti	3	verb	stop, halt (habitual, f)	seed	
+رکتے		rukte|ruktay	3	verb	stop, halt (habitual, m pl)	seed	
+رکا		ruka	3	verb	stop, halt (past, m sg)	seed	
+رکے		ruke|rukay	3	verb	stop, halt (past m pl; subjunctive sg)	seed	
+رک		ruk	2	verb	stop, halt (stem: with کر، سکنا، چکنا)	seed	
+روکنا		rokna	3	verb	to stop, prevent	seed	
+روکنے		rokne|roknay	3	verb	stop, prevent (oblique infinitive: stop, prevent-ing)	seed	
+روکتا		rokta	3	verb	stop, prevent (habitual, m sg)	seed	
+روکتی		rokti	3	verb	stop, prevent (habitual, f)	seed	
+روکتے		rokte|roktay	3	verb	stop, prevent (habitual, m pl)	seed	
+روکا		roka	3	verb	stop, prevent (past, m sg)	seed	
+روکے		roke|rokay	3	verb	stop, prevent (past m pl; subjunctive sg)	seed	
+روک		rok	2	verb	stop, prevent (stem: with کر، سکنا، چکنا)	seed	
+کھولنا		kholna	4	verb	to open	seed	
+کھولنے		kholne|kholnay	4	verb	open (oblique infinitive: open-ing)	seed	
+کھولتا		kholta	4	verb	open (habitual, m sg)	seed	
+کھولتی		kholti	4	verb	open (habitual, f)	seed	
+کھولتے		kholte|kholtay	4	verb	open (habitual, m pl)	seed	
+کھولا		khola	4	verb	open (past, m sg)	seed	
+کھولی		kholi	3	verb	open (past, f sg)	seed	
+کھولے		khole|kholay	4	verb	open (past m pl; subjunctive sg)	seed	
+کھولیں		kholen|kholain|kholein	3	verb	open (subjunctive/polite pl; past f pl)	seed	
+کھولو		kholo	3	verb	open (imperative, tum)	seed	
+کھول		khol	3	verb	open (stem: with کر، سکنا، چکنا)	seed	
+بھیجنا		bhejna	4	verb	to send	seed	
+بھیجنے		bhejne|bhejnay	4	verb	send (oblique infinitive: send-ing)	seed	
+بھیجتا		bhejta	4	verb	send (habitual, m sg)	seed	
+بھیجتی		bhejti	4	verb	send (habitual, f)	seed	
+بھیجتے		bhejte|bhejtay	4	verb	send (habitual, m pl)	seed	
+بھیجا		bheja	4	verb	send (past, m sg)	seed	
+بھیجی		bheji	3	verb	send (past, f sg)	seed	
+بھیجے		bheje|bhejay	4	verb	send (past m pl; subjunctive sg)	seed	
+بھیجیں		bhejen|bhejain|bhejein	3	verb	send (subjunctive/polite pl; past f pl)	seed	
+بھیجو		bhejo	3	verb	send (imperative, tum)	seed	
+بھیج		bhej	3	verb	send (stem: with کر، سکنا، چکنا)	seed	
+چھوڑنا		chhorna|chorna|chhodna	4	verb	to leave, let go	seed	
+چھوڑنے		chhorne|chhornay|chorne|chornay|chhodne|chhodnay	4	verb	leave, let go (oblique infinitive: leave, let go-ing)	seed	
+چھوڑتا		chhorta|chorta|chhodta	4	verb	leave, let go (habitual, m sg)	seed	
+چھوڑتی		chhorti|chorti|chhodti	4	verb	leave, let go (habitual, f)	seed	
+چھوڑتے		chhorte|chhortay|chorte|chortay|chhodte|chhodtay	4	verb	leave, let go (habitual, m pl)	seed	
+چھوڑا		chhora|chora|chhoda	4	verb	leave, let go (past, m sg)	seed	
+چھوڑی		chhori|chori|chhodi	3	verb	leave, let go (past, f sg)	seed	
+چھوڑے		chhore|chhoray|chore|choray|chhode|chhoday	4	verb	leave, let go (past m pl; subjunctive sg)	seed	
+چھوڑیں		chhoren|chhorain|chhorein|choren|chorain|chorein|chhoden|chhodain|chhodein	3	verb	leave, let go (subjunctive/polite pl; past f pl)	seed	
+چھوڑو		chhoro|choro|chhodo	3	verb	leave, let go (imperative, tum)	seed	
+چھوڑ		chhor|chor|chhod	3	verb	leave, let go (stem: with کر، سکنا، چکنا)	seed	
+پکڑنا		pakarna|pakadna	3	verb	to catch, hold	seed	
+پکڑنے		pakarne|pakarnay|pakadne|pakadnay	3	verb	catch, hold (oblique infinitive: catch, hold-ing)	seed	
+پکڑتا		pakarta|pakadta	3	verb	catch, hold (habitual, m sg)	seed	
+پکڑتی		pakarti|pakadti	3	verb	catch, hold (habitual, f)	seed	
+پکڑتے		pakarte|pakartay|pakadte|pakadtay	3	verb	catch, hold (habitual, m pl)	seed	
+پکڑا		pakra|pakda|pakara	3	verb	catch, hold (past, m sg)	seed	
+پکڑے		pakre|pakde|pakare	3	verb	catch, hold (past m pl; subjunctive sg)	seed	
+پکڑ		pakar|pakad	2	verb	catch, hold (stem: with کر، سکنا، چکنا)	seed	
+نکالنا		nikaalna|nikalna	3	verb	to take out, extract	seed	
+نکالنے		nikaalne|nikaalnay|nikalne|nikalnay	3	verb	take out, extract (oblique infinitive: take out, extract-ing)	seed	
+نکالتا		nikaalta|nikalta	3	verb	take out, extract (habitual, m sg)	seed	
+نکالتی		nikaalti|nikalti	3	verb	take out, extract (habitual, f)	seed	
+نکالتے		nikaalte|nikaaltay|nikalte|nikaltay	3	verb	take out, extract (habitual, m pl)	seed	
+نکالا		nikaala|nikala	3	verb	take out, extract (past, m sg)	seed	
+نکالے		nikaale|nikaalay|nikale|nikalay	3	verb	take out, extract (past m pl; subjunctive sg)	seed	
+نکال		nikaal|nikal	2	verb	take out, extract (stem: with کر، سکنا، چکنا)	seed	
+ڈالنا		daalna|dalna	4	verb	to put, pour	seed	
+ڈالنے		daalne|daalnay|dalne|dalnay	4	verb	put, pour (oblique infinitive: put, pour-ing)	seed	
+ڈالتا		daalta|dalta	4	verb	put, pour (habitual, m sg)	seed	
+ڈالتی		daalti|dalti	4	verb	put, pour (habitual, f)	seed	
+ڈالتے		daalte|daaltay|dalte|daltay	4	verb	put, pour (habitual, m pl)	seed	
+ڈالا		daala|dala	4	verb	put, pour (past, m sg)	seed	
+ڈالی		daali|dali	3	verb	put, pour (past, f sg)	seed	
+ڈالے		daale|daalay|dale|dalay	4	verb	put, pour (past m pl; subjunctive sg)	seed	
+ڈالیں		daalen|daalain|daalein|dalen|dalain|dalein	3	verb	put, pour (subjunctive/polite pl; past f pl)	seed	
+ڈالو		daalo|dalo	3	verb	put, pour (imperative, tum)	seed	
+ڈال		daal|dal	3	verb	put, pour (stem: with کر، سکنا، چکنا)	seed	
+جوڑنا		jorna|jodna	3	verb	to join, add	seed	
+جوڑنے		jorne|jornay|jodne|jodnay	3	verb	join, add (oblique infinitive: join, add-ing)	seed	
+جوڑتا		jorta|jodta	3	verb	join, add (habitual, m sg)	seed	
+جوڑتی		jorti|jodti	3	verb	join, add (habitual, f)	seed	
+جوڑتے		jorte|jortay|jodte|jodtay	3	verb	join, add (habitual, m pl)	seed	
+جوڑا		jora|joda	3	verb	join, add (past, m sg)	seed	
+جوڑے		jore|joray|jode|joday	3	verb	join, add (past m pl; subjunctive sg)	seed	
+جوڑ		jor|jod	2	verb	join, add (stem: with کر، سکنا، چکنا)	seed	
+توڑنا		torna|todna	3	verb	to break (something)	seed	
+توڑنے		torne|tornay|todne|todnay	3	verb	break (something) (oblique infinitive: break (something)-ing)	seed	
+توڑتا		torta|todta	3	verb	break (something) (habitual, m sg)	seed	
+توڑتی		torti|todti	3	verb	break (something) (habitual, f)	seed	
+توڑتے		torte|tortay|todte|todtay	3	verb	break (something) (habitual, m pl)	seed	
+توڑا		tora|toda	3	verb	break (something) (past, m sg)	seed	
+توڑے		tore|toray|tode|today	3	verb	break (something) (past m pl; subjunctive sg)	seed	
+توڑ		tor|tod	2	verb	break (something) (stem: with کر، سکنا، چکنا)	seed	
+ٹوٹنا		tootna|tutna	3	verb	to break, be broken	seed	
+ٹوٹنے		tootne|tootnay|tutne|tutnay	3	verb	break, be broken (oblique infinitive: break, be broken-ing)	seed	
+ٹوٹتا		tootta|tutta	3	verb	break, be broken (habitual, m sg)	seed	
+ٹوٹتی		tootti|tutti	3	verb	break, be broken (habitual, f)	seed	
+ٹوٹتے		tootte|toottay|tutte|tuttay	3	verb	break, be broken (habitual, m pl)	seed	
+ٹوٹا		toota|tuta	3	verb	break, be broken (past, m sg)	seed	
+ٹوٹے		toote|tootay|tute|tutay	3	verb	break, be broken (past m pl; subjunctive sg)	seed	
+ٹوٹ		toot|tut	2	verb	break, be broken (stem: with کر، سکنا، چکنا)	seed	
+بچنا		bachna	3	verb	to be saved, escape	seed	
+بچنے		bachne|bachnay	3	verb	be saved, escape (oblique infinitive: be saved, escape-ing)	seed	
+بچتا		bachta	3	verb	be saved, escape (habitual, m sg)	seed	
+بچتی		bachti	3	verb	be saved, escape (habitual, f)	seed	
+بچتے		bachte|bachtay	3	verb	be saved, escape (habitual, m pl)	seed	
+بچا		bacha	3	verb	be saved, escape (past, m sg); save, rescue (stem: with کر، سکنا، چکنا)	seed	
+بچے		bache|bachay	4	verb|noun-m	be saved, escape (past m pl; subjunctive sg); child, boy (plural/oblique)	seed	
+بچ		bach	2	verb	be saved, escape (stem: with کر، سکنا، چکنا)	seed	
+گزرنا		guzarna	4	verb	to pass (time or place)	seed	
+گزرنے		guzarne|guzarnay	4	verb	pass (time or place) (oblique infinitive: pass (time or place)-ing)	seed	
+گزرتا		guzarta	4	verb	pass (time or place) (habitual, m sg)	seed	
+گزرتی		guzarti	4	verb	pass (time or place) (habitual, f)	seed	
+گزرتے		guzarte|guzartay	4	verb	pass (time or place) (habitual, m pl)	seed	
+گزرا		guzra|guzara	4	verb	pass (time or place) (past, m sg)	seed	
+گزری		guzri|guzari	3	verb	pass (time or place) (past, f sg)	seed	
+گزرے		guzre|guzray|guzare	4	verb	pass (time or place) (past m pl; subjunctive sg)	seed	
+گزریں		guzren|guzrein|guzaren	3	verb	pass (time or place) (subjunctive/polite pl; past f pl)	seed	
+گزرو		guzro|guzaro	3	verb	pass (time or place) (imperative, tum)	seed	
+گزر		guzar	3	verb	pass (time or place) (stem: with کر، سکنا، چکنا)	seed	
+گزارنا		guzaarna|guzarna	3	verb	to spend (time)	seed	
+گزارنے		guzaarne|guzaarnay|guzarne|guzarnay	3	verb	spend (time) (oblique infinitive: spend (time)-ing)	seed	
+گزارتا		guzaarta|guzarta	3	verb	spend (time) (habitual, m sg)	seed	
+گزارتی		guzaarti|guzarti	3	verb	spend (time) (habitual, f)	seed	
+گزارتے		guzaarte|guzaartay|guzarte|guzartay	3	verb	spend (time) (habitual, m pl)	seed	
+گزارا		guzaara|guzara	3	verb	spend (time) (past, m sg)	seed	
+گزارے		guzaare|guzaaray|guzare|guzaray	3	verb	spend (time) (past m pl; subjunctive sg)	seed	
+گزار		guzaar|guzar	2	verb	spend (time) (stem: with کر، سکنا، چکنا)	seed	
+بھرنا		bharna	3	verb	to fill	seed	
+بھرنے		bharne|bharnay	3	verb	fill (oblique infinitive: fill-ing)	seed	
+بھرتا		bharta	3	verb	fill (habitual, m sg)	seed	
+بھرتی		bharti	3	verb	fill (habitual, f)	seed	
+بھرتے		bharte|bhartay	3	verb	fill (habitual, m pl)	seed	
+بھرا		bhara	3	verb	fill (past, m sg)	seed	
+بھرے		bhare|bharay	3	verb	fill (past m pl; subjunctive sg)	seed	
+بھر		bhar	2	verb	fill (stem: with کر، سکنا، چکنا)	seed	
+چننا		chunna	3	verb	to choose	seed	
+چننے		chunne|chunnay	3	verb	choose (oblique infinitive: choose-ing)	seed	
+چنتا		chunta	3	verb	choose (habitual, m sg)	seed	
+چنتی		chunti	3	verb	choose (habitual, f)	seed	
+چنتے		chunte|chuntay	3	verb	choose (habitual, m pl)	seed	
+چنا		chuna	3	verb	choose (past, m sg)	seed	
+چنے		chune|chunay	3	verb	choose (past m pl; subjunctive sg)	seed	
+چن		chun	2	verb	choose (stem: with کر، سکنا، چکنا)	seed	
+کاٹنا		kaatna|katna	3	verb	to cut	seed	
+کاٹنے		kaatne|kaatnay|katne|katnay	3	verb	cut (oblique infinitive: cut-ing)	seed	
+کاٹتا		kaatta|katta	3	verb	cut (habitual, m sg)	seed	
+کاٹتی		kaatti|katti	3	verb	cut (habitual, f)	seed	
+کاٹتے		kaatte|kaattay|katte|kattay	3	verb	cut (habitual, m pl)	seed	
+کاٹا		kaata|kata	3	verb	cut (past, m sg)	seed	
+کاٹے		kaate|kaatay|kate|katay	3	verb	cut (past m pl; subjunctive sg)	seed	
+کاٹ		kaat|kat	2	verb	cut (stem: with کر، سکنا، چکنا)	seed	
+لوٹنا		lautna|lotna	3	verb	to return, come back	seed	
+لوٹنے		lautne|lautnay|lotne|lotnay	3	verb	return, come back (oblique infinitive: return, come back-ing)	seed	
+لوٹتا		lautta|lotta	3	verb	return, come back (habitual, m sg)	seed	
+لوٹتی		lautti|lotti	3	verb	return, come back (habitual, f)	seed	
+لوٹتے		lautte|lauttay|lotte|lottay	3	verb	return, come back (habitual, m pl)	seed	
+لوٹا		lauta|lota	3	verb	return, come back (past, m sg)	seed	
+لوٹے		laute|lautay|lote|lotay	3	verb	return, come back (past m pl; subjunctive sg)	seed	
+لوٹ		laut|lot	2	verb	return, come back (stem: with کر، سکنا، چکنا)	seed	
+گننا		ginna	3	verb	to count	seed	
+گننے		ginne|ginnay	3	verb	count (oblique infinitive: count-ing)	seed	
+گنتا		ginta	3	verb	count (habitual, m sg)	seed	
+گنتی		ginti	3	verb	count (habitual, f)	seed	
+گنتے		ginte|gintay	3	verb	count (habitual, m pl)	seed	
+گنا		gina	3	verb	count (past, m sg)	seed	
+گنے		gine|ginay	3	verb	count (past m pl; subjunctive sg)	seed	
+گن		gin	2	verb	count (stem: with کر، سکنا، چکنا)	seed	
+جانچنا		jaanchna|janchna	3	verb	to check, examine	seed	
+جانچنے		jaanchne|jaanchnay|janchne|janchnay	3	verb	check, examine (oblique infinitive: check, examine-ing)	seed	
+جانچتا		jaanchta|janchta	3	verb	check, examine (habitual, m sg)	seed	
+جانچتی		jaanchti|janchti	3	verb	check, examine (habitual, f)	seed	
+جانچتے		jaanchte|jaanchtay|janchte|janchtay	3	verb	check, examine (habitual, m pl)	seed	
+جانچا		jaancha|jancha	3	verb	check, examine (past, m sg)	seed	
+جانچے		jaanche|jaanchay|janche|janchay	3	verb	check, examine (past m pl; subjunctive sg)	seed	
+جانچ		jaanch|janch	2	verb	check, examine (stem: with کر، سکنا، چکنا)	seed	
+ٹھہرنا		theharna|thaharna	3	verb	to stay, wait	seed	
+ٹھہرنے		theharne|theharnay|thaharne|thaharnay	3	verb	stay, wait (oblique infinitive: stay, wait-ing)	seed	
+ٹھہرتا		theharta|thaharta	3	verb	stay, wait (habitual, m sg)	seed	
+ٹھہرتی		theharti|thaharti	3	verb	stay, wait (habitual, f)	seed	
+ٹھہرتے		theharte|thehartay|thaharte|thahartay	3	verb	stay, wait (habitual, m pl)	seed	
+ٹھہرا		thehra|thahra|thehara	3	verb	stay, wait (past, m sg)	seed	
+ٹھہرے		thehre|thahre|thehare	3	verb	stay, wait (past m pl; subjunctive sg)	seed	
+ٹھہر		thehar|thahar	2	verb	stay, wait (stem: with کر، سکنا، چکنا)	seed	
+چڑھنا		charhna|chadhna	3	verb	to climb, rise	seed	
+چڑھنے		charhne|charhnay|chadhne|chadhnay	3	verb	climb, rise (oblique infinitive: climb, rise-ing)	seed	
+چڑھتا		charhta|chadhta	3	verb	climb, rise (habitual, m sg)	seed	
+چڑھتی		charhti|chadhti	3	verb	climb, rise (habitual, f)	seed	
+چڑھتے		charhte|charhtay|chadhte|chadhtay	3	verb	climb, rise (habitual, m pl)	seed	
+چڑھا		charha|chadha	3	verb	climb, rise (past, m sg)	seed	
+چڑھے		charhe|charhay|chadhe|chadhay	3	verb	climb, rise (past m pl; subjunctive sg)	seed	
+چڑھ		charh|chadh	2	verb	climb, rise (stem: with کر، سکنا، چکنا)	seed	
+اترنا		utarna	3	verb	to get down, descend	seed	
+اترنے		utarne|utarnay	3	verb	get down, descend (oblique infinitive: get down, descend-ing)	seed	
+اترتا		utarta	3	verb	get down, descend (habitual, m sg)	seed	
+اترتی		utarti	3	verb	get down, descend (habitual, f)	seed	
+اترتے		utarte|utartay	3	verb	get down, descend (habitual, m pl)	seed	
+اترا		utra|utara	3	verb	get down, descend (past, m sg)	seed	
+اترے		utre|utray|utare	3	verb	get down, descend (past m pl; subjunctive sg)	seed	
+اتر		utar	2	verb	get down, descend (stem: with کر، سکنا، چکنا)	seed	
+اتارنا		utaarna|utarna	3	verb	to take off, bring down	seed	
+اتارنے		utaarne|utaarnay|utarne|utarnay	3	verb	take off, bring down (oblique infinitive: take off, bring down-ing)	seed	
+اتارتا		utaarta|utarta	3	verb	take off, bring down (habitual, m sg)	seed	
+اتارتی		utaarti|utarti	3	verb	take off, bring down (habitual, f)	seed	
+اتارتے		utaarte|utaartay|utarte|utartay	3	verb	take off, bring down (habitual, m pl)	seed	
+اتارا		utaara|utara	3	verb	take off, bring down (past, m sg)	seed	
+اتارے		utaare|utaaray|utare|utaray	3	verb	take off, bring down (past m pl; subjunctive sg)	seed	
+اتار		utaar|utar	2	verb	take off, bring down (stem: with کر، سکنا، چکنا)	seed	
+ڈرنا		darna	3	verb	to fear, be afraid	seed	
+ڈرنے		darne|darnay	3	verb	fear, be afraid (oblique infinitive: fear, be afraid-ing)	seed	
+ڈرتا		darta	3	verb	fear, be afraid (habitual, m sg)	seed	
+ڈرتی		darti	3	verb	fear, be afraid (habitual, f)	seed	
+ڈرتے		darte|dartay	3	verb	fear, be afraid (habitual, m pl)	seed	
+ڈرا		dara	3	verb	fear, be afraid (past, m sg)	seed	
+ڈرے		dare|daray	3	verb	fear, be afraid (past m pl; subjunctive sg)	seed	
+ڈر		dar|darr	3	verb|noun-m	fear, be afraid (stem: with کر، سکنا، چکنا); fear	seed	
+چھپنا		chhapna|chhupna	3	verb	to be printed; hide	seed	
+چھپنے		chhapne|chhapnay|chhupne|chhupnay	3	verb	be printed; hide (oblique infinitive: be printed; hide-ing)	seed	
+چھپتا		chhapta|chhupta	3	verb	be printed; hide (habitual, m sg)	seed	
+چھپتی		chhapti|chhupti	3	verb	be printed; hide (habitual, f)	seed	
+چھپتے		chhapte|chhaptay|chhupte|chhuptay	3	verb	be printed; hide (habitual, m pl)	seed	
+چھپا		chhapa|chhupa	3	verb	be printed; hide (past, m sg)	seed	
+چھپے		chhape|chhapay|chhupe|chhupay	3	verb	be printed; hide (past m pl; subjunctive sg)	seed	
+چھپ		chhap|chhup	2	verb	be printed; hide (stem: with کر، سکنا، چکنا)	seed	
+جلنا		jalna	3	verb	to burn	seed	
+جلنے		jalne|jalnay	3	verb	burn (oblique infinitive: burn-ing)	seed	
+جلتا		jalta	3	verb	burn (habitual, m sg)	seed	
+جلتی		jalti	3	verb	burn (habitual, f)	seed	
+جلتے		jalte|jaltay	3	verb	burn (habitual, m pl)	seed	
+جلا		jala	3	verb	burn (past, m sg); burn (something), light (stem: with کر، سکنا، چکنا)	seed	
+جلے		jale|jalay	3	verb	burn (past m pl; subjunctive sg)	seed	
+جل		jal	2	verb	burn (stem: with کر، سکنا، چکنا)	seed	
+مانگنا		maangna|mangna	4	verb	to ask for, request	seed	
+مانگنے		maangne|maangnay|mangne|mangnay	4	verb	ask for, request (oblique infinitive: ask for, request-ing)	seed	
+مانگتا		maangta|mangta	4	verb	ask for, request (habitual, m sg)	seed	
+مانگتی		maangti|mangti	4	verb	ask for, request (habitual, f)	seed	
+مانگتے		maangte|maangtay|mangte|mangtay	4	verb	ask for, request (habitual, m pl)	seed	
+مانگا		maanga|manga	4	verb	ask for, request (past, m sg)	seed	
+مانگی		maangi|mangi	3	verb	ask for, request (past, f sg)	seed	
+مانگے		maange|maangay|mange|mangay	4	verb	ask for, request (past m pl; subjunctive sg)	seed	
+مانگیں		maangen|maangain|maangein|mangen|mangain|mangein	3	verb	ask for, request (subjunctive/polite pl; past f pl)	seed	
+مانگو		maango|mango	3	verb	ask for, request (imperative, tum)	seed	
+مانگ		maang|mang	3	verb	ask for, request (stem: with کر، سکنا، چکنا)	seed	
+بھولنا		bhoolna|bhulna	4	verb	to forget	seed	
+بھولنے		bhoolne|bhoolnay|bhulne|bhulnay	4	verb	forget (oblique infinitive: forget-ing)	seed	
+بھولتا		bhoolta|bhulta	4	verb	forget (habitual, m sg)	seed	
+بھولتی		bhoolti|bhulti	4	verb	forget (habitual, f)	seed	
+بھولتے		bhoolte|bhooltay|bhulte|bhultay	4	verb	forget (habitual, m pl)	seed	
+بھولا		bhoola|bhula	4	verb	forget (past, m sg)	seed	
+بھولی		bhooli|bhuli	3	verb	forget (past, f sg)	seed	
+بھولے		bhoole|bhoolay|bhule|bhulay	4	verb	forget (past m pl; subjunctive sg)	seed	
+بھولیں		bhoolen|bhoolain|bhoolein|bhulen|bhulain|bhulein	3	verb	forget (subjunctive/polite pl; past f pl)	seed	
+بھولو		bhoolo|bhulo	3	verb	forget (imperative, tum)	seed	
+بھول		bhool|bhul	3	verb	forget (stem: with کر، سکنا، چکنا)	seed	
+خریدنا		khareedna|kharidna	4	verb	to buy	seed	
+خریدنے		khareedne|khareednay|kharidne|kharidnay	4	verb	buy (oblique infinitive: buy-ing)	seed	
+خریدتا		khareedta|kharidta	4	verb	buy (habitual, m sg)	seed	
+خریدتی		khareedti|kharidti	4	verb	buy (habitual, f)	seed	
+خریدتے		khareedte|khareedtay|kharidte|kharidtay	4	verb	buy (habitual, m pl)	seed	
+خریدا		khareeda|kharida	4	verb	buy (past, m sg)	seed	
+خریدی		khareedi|kharidi	3	verb	buy (past, f sg)	seed	
+خریدے		khareede|khareeday|kharide|khariday	4	verb	buy (past m pl; subjunctive sg)	seed	
+خریدیں		khareeden|khareedain|khareedein|khariden|kharidain|kharidein	3	verb	buy (subjunctive/polite pl; past f pl)	seed	
+خریدو		khareedo|kharido	3	verb	buy (imperative, tum)	seed	
+خرید		khareed|kharid	3	verb	buy (stem: with کر، سکنا، چکنا)	seed	
+بیچنا		bechna	3	verb	to sell	seed	
+بیچنے		bechne|bechnay	3	verb	sell (oblique infinitive: sell-ing)	seed	
+بیچتا		bechta	3	verb	sell (habitual, m sg)	seed	
+بیچتی		bechti	3	verb	sell (habitual, f)	seed	
+بیچتے		bechte|bechtay	3	verb	sell (habitual, m pl)	seed	
+بیچا		becha	3	verb	sell (past, m sg)	seed	
+بیچے		beche|bechay	3	verb	sell (past m pl; subjunctive sg)	seed	
+چاہنا		chahna|chaahna	5	verb	to want	seed	
+چاہنے		chahne|chahnay|chaahne|chaahnay	5	verb	want (oblique infinitive: want-ing)	seed	
+چاہتا		chahta|chaahta	5	verb	want (habitual, m sg)	seed	
+چاہتی		chahti|chaahti	5	verb	want (habitual, f)	seed	
+چاہتے		chahte|chahtay|chaahte|chaahtay	5	verb	want (habitual, m pl)	seed	
+چاہا		chaha|chaaha	5	verb	want (past, m sg)	seed	
+چاہی		chahi|chaahi	4	verb	want (past, f sg)	seed	
+چاہیں		chahen|chahain|chahein|chaahen|chaahain|chaahein	4	verb	want (subjunctive/polite pl; past f pl)	seed	
+چاہوں		chahun|chahoon|chaahun|chaahoon	3	verb	want (subjunctive, I)	seed	
+چاہو		chaho|chaaho	4	verb	want (imperative, tum)	seed	
+چاہ		chah|chaah	4	verb	want (stem: with کر، سکنا، چکنا)	seed	
+پھیلنا		phailna|phelna	3	verb	to spread	seed	
+پھیلنے		phailne|phailnay|phelne|phelnay	3	verb	spread (oblique infinitive: spread-ing)	seed	
+پھیلتا		phailta|phelta	3	verb	spread (habitual, m sg)	seed	
+پھیلتی		phailti|phelti	3	verb	spread (habitual, f)	seed	
+پھیلتے		phailte|phailtay|phelte|pheltay	3	verb	spread (habitual, m pl)	seed	
+پھیلا		phaila|phela	3	verb	spread (past, m sg); spread (something) (stem: with کر، سکنا، چکنا)	seed	
+پھیلے		phaile|phailay|phele|phelay	3	verb	spread (past m pl; subjunctive sg)	seed	
+پھیل		phail|phel	2	verb	spread (stem: with کر، سکنا، چکنا)	seed	
+پڑنا		parna|padna	4	verb	to have to, fall, lie	seed	
+پڑنے		parne|parnay|padne|padnay	4	verb	have to, fall, lie (oblique infinitive: have to, fall, lie-ing)	seed	
+پڑتا		parta|padta	4	verb	have to, fall, lie (habitual, m sg)	seed	
+پڑتی		parti|padti	4	verb	have to, fall, lie (habitual, f)	seed	
+پڑتے		parte|partay|padte|padtay	4	verb	have to, fall, lie (habitual, m pl)	seed	
+پڑا		para|pada	4	verb	have to, fall, lie (past, m sg)	seed	
+پڑی		pari|padi	3	verb	have to, fall, lie (past, f sg)	seed	
+پڑے		pare|paray|pade|paday	4	verb	have to, fall, lie (past m pl; subjunctive sg)	seed	
+پڑیں		paren|parain|parein|paden|padain|padein	3	verb	have to, fall, lie (subjunctive/polite pl; past f pl)	seed	
+پڑ		par|pad	3	verb	have to, fall, lie (stem: with کر، سکنا، چکنا)	seed	
+سکنا		sakna	5	verb	to be able to, can	seed	
+سکنے		sakne|saknay	5	verb	be able to, can (oblique infinitive: be able to, can-ing)	seed	
+سکتا		sakta	5	verb	be able to, can (habitual, m sg)	seed	
+سکتی		sakti	5	verb	be able to, can (habitual, f)	seed	
+سکتے		sakte|saktay	5	verb	be able to, can (habitual, m pl)	seed	
+سکا		saka	5	verb	be able to, can (past, m sg)	seed	
+سکی		saki	4	verb	be able to, can (past, f sg)	seed	
+سکے		sake|sakay	5	verb	be able to, can (past m pl; subjunctive sg)	seed	
+سکیں		saken|sakain|sakein	4	verb	be able to, can (subjunctive/polite pl; past f pl)	seed	
+سکوں		sakun|sakoon	3	verb	be able to, can (subjunctive, I)	seed	
+سکو		sako	4	verb	be able to, can (imperative, tum)	seed	
+بتانا		batana	5	verb	to tell	seed	
+بتانے		batane|batanay	5	verb	tell (oblique infinitive: tell-ing)	seed	
+بتاتا		batata	5	verb	tell (habitual, m sg)	seed	
+بتاتی		batati	5	verb	tell (habitual, f)	seed	
+بتاتے		batate|batatay	5	verb	tell (habitual, m pl)	seed	
+بتایا		bataya	5	verb	tell (past, m sg)	seed	
+بتائی		batai|batayi	4	verb	tell (past, f sg)	seed	
+بتائے		batae|bataye	5	verb	tell (past m pl; subjunctive sg)	seed	
+بتائیں		bataen|batain|batayen	4	verb	tell (subjunctive/polite pl; past f pl)	seed	
+بتاؤں		bataun|bataoon	3	verb	tell (subjunctive, I)	seed	
+بتاؤ		batao	4	verb	tell (imperative, tum)	seed	
+بتائیے		bataiye|bataie	3	verb	tell (polite imperative)	seed	
+بتا		bata	4	verb	tell (stem: with کر، سکنا، چکنا)	seed	
+بتانی		batani	3	verb	to tell (f infinitive)	seed	
+بنانا		banana	5	verb	to make	seed	
+بنانے		banane|bananay	5	verb	make (oblique infinitive: make-ing)	seed	
+بناتا		banata	5	verb	make (habitual, m sg)	seed	
+بناتی		banati	5	verb	make (habitual, f)	seed	
+بناتے		banate|banatay	5	verb	make (habitual, m pl)	seed	
+بنایا		banaya	5	verb	make (past, m sg)	seed	
+بنائی		banai|banayi	4	verb	make (past, f sg)	seed	
+بنائے		banae|banaye	5	verb	make (past m pl; subjunctive sg)	seed	
+بنائیں		banaen|banain|banayen	4	verb	make (subjunctive/polite pl; past f pl)	seed	
+بناؤں		banaun|banaoon	3	verb	make (subjunctive, I)	seed	
+بناؤ		banao	4	verb	make (imperative, tum)	seed	
+بنائیے		banaiye|banaie	3	verb	make (polite imperative)	seed	
+بنانی		banani	3	verb	to make (f infinitive)	seed	
+سکھانا		sikhana	3	verb	to teach (a skill)	seed	
+سکھانے		sikhane|sikhanay	3	verb	teach (a skill) (oblique infinitive: teach (a skill)-ing)	seed	
+سکھاتا		sikhata	3	verb	teach (a skill) (habitual, m sg)	seed	
+سکھاتی		sikhati	3	verb	teach (a skill) (habitual, f)	seed	
+سکھاتے		sikhate|sikhatay	3	verb	teach (a skill) (habitual, m pl)	seed	
+سکھایا		sikhaya	3	verb	teach (a skill) (past, m sg)	seed	
+سکھائے		sikhae|sikhaye	3	verb	teach (a skill) (past m pl; subjunctive sg)	seed	
+سکھا		sikha	2	verb	teach (a skill) (stem: with کر، سکنا، چکنا)	seed	
+دکھانا		dikhana	4	verb	to show	seed	
+دکھانے		dikhane|dikhanay	4	verb	show (oblique infinitive: show-ing)	seed	
+دکھاتا		dikhata	4	verb	show (habitual, m sg)	seed	
+دکھاتی		dikhati	4	verb	show (habitual, f)	seed	
+دکھاتے		dikhate|dikhatay	4	verb	show (habitual, m pl)	seed	
+دکھایا		dikhaya	4	verb	show (past, m sg)	seed	
+دکھائی		dikhai|dikhayi	3	verb	show (past, f sg)	seed	
+دکھائے		dikhae|dikhaye	4	verb	show (past m pl; subjunctive sg)	seed	
+دکھائیں		dikhaen|dikhain|dikhayen	3	verb	show (subjunctive/polite pl; past f pl)	seed	
+دکھاؤ		dikhao	3	verb	show (imperative, tum)	seed	
+دکھا		dikha	3	verb	show (stem: with کر، سکنا، چکنا)	seed	
+اٹھانا		uthana	4	verb	to lift, raise	seed	
+اٹھانے		uthane|uthanay	4	verb	lift, raise (oblique infinitive: lift, raise-ing)	seed	
+اٹھاتا		uthata	4	verb	lift, raise (habitual, m sg)	seed	
+اٹھاتی		uthati	4	verb	lift, raise (habitual, f)	seed	
+اٹھاتے		uthate|uthatay	4	verb	lift, raise (habitual, m pl)	seed	
+اٹھایا		uthaya	4	verb	lift, raise (past, m sg)	seed	
+اٹھائی		uthai|uthayi	3	verb	lift, raise (past, f sg)	seed	
+اٹھائے		uthae|uthaye	4	verb	lift, raise (past m pl; subjunctive sg)	seed	
+اٹھائیں		uthaen|uthain|uthayen	3	verb	lift, raise (subjunctive/polite pl; past f pl)	seed	
+اٹھاؤ		uthao	3	verb	lift, raise (imperative, tum)	seed	
+لگانا		lagana	4	verb	to apply, attach, plant	seed	
+لگانے		lagane|laganay	4	verb	apply, attach, plant (oblique infinitive: apply, attach, plant-ing)	seed	
+لگاتا		lagata	4	verb	apply, attach, plant (habitual, m sg)	seed	
+لگاتی		lagati	4	verb	apply, attach, plant (habitual, f)	seed	
+لگاتے		lagate|lagatay	4	verb	apply, attach, plant (habitual, m pl)	seed	
+لگایا		lagaya	4	verb	apply, attach, plant (past, m sg)	seed	
+لگائی		lagai|lagayi	3	verb	apply, attach, plant (past, f sg)	seed	
+لگائے		lagae|lagaye	4	verb	apply, attach, plant (past m pl; subjunctive sg)	seed	
+لگائیں		lagaen|lagain|lagayen	3	verb	apply, attach, plant (subjunctive/polite pl; past f pl)	seed	
+لگاؤ		lagao	3	verb	apply, attach, plant (imperative, tum)	seed	
+چلانا		chalana	4	verb	to run, drive, operate	seed	
+چلانے		chalane|chalanay	4	verb	run, drive, operate (oblique infinitive: run, drive, operate-ing)	seed	
+چلاتا		chalata	4	verb	run, drive, operate (habitual, m sg)	seed	
+چلاتی		chalati	4	verb	run, drive, operate (habitual, f)	seed	
+چلاتے		chalate|chalatay	4	verb	run, drive, operate (habitual, m pl)	seed	
+چلایا		chalaya	4	verb	run, drive, operate (past, m sg)	seed	
+چلائی		chalai|chalayi	3	verb	run, drive, operate (past, f sg)	seed	
+چلائے		chalae|chalaye	4	verb	run, drive, operate (past m pl; subjunctive sg)	seed	
+چلائیں		chalaen|chalain|chalayen	3	verb	run, drive, operate (subjunctive/polite pl; past f pl)	seed	
+چلاؤ		chalao	3	verb	run, drive, operate (imperative, tum)	seed	
+بچانا		bachana	3	verb	to save, rescue	seed	
+بچانے		bachane|bachanay	3	verb	save, rescue (oblique infinitive: save, rescue-ing)	seed	
+بچاتا		bachata	3	verb	save, rescue (habitual, m sg)	seed	
+بچاتی		bachati	3	verb	save, rescue (habitual, f)	seed	
+بچاتے		bachate|bachatay	3	verb	save, rescue (habitual, m pl)	seed	
+بچایا		bachaya	3	verb	save, rescue (past, m sg)	seed	
+بچائے		bachae|bachaye	3	verb	save, rescue (past m pl; subjunctive sg)	seed	
+بلانا		bulana	3	verb	to call, invite	seed	
+بلانے		bulane|bulanay	3	verb	call, invite (oblique infinitive: call, invite-ing)	seed	
+بلاتا		bulata	3	verb	call, invite (habitual, m sg)	seed	
+بلاتی		bulati	3	verb	call, invite (habitual, f)	seed	
+بلاتے		bulate|bulatay	3	verb	call, invite (habitual, m pl)	seed	
+بلایا		bulaya	3	verb	call, invite (past, m sg)	seed	
+بلائے		bulae|bulaye	3	verb	call, invite (past m pl; subjunctive sg)	seed	
+سمجھانا		samjhana	3	verb	to explain	seed	
+سمجھانے		samjhane|samjhanay	3	verb	explain (oblique infinitive: explain-ing)	seed	
+سمجھاتا		samjhata	3	verb	explain (habitual, m sg)	seed	
+سمجھاتی		samjhati	3	verb	explain (habitual, f)	seed	
+سمجھاتے		samjhate|samjhatay	3	verb	explain (habitual, m pl)	seed	
+سمجھایا		samjhaya	3	verb	explain (past, m sg)	seed	
+سمجھائے		samjhae|samjhaye	3	verb	explain (past m pl; subjunctive sg)	seed	
+پڑھانا		parhana|padhana	3	verb	to teach	seed	
+پڑھانے		parhane|parhanay|padhane|padhanay	3	verb	teach (oblique infinitive: teach-ing)	seed	
+پڑھاتا		parhata|padhata	3	verb	teach (habitual, m sg)	seed	
+پڑھاتی		parhati|padhati	3	verb	teach (habitual, f)	seed	
+پڑھاتے		parhate|parhatay|padhate|padhatay	3	verb	teach (habitual, m pl)	seed	
+پڑھایا		parhaya|padhaya	3	verb	teach (past, m sg)	seed	
+پڑھائے		parhae|parhaye|padhae|padhaye	3	verb	teach (past m pl; subjunctive sg)	seed	
+سنانا		sunana	4	verb	to tell (a story), recite	seed	
+سنانے		sunane|sunanay	4	verb	tell (a story), recite (oblique infinitive: tell (a story), recite-ing)	seed	
+سناتا		sunata	4	verb	tell (a story), recite (habitual, m sg)	seed	
+سناتی		sunati	4	verb	tell (a story), recite (habitual, f)	seed	
+سناتے		sunate|sunatay	4	verb	tell (a story), recite (habitual, m pl)	seed	
+سنایا		sunaya	4	verb	tell (a story), recite (past, m sg)	seed	
+سنائی		sunai|sunayi	3	verb	tell (a story), recite (past, f sg)	seed	
+سنائے		sunae|sunaye	4	verb	tell (a story), recite (past m pl; subjunctive sg)	seed	
+سنائیں		sunaen|sunain|sunayen	3	verb	tell (a story), recite (subjunctive/polite pl; past f pl)	seed	
+سناؤ		sunao	3	verb	tell (a story), recite (imperative, tum)	seed	
+منانا		manana	3	verb	to celebrate, persuade	seed	
+منانے		manane|mananay	3	verb	celebrate, persuade (oblique infinitive: celebrate, persuade-ing)	seed	
+مناتا		manata	3	verb	celebrate, persuade (habitual, m sg)	seed	
+مناتی		manati	3	verb	celebrate, persuade (habitual, f)	seed	
+مناتے		manate|manatay	3	verb	celebrate, persuade (habitual, m pl)	seed	
+منایا		manaya	3	verb	celebrate, persuade (past, m sg)	seed	
+منائے		manae|manaye	3	verb	celebrate, persuade (past m pl; subjunctive sg)	seed	
+منا		mana	2	verb	celebrate, persuade (stem: with کر، سکنا، چکنا)	seed	
+ملانا		milana	4	verb	to mix, connect	seed	
+ملانے		milane|milanay	4	verb	mix, connect (oblique infinitive: mix, connect-ing)	seed	
+ملاتا		milata	4	verb	mix, connect (habitual, m sg)	seed	
+ملاتی		milati	4	verb	mix, connect (habitual, f)	seed	
+ملاتے		milate|milatay	4	verb	mix, connect (habitual, m pl)	seed	
+ملایا		milaya	4	verb	mix, connect (past, m sg)	seed	
+ملائی		milai|milayi	3	verb	mix, connect (past, f sg)	seed	
+ملائے		milae|milaye	4	verb	mix, connect (past m pl; subjunctive sg)	seed	
+ملائیں		milaen|milain|milayen	3	verb	mix, connect (subjunctive/polite pl; past f pl)	seed	
+ملاؤ		milao	3	verb	mix, connect (imperative, tum)	seed	
+ہٹانا		hatana	3	verb	to remove	seed	
+ہٹانے		hatane|hatanay	3	verb	remove (oblique infinitive: remove-ing)	seed	
+ہٹاتا		hatata	3	verb	remove (habitual, m sg)	seed	
+ہٹاتی		hatati	3	verb	remove (habitual, f)	seed	
+ہٹاتے		hatate|hatatay	3	verb	remove (habitual, m pl)	seed	
+ہٹایا		hataya	3	verb	remove (past, m sg)	seed	
+ہٹائے		hatae|hataye	3	verb	remove (past m pl; subjunctive sg)	seed	
+ہٹا		hata	2	verb	remove (stem: with کر، سکنا، چکنا)	seed	
+جلانا		jalana	2	verb	to burn (something), light	seed	
+جلانے		jalane|jalanay	2	verb	burn (something), light (oblique infinitive: burn (something), light-ing)	seed	
+جلاتا		jalata	2	verb	burn (something), light (habitual, m sg)	seed	
+جلاتی		jalati	2	verb	burn (something), light (habitual, f)	seed	
+جلاتے		jalate|jalatay	2	verb	burn (something), light (habitual, m pl)	seed	
+جلایا		jalaya	2	verb	burn (something), light (past, m sg)	seed	
+جلائے		jalae|jalaye	2	verb	burn (something), light (past m pl; subjunctive sg)	seed	
+پہنچانا		pahunchana|pohnchana	3	verb	to deliver, convey	seed	
+پہنچانے		pahunchane|pahunchanay|pohnchane|pohnchanay	3	verb	deliver, convey (oblique infinitive: deliver, convey-ing)	seed	
+پہنچاتا		pahunchata|pohnchata	3	verb	deliver, convey (habitual, m sg)	seed	
+پہنچاتی		pahunchati|pohnchati	3	verb	deliver, convey (habitual, f)	seed	
+پہنچاتے		pahunchate|pahunchatay|pohnchate|pohnchatay	3	verb	deliver, convey (habitual, m pl)	seed	
+پہنچایا		pahunchaya|pohnchaya	3	verb	deliver, convey (past, m sg)	seed	
+پہنچائے		pahunchae|pahunchaye|pohnchae|pohnchaye	3	verb	deliver, convey (past m pl; subjunctive sg)	seed	
+بڑھانا		barhana|badhana	3	verb	to increase (something)	seed	
+بڑھانے		barhane|barhanay|badhane|badhanay	3	verb	increase (something) (oblique infinitive: increase (something)-ing)	seed	
+بڑھاتا		barhata|badhata	3	verb	increase (something) (habitual, m sg)	seed	
+بڑھاتی		barhati|badhati	3	verb	increase (something) (habitual, f)	seed	
+بڑھاتے		barhate|barhatay|badhate|badhatay	3	verb	increase (something) (habitual, m pl)	seed	
+بڑھایا		barhaya|badhaya	3	verb	increase (something) (past, m sg)	seed	
+بڑھائے		barhae|barhaye|badhae|badhaye	3	verb	increase (something) (past m pl; subjunctive sg)	seed	
+اپنانا		apnana	3	verb	to adopt	seed	
+اپنانے		apnane|apnanay	3	verb	adopt (oblique infinitive: adopt-ing)	seed	
+اپناتا		apnata	3	verb	adopt (habitual, m sg)	seed	
+اپناتی		apnati	3	verb	adopt (habitual, f)	seed	
+اپناتے		apnate|apnatay	3	verb	adopt (habitual, m pl)	seed	
+اپنایا		apnaya	3	verb	adopt (past, m sg)	seed	
+اپنائے		apnae|apnaye	3	verb	adopt (past m pl; subjunctive sg)	seed	
+کمانا		kamana	3	verb	to earn	seed	
+کمانے		kamane|kamanay	3	verb	earn (oblique infinitive: earn-ing)	seed	
+کماتا		kamata	3	verb	earn (habitual, m sg)	seed	
+کماتی		kamati	3	verb	earn (habitual, f)	seed	
+کماتے		kamate|kamatay	3	verb	earn (habitual, m pl)	seed	
+کمایا		kamaya	3	verb	earn (past, m sg)	seed	
+کمائے		kamae|kamaye	3	verb	earn (past m pl; subjunctive sg)	seed	
+کما		kama	2	verb	earn (stem: with کر، سکنا، چکنا)	seed	
+کھانا		khana|khaana	5	verb|noun-m	to eat; food, meal	seed	
+کھانے		khane|khanay	4	verb	eat (oblique infinitive: eat-ing)	seed	
+کھاتا		khata	4	verb	eat (habitual, m sg)	seed	
+کھاتی		khati	4	verb	eat (habitual, f)	seed	
+کھاتے		khate|khatay	4	verb	eat (habitual, m pl)	seed	
+کھایا		khaya	4	verb	eat (past, m sg)	seed	
+کھائی		khai|khayi	3	verb	eat (past, f sg)	seed	
+کھائے		khae|khaye	4	verb	eat (past m pl; subjunctive sg)	seed	
+کھائیں		khaen|khain|khayen	3	verb	eat (subjunctive/polite pl; past f pl)	seed	
+کھاؤ		khao	3	verb	eat (imperative, tum)	seed	
+کھا		kha	3	verb	eat (stem: with کر، سکنا، چکنا)	seed	
+پانا		pana	4	verb	to find, obtain, manage to	seed	
+پانے		pane|panay	4	verb	find, obtain, manage to (oblique infinitive: find, obtain, manage to-ing)	seed	
+پاتا		pata	4	verb	find, obtain, manage to (habitual, m sg)	seed	
+پاتی		pati	4	verb	find, obtain, manage to (habitual, f)	seed	
+پاتے		pate|patay	4	verb	find, obtain, manage to (habitual, m pl)	seed	
+پایا		paya	4	verb	find, obtain, manage to (past, m sg)	seed	
+پائی		pai|payi	3	verb	find, obtain, manage to (past, f sg)	seed	
+پائے		pae|paye	4	verb	find, obtain, manage to (past m pl; subjunctive sg)	seed	
+پائیں		paen|pain|payen	3	verb	find, obtain, manage to (subjunctive/polite pl; past f pl)	seed	
+پاؤ		pao|paao	3	verb|num	find, obtain, manage to (imperative, tum); quarter	seed	
+پا		pa	3	verb	find, obtain, manage to (stem: with کر، سکنا، چکنا)	seed	
+لانا		lana	4	verb	to bring	seed	
+لانے		lane|lanay	4	verb	bring (oblique infinitive: bring-ing)	seed	
+لاتا		lata	4	verb	bring (habitual, m sg)	seed	
+لاتی		lati	4	verb	bring (habitual, f)	seed	
+لاتے		late|latay	4	verb	bring (habitual, m pl)	seed	
+لایا		laya	4	verb	bring (past, m sg)	seed	
+لائی		lai|layi	3	verb	bring (past, f sg)	seed	
+لائے		lae|laye	4	verb	bring (past m pl; subjunctive sg)	seed	
+لائیں		laen|lain|layen	3	verb	bring (subjunctive/polite pl; past f pl)	seed	
+لاؤ		lao	3	verb	bring (imperative, tum)	seed	
+لا		la	3	verb	bring (stem: with کر، سکنا، چکنا)	seed	
+آنا		aana|ana	5	verb	to come	seed	
+آنے		aane|aanay|ane|anay	5	verb	come (oblique infinitive: come-ing)	seed	
+آتا		aata|ata	5	verb	come (habitual, m sg)	seed	
+آتی		aati|ati	5	verb	come (habitual, f)	seed	
+آتے		aate|aatay|ate|atay	5	verb	come (habitual, m pl)	seed	
+آیا		aaya|aya	5	verb	come (past, m sg)	seed	
+آئی		aai|aayi|ai|ayi	4	verb	come (past, f sg)	seed	
+آئے		aae|aaye|ae|aye	5	verb	come (past m pl; subjunctive sg)	seed	
+آئیں		aaen|aain|aayen|aen|ain|ayen	4	verb	come (subjunctive/polite pl; past f pl)	seed	
+آؤں		aaun|aaoon|aun|aoon	3	verb	come (subjunctive, I)	seed	
+آؤ		aao|ao	4	verb	come (imperative, tum)	seed	
+آئیے		aaiye|aaie|aiye|aie	3	verb	come (polite imperative)	seed	
+آ		aa|a	4	verb	come (stem: with کر، سکنا، چکنا)	seed	
+جانا		jana	5	verb	to go	seed	
+جاتا		jata	5	verb	go (habitual, m sg)	seed	
+جاتی		jati	5	verb	go (habitual, f)	seed	
+جاتے		jate|jatay	5	verb	go (habitual, m pl)	seed	
+جائے		jae|jaye	5	verb	go (subjunctive sg); passive helper (کیا جائے)	seed	the past m pl of جانا is گئے
+جائیں		jaen|jain|jayen	4	verb	go (subjunctive/polite pl)	seed	the past f pl of جانا is گئیں
+جاؤں		jaun|jaoon	3	verb	go (subjunctive, I)	seed	
+جاؤ		jao	4	verb	go (imperative, tum)	seed	
+جائیے		jaiye|jaie	3	verb	go (polite imperative)	seed	
+جا		ja	4	verb	go (stem: with کر، سکنا، چکنا)	seed	
+فرمانا		farmana	3	verb	to say (honorific)	seed	
+فرمانے		farmane|farmanay	3	verb	say (honorific) (oblique infinitive: say (honorific)-ing)	seed	
+فرماتا		farmata	3	verb	say (honorific) (habitual, m sg)	seed	
+فرماتی		farmati	3	verb	say (honorific) (habitual, f)	seed	
+فرماتے		farmate|farmatay	3	verb	say (honorific) (habitual, m pl)	seed	
+فرمایا		farmaya	3	verb	say (honorific) (past, m sg)	seed	
+فرمائے		farmae|farmaye	3	verb	say (honorific) (past m pl; subjunctive sg)	seed	
+فرما		farma	2	verb	say (honorific) (stem: with کر، سکنا، چکنا)	seed	
+پھیلانا		phailana	3	verb	to spread (something)	seed	
+پھیلانے		phailane|phailanay	3	verb	spread (something) (oblique infinitive: spread (something)-ing)	seed	
+پھیلاتا		phailata	3	verb	spread (something) (habitual, m sg)	seed	
+پھیلاتی		phailati	3	verb	spread (something) (habitual, f)	seed	
+پھیلاتے		phailate|phailatay	3	verb	spread (something) (habitual, m pl)	seed	
+پھیلایا		phailaya	3	verb	spread (something) (past, m sg)	seed	
+پھیلائے		phailae|phailaye	3	verb	spread (something) (past m pl; subjunctive sg)	seed	
+دہرانا		dohrana|duhrana	2	verb	to repeat	seed	
+دہرانے		dohrane|dohranay|duhrane|duhranay	2	verb	repeat (oblique infinitive: repeat-ing)	seed	
+دہراتا		dohrata|duhrata	2	verb	repeat (habitual, m sg)	seed	
+دہراتی		dohrati|duhrati	2	verb	repeat (habitual, f)	seed	
+دہراتے		dohrate|dohratay|duhrate|duhratay	2	verb	repeat (habitual, m pl)	seed	
+دہرایا		dohraya|duhraya	2	verb	repeat (past, m sg)	seed	
+دہرائے		dohrae|dohraye|duhrae|duhraye	2	verb	repeat (past m pl; subjunctive sg)	seed	
+دہرا		dohra|duhra	1	verb	repeat (stem: with کر، سکنا، چکنا)	seed	
+کروانا		karwana|karvana	3	verb	to get done, have done	seed	
+کروانے		karwane|karwanay|karvane|karvanay	3	verb	get done, have done (oblique infinitive: get done, have done-ing)	seed	
+کرواتا		karwata|karvata	3	verb	get done, have done (habitual, m sg)	seed	
+کرواتی		karwati|karvati	3	verb	get done, have done (habitual, f)	seed	
+کرواتے		karwate|karwatay|karvate|karvatay	3	verb	get done, have done (habitual, m pl)	seed	
+کروایا		karwaya|karvaya	3	verb	get done, have done (past, m sg)	seed	
+کروائے		karwae|karwaye|karvae|karvaye	3	verb	get done, have done (past m pl; subjunctive sg)	seed	
+کروا		karwa|karva	2	verb	get done, have done (stem: with کر، سکنا، چکنا)	seed	
+تحقیق	تَحْقِیق	tahqeeq|tehqiq|tahqiq	5	noun-f	research	seed	
+تحقیقات		tahqeeqat	4	noun-f	research (plural)	seed	
+کتاب	کِتاب	kitab|kitaab	5	noun-f	book	seed	
+کتابیں		kitaben|kitabain	4	noun-f	book (plural)	seed	
+کتابوں		kitabon	4	noun-f	book (oblique plural)	seed	
+جامعہ	جامِعہ	jamia|jaamia	3	noun-f	university	seed	
+یونیورسٹی		university|yunivarsiti	5	noun-f	university	seed	
+یونیورسٹیوں		universityon	4	noun-f	university (oblique plural)	seed	
+شکل	شَکْل	shakal|shakl	5	noun-f	figure, shape, form	seed	
+شکلیں		shaklen	4	noun-f	figure, shape, form (plural)	seed	
+شکلوں		shaklon	4	noun-f	figure, shape, form (oblique plural)	seed	
+فہرست	فِہْرِسْت	fehrist|fehrast	4	noun-f	list, table of contents	seed	
+تعریف	تَعْرِیف	tareef|tarif	4	noun-f	definition; praise	seed	
+اصطلاح	اِصْطِلاح	istilah|istilaah	3	noun-f	technical term	seed	
+اصطلاحات		istilahat	2	noun-f	technical term (plural)	seed	
+بحث	بَحْث	behas|bahas|bahs	4	noun-f	discussion, debate	seed	
+بحثیں		behsen	3	noun-f	discussion, debate (plural)	seed	
+تجویز	تَجْوِیز	tajweez|tajviz	3	noun-f	proposal, suggestion	seed	
+تجاویز		tajaweez	3	noun-f	proposals, suggestions (plural of تجویز)	seed	
+سفارشات		sifarishat	3	noun-f	recommendations (plural)	seed	
+سفارش	سِفارِش	sifarish	3	noun-f	recommendation	seed	
+رپورٹ		report|riport	4	noun-f	report	seed	
+رپورٹیں		reporten	3	noun-f	report (plural)	seed	
+دستاویز		dastawez|dastavez	3	noun-f	document	seed	
+دستاویزات		dastawezat	2	noun-f	document (plural)	seed	
+اشاعت	اِشاعَت	ishaat|ishaa'at	3	noun-f	publication	seed	
+کانفرنس		conference|kanfrans	3	noun-f	conference	seed	
+ورکشاپ		workshop	2	noun-f	workshop	seed	
+تعلیم	تَعْلِیم	taleem|talim	5	noun-f	education	seed	
+سائنس		science|sains	4	noun-f	science	seed	
+ٹیکنالوجی		technology|teknaloji	4	noun-f	technology	seed	
+انجینئرنگ		engineering	3	noun-f	engineering	seed	
+جماعت	جَماعَت	jamaat|jamat	4	noun-f	class, grade; party, group	seed	
+ڈگری		degree|digri	4	noun-f	degree	seed	
+فیس		fees|fee	3	noun-f	fee	seed	
+لیبارٹری		laboratory|lab	3	noun-f	laboratory	seed	
+لائبریری		library|laibreri	3	noun-f	library	seed	
+فائل		file|fail	3	noun-f	file	seed	
+تاریخ	تارِیخ	tareekh|tarikh	5	noun-f	date; history	seed	
+مدت	مُدَّت	muddat|mudat	4	noun-f	duration, period	seed	
+آبادی		abadi|aabadi	4	noun-f	population	seed	
+تعداد	تَعْداد	tadaad|tadad	5	noun-f	number, quantity	seed	
+شرح	شَرْح	sharah|sharh	4	noun-f	rate; commentary	seed	
+کمی		kami|kammi	4	noun-f	decrease, shortage, lack	seed	
+تبدیلی		tabdeeli|tabdili	4	noun-f	change	seed	
+تبدیلیاں		tabdeeliyan	3	noun-f	change (plural)	seed	
+تبدیلیوں		tabdeeliyon	3	noun-f	change (oblique plural)	seed	
+ترقی	تَرَقّی	taraqqi|taraqi	4	noun-f	progress, development	seed	
+اہمیت		ahmiyat|ehmiyat	4	noun-f	importance	seed	
+ضرورت	ضَرُورَت	zaroorat|zarurat	5	noun-f	need, necessity	seed	
+صورت	صُورَت	soorat|surat	4	noun-f	form, situation, case	seed	
+صورتوں		sooraton	3	noun-f	form, situation, case (oblique plural)	seed	
+حالت	حالَت	halat|haalat	4	noun-f	condition, state	seed	
+وجہ	وَجْہ	wajah|waja	5	noun-f	reason, cause (کی وجہ سے = because of)	seed	
+وجوہات		wajoohat	4	noun-f	reasons, causes (plural of وجہ)	seed	
+بنیاد	بُنیاد	buniyad|bunyad	4	noun-f	basis, foundation	seed	
+سطح	سَطْح	satah|sateh	4	noun-f	level, surface	seed	
+حد	حَد	had	4	noun-f	limit, extent	seed	
+حدود		hudood	3	noun-f	limit, extent (plural)	seed	
+قسم	قِسْم	qism|kism	4	noun-f	type, kind	seed	قَسَم (qasam) = oath, also feminine
+اقسام	اَقْسام	aqsam	3	noun-f	types, kinds (plural of قسم)	seed	
+طرح	طَرَح	tarah|tarha	5	noun-f	way, manner (اس طرح = in this way)	seed	
+مثال	مِثال	misal|misaal	5	noun-f	example	seed	
+مثالیں		misalen	4	noun-f	example (plural)	seed	
+مثالوں		misalon	4	noun-f	example (oblique plural)	seed	
+حقیقت	حَقِیقَت	haqeeqat|haqiqat	4	noun-f	reality, fact	seed	
+معلومات	مَعْلُومات	maloomat|malumat	5	noun-f	information (plural)	seed	
+اطلاعات		itlaat|ittilaat	3	noun-f	information, news (plural)	seed	
+اطلاع		itla|ittila	3	noun-f	notice, information	seed	
+رائے		raye|rae|raay	4	noun-f	opinion	seed	
+توجہ	تَوَجُّہ	tawajjo|tawajju	4	noun-f	attention	seed	
+دلچسپی		dilchaspi	3	noun-f	interest	seed	
+کوشش	کوشِش	koshish	5	noun-f	effort, attempt	seed	
+کوششیں		koshishen	4	noun-f	effort, attempt (plural)	seed	
+کوششوں		koshishon	4	noun-f	effort, attempt (oblique plural)	seed	
+محنت	مِحْنَت	mehnat|mihnat	4	noun-f	hard work	seed	
+مدد	مَدَد	madad	5	noun-f	help	seed	
+صلاحیت		salahiyat	3	noun-f	ability, capacity	seed	
+مہارت	مَہارَت	maharat	3	noun-f	skill, expertise	seed	
+کامیابی		kamyabi|kaamyabi	4	noun-f	success	seed	
+ناکامی		nakami|naakami	3	noun-f	failure	seed	
+غلطی	غَلَطی	ghalati|galti|ghalti	4	noun-f	mistake	seed	
+غلطیاں		ghaltiyan	3	noun-f	mistake (plural)	seed	
+غلطیوں		ghaltiyon	3	noun-f	mistake (oblique plural)	seed	
+درستی		durusti	2	noun-f	correctness, correction	seed	
+وضاحت	وَضاحَت	wazahat	4	noun-f	clarification, explanation	seed	
+تشریح	تَشْرِیح	tashreeh|tashrih	3	noun-f	explanation, interpretation	seed	
+ترتیب	تَرْتِیب	tarteeb|tartib	4	noun-f	order, arrangement	seed	
+تقسیم	تَقْسِیم	taqseem|taqsim	4	noun-f	division, distribution	seed	
+تحریر	تَحْرِیر	tehreer|tahrir	4	noun-f	writing, text	seed	
+گفتگو		guftagu|guftgu	3	noun-f	conversation	seed	
+ملاقات	مُلاقات	mulaqat|mulaqaat	4	noun-f	meeting	seed	
+تقریب	تَقْرِیب	taqreeb|taqrib	3	noun-f	ceremony, function	seed	
+درخواست		darkhwast|darkhast	4	noun-f	application, request	seed	
+شکایت	شِکایَت	shikayat	3	noun-f	complaint	seed	
+اجازت	اِجازَت	ijazat	4	noun-f	permission	seed	
+حمایت	حِمایَت	himayat	3	noun-f	support	seed	
+مخالفت	مُخالَفَت	mukhalifat|mukhalfat	3	noun-f	opposition	seed	
+پالیسی		policy|palisi	4	noun-f	policy	seed	
+حکمت	حِکْمَت	hikmat	3	noun-f	wisdom; strategy	seed	
+حکومت	حُکُومَت	hukumat|hakumat|hukoomat	5	noun-f	government	seed	
+حکومتیں		hukumaten	4	noun-f	government (plural)	seed	
+حکومتوں		hukumaton	4	noun-f	government (oblique plural)	seed	
+سیاست	سِیاسَت	siyasat	4	noun-f	politics	seed	
+معیشت	مَعِیشَت	maeeshat|maishat	4	noun-f	economy	seed	
+تجارت	تِجارَت	tijarat	3	noun-f	trade	seed	
+صنعت	صَنْعَت	sanat|sanaat	3	noun-f	industry	seed	
+زراعت	زِراعَت	ziraat|zarat	3	noun-f	agriculture	seed	
+آبپاشی		aabpashi|abpashi	2	noun-f	irrigation	seed	
+بجلی		bijli	4	noun-f	electricity	seed	
+توانائی		tawanai|tavanai	3	noun-f	energy	seed	
+آلودگی		aloodgi|aludgi	3	noun-f	pollution	seed	
+عدالت	عَدالَت	adalat	4	noun-f	court	seed	
+پولیس		police|polis	4	noun-f	police	seed	
+فوج	فَوْج	fauj|foj	4	noun-f	army	seed	
+جنگ	جَنْگ	jang	4	noun-f	war	seed	
+غربت	غُرْبَت	ghurbat|gurbat	3	noun-f	poverty	seed	
+صحت	صِحَّت	sehat|sihat	4	noun-f	health	seed	
+بیماری		bimari|beemari	4	noun-f	illness, disease	seed	
+بیماریاں		bimariyan	3	noun-f	illness, disease (plural)	seed	
+بیماریوں		bimariyon	3	noun-f	illness, disease (oblique plural)	seed	
+دوا	دَوا	dawa|dava	3	noun-f	medicine	seed	
+خبر	خَبَر	khabar	4	noun-f	news	seed	
+خبریں		khabren	3	noun-f	news (plural)	seed	
+کہانی		kahani	4	noun-f	story	seed	
+کہانیاں		kahaniyan	3	noun-f	story (plural)	seed	
+زندگی	زِنْدَگی	zindagi	5	noun-f	life	seed	
+موت	مَوْت	maut|mout	4	noun-f	death	seed	
+قوم	قَوم	qaum|qom	4	noun-f	nation	seed	
+اقوام		aqwam	3	noun-f	nations (plural of قوم)	seed	
+ثقافت	ثَقافَت	saqafat	3	noun-f	culture	seed	
+روایت	رِوایَت	riwayat|rivayat	3	noun-f	tradition; narration	seed	
+زبان	زَبان	zaban|zuban	5	noun-f	language; tongue	seed	
+زبانیں		zabanen	4	noun-f	language; tongue (plural)	seed	
+زبانوں		zabanon	4	noun-f	language; tongue (oblique plural)	seed	
+گرامر		grammar|gramar	3	noun-f	grammar	seed	
+دنیا	دُنیا	duniya|dunya	5	noun-f	world	seed	
+زمین	زَمِین	zameen|zamin	5	noun-f	earth, land, ground	seed	
+جگہ	جَگہ	jagah|jaga	5	noun-f	place	seed	
+جگہیں		jagahen|jaghen	4	noun-f	place (plural)	seed	
+جگہوں		jaghon	4	noun-f	place (oblique plural)	seed	
+چیز		cheez|chiz	5	noun-f	thing	seed	
+چیزیں		cheezen|chizen	4	noun-f	thing (plural)	seed	
+چیزوں		cheezon	4	noun-f	thing (oblique plural)	seed	
+بات		baat|bat	5	noun-f	thing said, matter, talk	seed	
+باتیں		baaten|baten	4	noun-f	thing said, matter, talk (plural)	seed	
+باتوں		baaton|baton	4	noun-f	thing said, matter, talk (oblique plural)	seed	
+عقل	عَقْل	aql|akal	3	noun-f	intellect, sense	seed	
+یاد		yaad|yad	4	noun-f	memory, remembrance	seed	
+خوشی		khushi	4	noun-f	happiness	seed	
+محبت	مُحَبَّت	mohabbat|muhabbat|mohabat	4	noun-f	love	seed	
+دوستی		dosti	3	noun-f	friendship	seed	
+نفرت	نَفْرَت	nafrat	3	noun-f	hatred	seed	
+امید	اُمِید	umeed|umid|ummeed	4	noun-f	hope	seed	
+عزت	عِزَّت	izzat|izat	4	noun-f	respect, honor	seed	
+شرم	شَرْم	sharm	3	noun-f	shame, shyness	seed	
+مشکل	مُشْکِل	mushkil	5	noun-f	difficulty; difficult (adj)	seed	
+مشکلات		mushkilat	4	noun-f	difficulties (plural of مشکل)	seed	
+آسانی		aasani|asani	3	noun-f	ease	seed	
+طاقت	طاقَت	taqat|taaqat	4	noun-f	power, strength	seed	
+قیمت	قِیمَت	qeemat|qimat|keemat	4	noun-f	price, value	seed	
+دولت	دَولَت	daulat|dolat	3	noun-f	wealth	seed	
+آمدنی		aamdani|amdani	3	noun-f	income	seed	
+تنخواہ		tankhwah|tankhah	3	noun-f	salary	seed	
+نوکری		naukri|nokri	4	noun-f	job	seed	
+ملازمت	مُلازَمَت	mulazmat	3	noun-f	employment	seed	
+عادت	عادَت	aadat|adat	3	noun-f	habit	seed	
+شخصیت		shakhsiyat	3	noun-f	personality	seed	
+سہولت	سَہُولَت	sahoolat|sahulat	3	noun-f	facility, convenience	seed	
+سہولیات		sahooliyat|sahuliyat	3	noun-f	facilities (plural)	seed	
+خدمت	خِدْمَت	khidmat	3	noun-f	service	seed	
+خدمات	خِدْمات	khidmaat|khidmat	3	noun-f	services (plural)	seed	
+ہدایت	ہِدایَت	hidayat	3	noun-f	instruction, guidance	seed	
+ہدایات		hidayat|hidayaat	3	noun-f	instructions (plural)	seed	
+آزادی		azadi|aazadi	4	noun-f	freedom, independence	seed	
+ضرورتیں		zarooraten	3	noun-f	needs (plural)	seed	
+مقدار	مِقْدار	miqdar	4	noun-f	quantity, amount	seed	
+رفتار	رَفْتار	raftar	4	noun-f	speed	seed	
+گہرائی		gehrai|gahrai	3	noun-f	depth	seed	
+چوڑائی		chaurai|chorai	3	noun-f	width	seed	
+لمبائی		lambai	3	noun-f	length	seed	
+اونچائی		oonchai|unchai	3	noun-f	height	seed	
+پیمائش		paimaish|pemaish	3	noun-f	measurement	seed	
+تعمیر	تَعْمِیر	tameer|tamir	4	noun-f	construction	seed	
+سڑک	سَڑَک	sarak|sadak	4	noun-f	road	seed	
+سڑکیں		sarken	3	noun-f	road (plural)	seed	
+سڑکوں		sarkon	3	noun-f	road (oblique plural)	seed	
+عمارت	عِمارَت	imarat	4	noun-f	building	seed	
+عمارتیں		imaraten	3	noun-f	building (plural)	seed	
+لاگت		laagat|lagat	3	noun-f	cost	seed	
+مٹی		mitti	3	noun-f	soil, clay, dust	seed	
+ریت		ret|reet	3	noun-f	sand	seed	
+تلچھٹ		talchhat|talchat	2	noun-f	sediment, silt	seed	
+بارش	بارِش	barish|baarish	4	noun-f	rain	seed	
+بارشوں		barishon	3	noun-f	rain (oblique plural)	seed	
+نہر	نَہْر	nehar|nahar	3	noun-f	canal	seed	
+نہریں		nehren	2	noun-f	canal (plural)	seed	
+نہروں		nehron	2	noun-f	canal (oblique plural)	seed	
+دھوپ		dhoop|dhup	3	noun-f	sunshine	seed	
+روشنی		roshni	4	noun-f	light	seed	
+آواز		awaz|aawaz	4	noun-f	voice, sound	seed	
+آگ		aag|ag	3	noun-f	fire	seed	
+گرمی		garmi	4	noun-f	heat, summer	seed	
+سردی		sardi	4	noun-f	cold, winter	seed	
+بہار	بَہار	bahar	3	noun-f	spring (season)	seed	
+خزاں		khizan|khizaan	2	noun-f	autumn	seed	
+برسات		barsat|barsaat	3	noun-f	rainy season	seed	
+صبح	صُبْح	subah|subh	5	noun-f	morning	seed	
+شام		shaam|sham	5	noun-f	evening	seed	Syria (name)
+رات		raat|rat	5	noun-f	night	seed	
+راتوں		raton	4	noun-f	night (oblique plural)	seed	
+دوپہر		dopahar|dopehar	4	noun-f	noon, afternoon	seed	
+صدی	صَدی	sadi|sadee	4	noun-f	century	seed	
+صدیوں		sadiyon	3	noun-f	century (oblique plural)	seed	
+عمر	عُمْر	umar|umr	4	noun-f	age	seed	عُمَر (Umar) = a name
+دکان	دُکان	dukan|dukaan	4	noun-f	shop	seed	
+دکانیں		dukanen	3	noun-f	shop (plural)	seed	
+گاڑی		gari|gaadi|gaari	4	noun-f	car, vehicle, train	seed	
+گاڑیاں		gariyan	3	noun-f	car, vehicle, train (plural)	seed	
+ریل		rail|rel	2	noun-f	railway, train	seed	
+روٹی		roti	4	noun-f	bread	seed	
+چائے		chai|chaye	4	noun-f	tea	seed	
+چینی		cheeni|chini	3	noun-f	sugar; Chinese (adj)	seed	
+سبزی		sabzi	3	noun-f	vegetable	seed	
+سبزیاں		sabziyan	2	noun-f	vegetable (plural)	seed	
+آنکھ		aankh|ankh	4	noun-f	eye	seed	
+آنکھیں		aankhen|ankhen	3	noun-f	eye (plural)	seed	
+آنکھوں		aankhon|ankhon	3	noun-f	eye (oblique plural)	seed	
+ناک		naak|nak	3	noun-f	nose	seed	
+کمر	کَمَر	kamar	3	noun-f	back, waist	seed	
+گردن	گَرْدَن	gardan	3	noun-f	neck	seed	
+انگلی		ungli	3	noun-f	finger	seed	
+میز		mez|maiz	4	noun-f	table (furniture)	seed	
+کرسی	کُرْسی	kursi	4	noun-f	chair	seed	
+کھڑکی		khirki|khidki	3	noun-f	window	seed	
+مسجد	مَسْجِد	masjid	4	noun-f	mosque	seed	
+مساجد		masajid	3	noun-f	mosque (plural)	seed	
+عورت	عَورَت	aurat|orat	5	noun-f	woman	seed	
+عورتیں		auraten	4	noun-f	woman (plural)	seed	
+عورتوں		auraton	4	noun-f	woman (oblique plural)	seed	
+لڑکی		larki|ladki	5	noun-f	girl	seed	
+لڑکیاں		larkiyan|ladkiyan	4	noun-f	girl (plural)	seed	
+لڑکیوں		larkiyon	4	noun-f	girl (oblique plural)	seed	
+بچی	بَچّی	bachi|bachchi	4	noun-f	girl, child (f)	seed	
+بچیاں		bachiyan	3	noun-f	girl, child (f) (plural)	seed	
+ماں		maan|man|maa	5	noun-f	mother	seed	
+والدہ	والِدہ	walida|valida	4	noun-f	mother (formal)	seed	
+بہن		behan|bahan	4	noun-f	sister	seed	
+بہنیں		behnen	3	noun-f	sister (plural)	seed	
+بیٹی		beti	4	noun-f	daughter	seed	
+بیٹیاں		betiyan	3	noun-f	daughter (plural)	seed	
+بیوی		biwi|bivi	4	noun-f	wife	seed	
+دادی		dadi	3	noun-f	paternal grandmother	seed	
+نانی		nani	3	noun-f	maternal grandmother	seed	
+خالہ		khala	3	noun-f	maternal aunt	seed	
+پھوپھی		phuphi|phupho	3	noun-f	paternal aunt	seed	
+طالبہ	طالِبہ	taliba	3	noun-f	female student	seed	
+طالبات		talibat	2	noun-f	female student (plural)	seed	
+رخصت		rukhsat	2	noun-f	leave, departure	seed	
+چھٹی		chhutti|chutti	4	noun-f	holiday, leave	seed	
+سیر		sair|ser	3	noun-f	walk, outing, trip	seed	
+دعا	دُعا	dua|duaa	4	noun-f	prayer, supplication	seed	
+دعائیں		duaen	3	noun-f	prayer, supplication (plural)	seed	
+نماز	نَماز	namaz|namaaz	4	noun-f	ritual prayer	seed	
+عید		eid|id	4	noun-f	Eid	seed	
+حدیث	حَدِیث	hadees|hadith	3	noun-f	hadith	seed	
+زکوۃ	زَکوٰۃ	zakat|zakaat	3	noun-f	zakat (alms)	seed	standard spelling زکوٰۃ with the standing alif mark
+اردو	اُرْدُو	urdu	5	noun-f	Urdu	seed	
+انگریزی		angrezi|angraizi	4	noun-f	English (language); English (adj)	seed	
+عربی	عَرَبی	arabi	4	noun-f	Arabic; Arab (adj)	seed	
+فارسی		farsi|faarsi	3	noun-f	Persian	seed	
+پنجابی		punjabi|panjabi	4	noun-f	Punjabi	seed	
+سندھی		sindhi	3	noun-f	Sindhi	seed	
+پشتو		pashto|pushto	3	noun-f	Pashto	seed	
+بلوچی		balochi	3	noun-f	Balochi	seed	
+جمعرات		jumerat|jumeraat	4	noun-f	Thursday	seed	
+ذات		zaat|zat	3	noun-f	self, essence; caste	seed	
+نظر	نَظَر	nazar	5	noun-f	sight, view, glance	seed	
+رخ		rukh	3	noun-m	direction, face, side	seed	
+فکر	فِکْر	fikr|fikar	4	noun-f	worry; thought	seed	
+شاعری		shairi|shayari	3	noun-f	poetry	seed	
+نظم	نَظْم	nazm	3	noun-f	poem; order	seed	
+غزل	غَزَل	ghazal|gazal	3	noun-f	ghazal (poem)	seed	
+تصویر	تَصْوِیر	tasveer|tasvir|tasweer	4	noun-f	picture, image	seed	
+تصاویر		tasaveer	3	noun-f	picture, image (plural)	seed	
+تصویریں		tasveeren	3	noun-f	picture, image (plural)	seed	
+مطالعہ	مُطالَعہ	mutala|mutaala	5	noun-m	study (reading, research study)	seed	
+مطالعے		mutale	4	noun-m	study (reading, research study) (plural/oblique)	seed	
+نتیجہ	نَتِیجہ	natija|nateeja	5	noun-m	result, conclusion	seed	
+نتیجے		natije|nateeje	4	noun-m	result, conclusion (plural/oblique)	seed	
+نتائج	نَتائِج	nataij|nataaij	5	noun-m	results, findings (plural of نتیجہ)	seed	
+طریقہ	طَرِیقہ	tareeqa|tariqa|tareeka	5	noun-m	method, way	seed	
+طریقے		tareeqe|tariqe	4	noun-m	method, way (plural/oblique)	seed	
+طریقوں		tareeqon	4	noun-m	method, way (oblique plural)	seed	
+کار		kaar|kar	3	noun-m	work, -er (طریقۂ کار = procedure)	seed	
+ڈیٹا		data|deta	4	noun-m	data	seed	
+اعداد	اَعْداد	adaad|adad	4	noun-m	numbers, figures (اعداد و شمار = statistics)	seed	
+شمار	شُمار	shumar|shumaar	4	noun-m	count, reckoning (اعداد و شمار = statistics)	seed	
+جدول	جَدْوَل	jadwal|jadval	3	noun-m	table (of data)	seed	
+جداول		jadawil	2	noun-m	table (of data) (plural)	seed	
+باب		baab|bab	4	noun-m	chapter; door	seed	
+ابواب		abwab	3	noun-m	chapter; door (plural)	seed	
+تجزیہ	تَجْزِیہ	tajziya|tajzia	4	noun-m	analysis	seed	
+تجزیے		tajziye	3	noun-m	analysis (plural/oblique)	seed	
+مقالہ	مَقالہ	maqala|maqaala	4	noun-m	thesis, research paper, article	seed	
+مقالے		maqale	3	noun-m	thesis, research paper, article (plural/oblique)	seed	
+مقالات		maqalat	3	noun-m	thesis, research paper, article (plural (articles))	seed	
+مضمون	مَضْمُون	mazmoon|mazmun	4	noun-m	article, essay; school subject	seed	
+مضامین		mazameen	3	noun-m	article, essay; school subject (plural)	seed	
+خلاصہ	خُلاصہ	khulasa	4	noun-m	summary, abstract	seed	
+تعارف	تَعارُف	taaruf|taruf	4	noun-m	introduction	seed	
+منظر	مَنْظَر	manzar	3	noun-m	scene, view (پس منظر = background)	seed	
+مقصد	مَقْصَد	maqsad	5	noun-m	aim, objective	seed	
+مقاصد		maqasid	4	noun-m	aim, objective (plural)	seed	
+سوال	سَوال	sawal|sawaal|swal	5	noun-m	question	seed	
+سوالات		sawalat	4	noun-m	question (plural)	seed	
+سوالوں		sawalon	4	noun-m	question (oblique plural)	seed	
+جواب	جَواب	jawab|jawaab	5	noun-m	answer	seed	
+جوابات		jawabat	4	noun-m	answer (plural)	seed	
+مفروضہ	مَفْرُوضہ	mafrooza|mafruza	3	noun-m	hypothesis, assumption	seed	
+مفروضے		mafrooze	2	noun-m	hypothesis, assumption (plural/oblique)	seed	
+مفروضات		mafroozat	2	noun-m	hypothesis, assumption (plural)	seed	
+نمونہ	نَمُونہ	namoona|namuna	4	noun-m	sample, model, example	seed	
+نمونے		namoone|namune	3	noun-m	sample, model, example (plural/oblique)	seed	
+سروے		survey|sarve	4	noun-m	survey	seed	
+سوالنامہ		sawalnama	3	noun-m	questionnaire	seed	
+انٹرویو		interview	3	noun-m	interview	seed	
+مشاہدہ	مُشاہَدہ	mushahida|mushahada	3	noun-m	observation	seed	
+مشاہدات		mushahidat	2	noun-m	observation (plural)	seed	
+تجربہ		tajurba|tajriba	4	noun-m	experiment, experience	seed	
+تجربے		tajurbe	3	noun-m	experiment, experience (plural/oblique)	seed	
+تجربات		tajurbat|tajribat	3	noun-m	experiment, experience (plural)	seed	
+پیمانہ	پَیمانہ	paimana|pemana	3	noun-m	scale, measure	seed	
+پیمانے		paimane	2	noun-m	scale, measure (plural/oblique)	seed	
+متغیر	مُتَغَیِّر	mutaghayyir|mutaghayar	3	noun-m	variable (also adj: changing)	seed	
+متغیرات		mutaghayyirat	2	noun-m	variable (also adj: changing) (plural)	seed	
+معیار	مِعْیار	miyar|meyar	4	noun-m	standard, criterion	seed	
+معیارات		miyarat	3	noun-m	standard, criterion (plural)	seed	
+تناسب	تَناسُب	tanasub	3	noun-m	ratio, proportion	seed	
+اضافہ	اِضافہ	izafa|izaafa	5	noun-m	increase, addition	seed	
+فرق	فَرْق	farq|fark	5	noun-m	difference	seed	
+تعلق	تَعَلُّق	taalluq|taluq	5	noun-m	relation, connection	seed	
+اثر	اَثَر	asar	5	noun-m	effect, influence	seed	
+اثرات		asraat|asarat	4	noun-m	effect, influence (plural)	seed	
+عنصر	عُنْصُر	unsur	3	noun-m	element, factor	seed	
+عناصر		anasir	2	noun-m	element, factor (plural)	seed	
+عامل	عامِل	aamil|amil	2	noun-m	factor, agent	seed	
+عوامل		awamil	1	noun-m	factor, agent (plural)	seed	
+سبب	سَبَب	sabab	3	noun-m	cause, reason	seed	
+اسباب		asbab	2	noun-m	cause, reason (plural)	seed	
+حل	حَل	hal	4	noun-m	solution	seed	
+مسئلہ	مَسْئَلہ	masla|mas'ala	5	noun-m	problem, issue	seed	
+مسئلے		masle	4	noun-m	problem, issue (plural/oblique)	seed	
+مسائل	مَسائِل	masail|masaail	5	noun-m	problems, issues (plural of مسئلہ)	seed	
+نظریہ	نَظَرِیّہ	nazariya|nazria	4	noun-m	theory, viewpoint	seed	
+نظریات		nazariyat	3	noun-m	theory, viewpoint (plural)	seed	
+تصور	تَصَوُّر	tasawwur|tasavvur	4	noun-m	concept, idea	seed	
+تصورات		tasawwurat	3	noun-m	concept, idea (plural)	seed	
+حوالہ	حَوالہ	hawala|havala	4	noun-m	reference, citation	seed	
+حوالے		hawale	3	noun-m	reference, citation (plural/oblique)	seed	
+حوالوں		hawalon	3	noun-m	reference, citation (oblique plural)	seed	
+ماخذ	ماخَذ	makhaz|maakhaz	3	noun-m	source	seed	
+مآخذ		maakhiz	2	noun-m	source (plural)	seed	
+ضمیمہ	ضَمِیمہ	zameema|zamima	2	noun-m	appendix	seed	
+اشاریہ		isharia|ishariya	2	noun-m	index	seed	
+صفحہ	صَفْحہ	safha|safa	5	noun-m	page	seed	
+صفحے		safhe	4	noun-m	page (plural/oblique)	seed	
+صفحات		safhaat|safhat	4	noun-m	page (plural)	seed	
+حاشیہ	حاشِیہ	hashiya|hashia	3	noun-m	margin, footnote	seed	
+اقتباس	اِقْتِباس	iqtibas	3	noun-m	quotation, excerpt	seed	
+اقتباسات		iqtibasat	2	noun-m	quotation, excerpt (plural)	seed	
+تبصرہ	تَبْصِرہ	tabsira|tabsara	3	noun-m	comment, review	seed	
+جائزہ		jaiza|jaaiza	4	noun-m	review, survey, assessment	seed	
+ادب	اَدَب	adab	4	noun-m	literature; manners	seed	
+نظام	نِظام	nizam|nizaam	5	noun-m	system	seed	
+عمل	عَمَل	amal	5	noun-m	process, action, practice	seed	
+مرحلہ	مَرْحَلہ	marhala	4	noun-m	stage, phase	seed	
+مرحلے		marhale	3	noun-m	stage, phase (plural/oblique)	seed	
+مراحل		marahil	3	noun-m	stage, phase (plural)	seed	
+ڈھانچہ		dhancha|dhaancha	3	noun-m	structure, framework	seed	
+ماڈل		model|maadal	4	noun-m	model	seed	
+نقشہ	نَقْشہ	naqsha	4	noun-m	map, plan, diagram	seed	
+نقشے		naqshe	3	noun-m	map, plan, diagram (plural/oblique)	seed	
+گراف		graph|graaf	3	noun-m	graph	seed	
+خاکہ		khaka|khaaka	3	noun-m	outline, sketch	seed	
+منصوبہ	مَنْصُوبہ	mansooba|mansuba	4	noun-m	project, plan	seed	
+منصوبے		mansoobe	3	noun-m	project, plan (plural/oblique)	seed	
+منصوبوں		mansoobon	3	noun-m	project, plan (oblique plural)	seed	
+مسودہ	مُسَوَّدہ	musawwada|masauda	3	noun-m	draft (of a text)	seed	
+جریدہ	جَرِیدہ	jareeda|jarida	3	noun-m	journal	seed	
+رسالہ	رِسالہ	risala	3	noun-m	magazine, periodical	seed	
+سیمینار		seminar	3	noun-m	seminar	seed	
+لیکچر		lecture|lekchar	3	noun-m	lecture	seed	
+استاد	اُسْتاد	ustad|ustaad	4	noun-m	teacher	seed	
+اساتذہ		asatiza|asatza	3	noun-m	teacher (plural (teachers))	seed	
+پروفیسر		professor|profesar	4	noun-m	professor	seed	
+طالب	طالِب	talib	4	noun-m	seeker (طالب علم = student)	seed	
+علم	عِلْم	ilm	5	noun-m	knowledge	seed	عَلَم (alam) = flag
+طلبہ	طَلَبہ	talaba	4	noun-m	students (plural)	seed	also written طلباء
+محقق	مُحَقِّق	muhaqqiq|muhaqiq	3	noun-m	researcher	seed	
+محققین		muhaqqiqeen	2	noun-m	researcher (plural)	seed	
+ماہر	ماہِر	mahir|maahir	4	noun-m	expert	seed	
+ماہرین		mahireen	3	noun-m	expert (plural)	seed	
+نگران	نِگْران	nigran|nigraan	3	noun-m	supervisor	seed	
+شعبہ	شُعْبہ	shoba|shuba	4	noun-m	department, field	seed	
+شعبے		shobe	3	noun-m	department, field (plural/oblique)	seed	
+شعبوں		shobon	3	noun-m	department, field (oblique plural)	seed	
+ادارہ	اِدارہ	idara|idaara	4	noun-m	institution, organization	seed	
+ادارے		idare	3	noun-m	institution, organization (plural/oblique)	seed	
+اداروں		idaron	3	noun-m	institution, organization (oblique plural)	seed	
+کالج		college|kalij	4	noun-m	college	seed	
+سکول		school|sakool	4	noun-m	school	seed	also written اسکول
+اسکول		school|iskool	3	noun-m	school	seed	also written سکول
+درجہ	دَرَجہ	darja|darjah	4	noun-m	degree, grade, level	seed	
+درجے		darje	3	noun-m	degree, grade, level (plural/oblique)	seed	
+درجات		darjat	3	noun-m	degree, grade, level (plural)	seed	
+امتحان	اِمْتِحان	imtihan|imtehan	4	noun-m	examination	seed	
+امتحانات		imtihanat	3	noun-m	examination (plural)	seed	
+نمبر		number|nambar	5	noun-m	number, marks	seed	
+کورس		course|kors	3	noun-m	course	seed	
+نصاب	نِصاب	nisab	3	noun-m	syllabus, curriculum	seed	
+سمسٹر		semester	3	noun-m	semester	seed	
+داخلہ	داخِلہ	dakhila|dakhla	3	noun-m	admission, entry	seed	
+وظیفہ	وَظِیفہ	wazifa|vazifa	3	noun-m	scholarship, stipend	seed	
+کمپیوٹر		computer|kampyutar	4	noun-m	computer	seed	
+انٹرنیٹ		internet	4	noun-m	internet	seed	
+پروگرام		program|programme	4	noun-m	program	seed	
+موبائل		mobile|mobail	4	noun-m	mobile phone	seed	
+فون		phone|fon	4	noun-m	telephone	seed	
+دستخط	دَسْتَخَط	dastakhat	3	noun-m	signature	seed	
+عرصہ	عَرْصہ	arsa|arsah	4	noun-m	period of time	seed	
+وقت	وَقْت	waqt|waqat	5	noun-m	time	seed	
+اوقات		auqat	4	noun-m	time (plural)	seed	
+دن	دِن	din	5	noun-m	day	seed	
+دنوں		dinon	4	noun-m	day (oblique plural)	seed	
+ہفتہ	ہَفْتہ	hafta	5	noun-m	week; Saturday	seed	
+ہفتے		hafte|haftay	4	noun-m	week; Saturday (plural/oblique)	seed	
+ہفتوں		hafton	4	noun-m	week; Saturday (oblique plural)	seed	
+مہینہ	مَہِینہ	mahina|maheena	5	noun-m	month	seed	
+مہینے		mahine|maheene	4	noun-m	month (plural/oblique)	seed	
+مہینوں		mahinon	4	noun-m	month (oblique plural)	seed	
+سال		saal|sal	5	noun-m	year	seed	
+سالوں		salon|saalon	4	noun-m	year (oblique plural)	seed	
+گھنٹہ	گَھنْٹہ	ghanta	4	noun-m	hour	seed	
+گھنٹے		ghante	3	noun-m	hour (plural/oblique)	seed	
+گھنٹوں		ghanton	3	noun-m	hour (oblique plural)	seed	
+منٹ		minute|minat	4	noun-m	minute	seed	
+سیکنڈ		second|sekand	2	noun-m	second (of time)	seed	
+لمحہ	لَمْحہ	lamha	3	noun-m	moment	seed	
+لمحے		lamhe	2	noun-m	moment (plural/oblique)	seed	
+زمانہ	زَمانہ	zamana	4	noun-m	age, era, times	seed	
+زمانے		zamane	3	noun-m	age, era, times (plural/oblique)	seed	
+موسم	مَوْسَم	mausam|mosam	4	noun-m	weather, season	seed	
+آدمی		aadmi|admi	5	noun-m	man, person	seed	
+مرد	مَرْد	mard	4	noun-m	man, male	seed	
+بچہ	بَچّہ	bacha|bachcha	5	noun-m	child, boy	seed	
+بچوں		bachon	4	noun-m	child, boy (oblique plural)	seed	
+لڑکا	لَڑْکا	larka|ladka	5	noun-m	boy	seed	
+لڑکے		larke|ladke	4	noun-m	boy (plural/oblique)	seed	
+لڑکوں		larkon|ladkon	4	noun-m	boy (oblique plural)	seed	
+انسان	اِنْسان	insan|insaan	5	noun-m	human being	seed	
+انسانوں		insanon	4	noun-m	human being (oblique plural)	seed	
+لوگ		log	5	noun-m	people	seed	
+لوگوں		logon	4	noun-m	people (oblique plural)	seed	
+شخص	شَخْص	shakhs	4	noun-m	person	seed	
+اشخاص		ashkhas	3	noun-m	person (plural)	seed	
+افراد	اَفْراد	afraad|afrad	4	noun-m	individuals, persons (plural of فرد)	seed	
+فرد	فَرْد	fard	3	noun-m	individual	seed	
+عوام	عَوام	awam|awaam	4	noun-m	the public, people (plural)	seed	
+دوست		dost	5	noun-m	friend	seed	
+دوستوں		doston	4	noun-m	friend (oblique plural)	seed	
+خاندان	خانْدان	khandan|khaandan	4	noun-m	family	seed	
+گھر		ghar	5	noun-m	house, home	seed	
+گھروں		gharon	4	noun-m	house, home (oblique plural)	seed	
+باپ		baap|bap	4	noun-m	father	seed	
+والد	والِد	walid|valid	4	noun-m	father (formal)	seed	
+والدین	والِدَین	walidain|validain	4	noun-m	parents	seed	
+بھائی		bhai	5	noun-m	brother	seed	
+بھائیوں		bhaiyon	4	noun-m	brother (oblique plural)	seed	
+بیٹا		beta	4	noun-m	son	seed	
+بیٹے		bete	3	noun-m	son (plural/oblique)	seed	
+شوہر	شَوہَر	shohar|shauhar	3	noun-m	husband	seed	
+دادا		dada	3	noun-m	paternal grandfather	seed	
+نانا		nana	3	noun-m	maternal grandfather	seed	
+چچا		chacha	3	noun-m	paternal uncle	seed	
+ماموں		mamoon|mamu	3	noun-m	maternal uncle	seed	
+رشتہ	رِشْتہ	rishta	4	noun-m	relation, relationship	seed	
+رشتے		rishte	3	noun-m	relation, relationship (plural/oblique)	seed	
+دار		daar|dar	3	noun-m	-holder, -keeper (in compounds: رشتہ دار، دکان دار)	seed	
+بزرگ	بُزُرْگ	buzurg	3	noun-m	elder	seed	
+نوجوان		naujawan|nojawan	4	noun-m	young person; young (adj)	seed	
+پڑوسی		parosi|padosi	3	noun-m	neighbor	seed	
+مہمان	مِہْمان	mehman|mehmaan	3	noun-m	guest	seed	
+سر		sar|sir	5	noun-m	head	seed	سِر (sir) = sir (English loan)
+کان		kaan|kan	3	noun-m	ear; mine	seed	
+منہ	مُنہ	munh|moonh|mun	4	noun-m	mouth, face	seed	
+ہاتھ		haath|hath	5	noun-m	hand	seed	
+ہاتھوں		hathon	4	noun-m	hand (oblique plural)	seed	
+پاؤں		paon|paaon	4	noun-m	foot, feet	seed	
+دل	دِل	dil	5	noun-m	heart	seed	
+دماغ	دِماغ	dimagh|dimaag	4	noun-m	brain, mind	seed	
+جسم	جِسْم	jism	4	noun-m	body	seed	
+خون		khoon|khun	4	noun-m	blood	seed	
+بال		baal|bal	3	noun-m	hair; ball	seed	
+دانت		daant|dant	3	noun-m	tooth	seed	
+چہرہ	چِہْرہ	chehra|chehrah	4	noun-m	face	seed	
+چہرے		chehre	3	noun-m	face (plural/oblique)	seed	
+پیٹ		pet	3	noun-m	stomach	seed	
+شہر	شَہْر	shehar|shahar|shahr	5	noun-m	city	seed	
+شہروں		shehron	4	noun-m	city (oblique plural)	seed	
+گاؤں		gaon|gaaon	4	noun-m	village	seed	
+ملک	مُلْک	mulk	5	noun-m	country	seed	مِلْک (milk) = property; مَلِک (malik) = king
+ممالک		mamalik	4	noun-m	country (plural (countries))	seed	
+ملکوں		mulkon	4	noun-m	country (oblique plural)	seed	
+آسمان		asman|aasman	4	noun-m	sky	seed	
+سمندر	سَمُنْدَر	samandar	4	noun-m	sea, ocean	seed	
+دریا	دَرْیا	darya|dariya	4	noun-m	river	seed	
+دریاؤں		daryaon	3	noun-m	river (oblique plural)	seed	
+پہاڑ		pahar|pahad	4	noun-m	mountain	seed	
+پہاڑوں		paharon	3	noun-m	mountain (oblique plural)	seed	
+جنگل	جَنْگَل	jangal	3	noun-m	forest	seed	
+میدان	مَیدان	maidan|medan	3	noun-m	field, plain, ground	seed	
+بازار		bazar|bazaar	4	noun-m	market	seed	
+راستہ		rasta|raasta	4	noun-m	way, path	seed	
+راستے		raste	3	noun-m	way, path (plural/oblique)	seed	
+ہسپتال		hospital|haspatal	4	noun-m	hospital	seed	
+دفتر	دَفْتَر	daftar	4	noun-m	office	seed	
+دفاتر		dafatir	3	noun-m	office (plural)	seed	
+کمرہ	کَمْرہ	kamra	4	noun-m	room	seed	
+کمرے		kamre	3	noun-m	room (plural/oblique)	seed	
+دروازہ	دَرْوازہ	darwaza	4	noun-m	door	seed	
+دروازے		darwaze	3	noun-m	door (plural/oblique)	seed	
+باغ		baagh|bagh	3	noun-m	garden	seed	
+کھیت		khet	3	noun-m	field (farm)	seed	
+کھیتوں		kheton	2	noun-m	field (farm) (oblique plural)	seed	
+علاقہ	عِلاقہ	ilaqa|ilaaqa	5	noun-m	area, region	seed	
+علاقے		ilaqe	4	noun-m	area, region (plural/oblique)	seed	
+علاقوں		ilaqon	4	noun-m	area, region (oblique plural)	seed	
+صوبہ	صُوبہ	suba|sooba	4	noun-m	province	seed	
+صوبے		sube|soobe	3	noun-m	province (plural/oblique)	seed	
+صوبوں		subon	3	noun-m	province (oblique plural)	seed	
+ضلع	ضِلَع	zila|zilla	4	noun-m	district	seed	
+اضلاع		azla	3	noun-m	district (plural)	seed	
+مقام	مَقام	maqam|maqaam	4	noun-m	place, position	seed	
+قلم	قَلَم	qalam	4	noun-m	pen	seed	
+کاغذ	کاغَذ	kaghaz|kaghz|kagaz	4	noun-m	paper	seed	
+کاغذات		kaghzat	3	noun-m	paper (plural (documents))	seed	
+جہاز	جَہاز	jahaz|jahaaz	3	noun-m	ship, airplane	seed	
+پیسہ	پَیسہ	paisa	4	noun-m	money, paisa	seed	
+پیسے		paise|pese	3	noun-m	money, paisa (plural/oblique)	seed	
+روپیہ		rupaya|rupia	4	noun-m	rupee	seed	
+روپے		rupay|rupe	3	noun-m	rupee (plural/oblique)	seed	
+پانی		pani|paani	5	noun-m	water	seed	
+دودھ		doodh|dudh	4	noun-m	milk	seed	
+چاول		chawal|chaawal	3	noun-m	rice	seed	
+گوشت		gosht	3	noun-m	meat	seed	
+پھل		phal	4	noun-m	fruit	seed	
+نمک	نَمَک	namak	3	noun-m	salt	seed	
+کپڑا		kapra|kapda	4	noun-m	cloth	seed	
+کپڑے		kapre|kapde	3	noun-m	clothes; cloth (plural/oblique)	seed	
+جوتا		joota|juta	3	noun-m	shoe	seed	
+جوتے		joote	2	noun-m	shoe (plural/oblique)	seed	
+رنگ	رَنْگ	rang	4	noun-m	color	seed	
+سورج		sooraj|suraj	4	noun-m	sun	seed	
+چاند		chaand|chand	4	noun-m	moon	seed	
+ستارہ	سِتارہ	sitara|sitaara	3	noun-m	star	seed	
+ستارے		sitare	2	noun-m	star (plural/oblique)	seed	
+درخت	دَرَخْت	darakht|darkht	4	noun-m	tree	seed	
+درختوں		darakhton	3	noun-m	tree (oblique plural)	seed	
+پھول		phool|phul	4	noun-m	flower	seed	
+پھولوں		phoolon	3	noun-m	flower (oblique plural)	seed	
+جانور	جانْوَر	janwar|jaanwar	4	noun-m	animal	seed	
+جانوروں		janwaron	3	noun-m	animal (oblique plural)	seed	
+پرندہ	پَرِنْدہ	parinda	3	noun-m	bird	seed	
+پرندے		parinde	2	noun-m	bird (plural/oblique)	seed	
+کتا	کُتّا	kutta|kuta	3	noun-m	dog	seed	
+گھوڑا		ghora|ghoda	3	noun-m	horse	seed	
+کام		kaam|kam	5	noun-m	work, task	seed	
+کاموں		kaamon	4	noun-m	work, task (oblique plural)	seed	
+نام		naam|nam	5	noun-m	name	seed	
+خیال	خَیال	khayal|khayaal|khyal	5	noun-m	thought, idea, opinion	seed	
+خیالات		khayalat	4	noun-m	thought, idea, opinion (plural)	seed	
+فیصلہ	فَیصَلہ	faisla|faisala	5	noun-m	decision	seed	
+فیصلے		faisle	4	noun-m	decision (plural/oblique)	seed	
+حق	حَق	haq	4	noun-m	right, truth	seed	
+حقوق		huqooq	3	noun-m	right, truth (plural (rights))	seed	
+فرض	فَرْض	farz	4	noun-m	duty, obligation	seed	
+ذمہ	ذِمّہ	zimma|zimmah	4	noun-m	responsibility (ذمہ داری)	seed	
+خوف	خَوف	khauf|khof	3	noun-m	fear	seed	
+غصہ	غُصّہ	ghussa|gussa	3	noun-m	anger	seed	
+غم	غَم	gham|gam	3	noun-m	grief, sorrow	seed	
+دکھ	دُکھ	dukh	3	noun-m	sorrow, pain	seed	
+شوق	شَوق	shauq|shoq	3	noun-m	interest, hobby, passion	seed	
+ایمان	اِیمان	iman|imaan	3	noun-m	faith	seed	
+اسلام	اِسْلام	islam	4	noun-m	Islam	seed	
+مذہب	مَذْہَب	mazhab	4	noun-m	religion	seed	
+خدا	خُدا	khuda	4	noun-m	God	seed	
+روزہ		roza	3	noun-m	fast (Ramadan)	seed	
+روزے		roze	2	noun-m	fast (Ramadan) (plural/oblique)	seed	
+قرآن	قُرْآن	quran|qur'an	4	noun-m	Quran	seed	
+نبی	نَبی	nabi	3	noun-m	prophet	seed	
+رسول	رَسُول	rasool|rasul	3	noun-m	messenger, prophet	seed	
+حج	حَج	hajj|haj	3	noun-m	Hajj	seed	
+قانون	قانُون	qanoon|qanun|kanoon	4	noun-m	law	seed	
+قوانین		qawaneen	3	noun-m	law (plural)	seed	
+امن	اَمْن	aman|amn	3	noun-m	peace	seed	
+کاروبار		karobar|kaarobaar	4	noun-m	business	seed	
+بینک		bank	3	noun-m	bank	seed	
+ٹیکس		tax|taiks	3	noun-m	tax	seed	
+قرض	قَرْض	qarz|karz	3	noun-m	loan, debt	seed	
+علاج	عِلاج	ilaj|ilaaj	4	noun-m	treatment, cure	seed	
+ڈاکٹر		doctor|daktar	4	noun-m	doctor	seed	
+ڈاکٹروں		doctoron	3	noun-m	doctor (oblique plural)	seed	
+مریض	مَرِیض	mareez|mariz	3	noun-m	patient	seed	
+مریضوں		mareezon	2	noun-m	patient (oblique plural)	seed	
+اخبار	اَخْبار	akhbar|akhbaar	4	noun-m	newspaper	seed	
+معاشرہ	مُعاشَرہ	muashra|moashra|muashira	4	noun-m	society	seed	
+لفظ	لَفْظ	lafz	5	noun-m	word	seed	
+الفاظ	اَلْفاظ	alfaaz|alfaz	4	noun-m	words (plural of لفظ)	seed	
+جملہ	جُمْلہ	jumla	4	noun-m	sentence	seed	
+جملے		jumle	3	noun-m	sentence (plural/oblique)	seed	
+جملوں		jumlon	3	noun-m	sentence (oblique plural)	seed	
+حرف	حَرْف	harf	3	noun-m	letter (of the alphabet)	seed	
+حروف		huroof|haroof	2	noun-m	letter (of the alphabet) (plural)	seed	
+تلفظ	تَلَفُّظ	talaffuz|talaffuz	3	noun-m	pronunciation	seed	
+معنی	مَعْنی	maani|mani|maana	4	noun-m	meaning	seed	used with plural agreement: اس کے معنی ہیں
+مطلب	مَطْلَب	matlab	4	noun-m	meaning, purpose	seed	
+حال		haal|hal	4	noun-m	condition, state	seed	
+حالات		halaat|halat	3	noun-m	condition, state (circumstances (plural))	seed	
+واقعہ	واقِعہ	waqia|waqya	4	noun-m	event, incident	seed	
+واقعات		waqiat|waqiaat	3	noun-m	event, incident (plural)	seed	
+ترجمہ	تَرْجُمہ	tarjuma|tarjama	4	noun-m	translation	seed	
+اطلاق	اِطْلاق	itlaq	3	noun-m	application (of a rule)	seed	
+نفاذ	نِفاذ	nifaz	3	noun-m	implementation, enforcement	seed	
+انتظام	اِنْتِظام	intizam	4	noun-m	arrangement, management	seed	
+انتظامات		intizamat	3	noun-m	arrangement, management (plural)	seed	
+اہتمام	اِہْتِمام	ehtimam|ihtimam	3	noun-m	arrangement, care	seed	
+استعمال	اِسْتِعْمال	istemal|istimal|istamal	5	noun-m	use	seed	
+استفادہ	اِسْتِفادہ	istifada	3	noun-m	benefit, making use of	seed	
+اجلاس	اِجْلاس	ijlas	3	noun-m	meeting, session	seed	
+مشورہ	مَشْوَرہ	mashwara|mashvara	3	noun-m	advice, consultation	seed	
+مشورے		mashware	2	noun-m	advice, consultation (plural/oblique)	seed	
+اتفاق	اِتِّفاق	ittifaq|itefaq	3	noun-m	agreement; coincidence	seed	
+اختلاف	اِخْتِلاف	ikhtilaf	3	noun-m	disagreement, difference	seed	
+اختلافات		ikhtilafat	2	noun-m	disagreement, difference (plural)	seed	
+مقابلہ	مُقابَلہ	muqabla|muqabila	4	noun-m	competition, comparison	seed	
+موازنہ	مُوازَنہ	muwazna|muwazana	3	noun-m	comparison	seed	
+تقابل	تَقابُل	taqabul	2	noun-m	comparison	seed	
+حساب	حِساب	hisab|hisaab	4	noun-m	calculation, account	seed	
+انتخاب	اِنْتِخاب	intikhab	4	noun-m	selection, election	seed	
+انتخابات		intikhabat	3	noun-m	selection, election (elections (plural))	seed	
+اعلان	اِعْلان	elaan|ailan|ilan	4	noun-m	announcement	seed	
+ذکر	ذِکْر	zikr|zikar	4	noun-m	mention; remembrance of God	seed	
+انکار	اِنْکار	inkar|inkaar	3	noun-m	refusal, denial	seed	
+اختیار	اِخْتِیار	ikhtiyar	4	noun-m	authority, choice	seed	
+اختیارات		ikhtiyarat	3	noun-m	authority, choice (powers (plural))	seed	
+بیان	بَیان	bayan|bayaan	4	noun-m	statement, description	seed	
+آغاز		aaghaz|aghaz	4	noun-m	beginning, start	seed	
+اختتام	اِخْتِتام	ikhtitam	3	noun-m	end, conclusion	seed	
+شروع	شُرُوع	shuru|shuroo	5	noun-m	beginning (شروع کرنا = to begin)	seed	
+خاتمہ	خاتِمہ	khatma|khaatma	3	noun-m	end, elimination	seed	
+موضوع	مَوْضُوع	mauzoo|mozu|mauzu	4	noun-m	topic, subject	seed	
+حصہ	حِصّہ	hissa	5	noun-m	part, share	seed	
+حصے		hisse	4	noun-m	part, share (plural/oblique)	seed	
+حصوں		hisson	4	noun-m	part, share (oblique plural)	seed	
+انداز	اَنْداز	andaz|andaaz	4	noun-m	style, manner	seed	
+اندازہ	اَنْدازہ	andaza|andaaza	4	noun-m	estimate, guess	seed	
+اندازے		andaze	3	noun-m	estimate, guess (plural/oblique)	seed	
+پہلو		pehlu|pahlu	4	noun-m	aspect, side	seed	
+پہلوؤں		pehluon	3	noun-m	aspect, side (oblique plural)	seed	
+نقطہ	نُقْطہ	nuqta	4	noun-m	point, dot	seed	
+نکات		nikat	3	noun-m	point, dot (points (plural))	seed	
+موقع	مَوقَع	mauqa|moqa	4	noun-m	opportunity, occasion	seed	
+مواقع		mawaqe|mawaqa	3	noun-m	opportunity, occasion (plural)	seed	
+معاملہ	مُعامَلہ	muamla|muamila	4	noun-m	matter, affair	seed	
+معاملات		muamlat|muamalat	3	noun-m	matter, affair (plural)	seed	
+فائدہ	فائِدہ	faida|faaida|fayda	4	noun-m	benefit, advantage	seed	
+فوائد		fawaid	3	noun-m	benefit, advantage (plural)	seed	
+نقصان	نُقْصان	nuqsan|nuksan	4	noun-m	loss, harm	seed	
+نقصانات		nuqsanat	3	noun-m	loss, harm (plural)	seed	
+خطرہ	خَطْرہ	khatra	4	noun-m	danger, risk	seed	
+خطرات		khatrat	3	noun-m	danger, risk (plural)	seed	
+حادثہ	حادِثہ	hadsa|haadsa	3	noun-m	accident	seed	
+حادثات		hadsat	2	noun-m	accident (plural)	seed	
+کردار	کِرْدار	kirdar|kirdaar	4	noun-m	role, character	seed	
+رویہ	رَوَیّہ	rawayya|rawaiya|ravaiya	3	noun-m	attitude, behavior	seed	
+سفر	سَفَر	safar	4	noun-m	journey, travel	seed	
+مزدور	مَزْدُور	mazdoor|mazdur	3	noun-m	laborer	seed	
+کسان	کِسان	kisan|kisaan	3	noun-m	farmer	seed	
+مالک	مالِک	malik|maalik	4	noun-m	owner	seed	
+ملازم	مُلازِم	mulazim	3	noun-m	employee	seed	
+افسر	اَفْسَر	afsar	3	noun-m	officer	seed	
+صدر	صَدْر	sadr|sadar	4	noun-m	president	seed	
+وزیر	وَزِیر	wazir|vazir	4	noun-m	minister	seed	
+رہنما	رَہْنُما	rehnuma|rahnuma	3	noun-m	leader, guide	seed	
+عالم	عالِم	aalim|alim	3	noun-m	scholar	seed	عالَم (aalam) = world
+شاعر	شاعِر	shair|shaayar	3	noun-m	poet	seed	
+ادیب	اَدِیب	adeeb|adib	3	noun-m	writer, man of letters	seed	
+مصنف	مُصَنِّف	musannif	4	noun-m	author	seed	
+مصنفین		musannifeen	3	noun-m	author (plural)	seed	
+ناول		novel|naavel	3	noun-m	novel	seed	
+افسانہ	اَفْسانہ	afsana|afsaana	3	noun-m	short story	seed	
+افسانے		afsane	2	noun-m	short story (plural/oblique)	seed	
+شعر	شِعْر	sher	3	noun-m	couplet, verse	seed	
+اشعار		ashaar	2	noun-m	couplet, verse (plural)	seed	
+شکریہ	شُکْرِیہ	shukriya|shukria	5	noun-m	thanks, thank you	seed	
+ڈیم		dam	3	noun-m	dam	seed	
+بیراج		barrage|beraj	2	noun-m	barrage	seed	
+سیلاب	سَیلاب	sailab|selab	3	noun-m	flood	seed	
+بہاؤ		bahao|bahaao	3	noun-m	flow	seed	
+دباؤ		dabao|dabaao	3	noun-m	pressure	seed	
+ماحول	ماحَول	mahol|maahaul	4	noun-m	environment, atmosphere	seed	
+پل	پُل	pul	3	noun-m	bridge	seed	پَل (pal) = moment
+بجٹ		budget|bajat	3	noun-m	budget	seed	
+اللہ		allah	5	noun-m	Allah, God	seed	
+حافظ	حافِظ	hafiz	3	noun-m	protector (خدا حافظ = goodbye); one who knows the Quran by heart	seed	
+سلام	سَلام	salam|salaam	4	noun-m	greeting, peace	seed	
+السلام	اَلسَّلام	assalam|as salam	4	noun-m	peace (السلام علیکم = hello)	seed	
+اعتماد	اِعْتِماد	etimad|aitmad	3	noun-m	confidence, trust	seed	
+خیر	خَیر	khair|kher	3	noun-m	good, well-being	seed	
+اچھا		achha|acha|accha	5	adj	good (m sg)	seed	
+اچھی		achhi|achi	4	adj	good (f)	seed	
+اچھے		achhe|ache	4	adj	good (m pl/oblique)	seed	
+برا	بُرا	bura	4	adj	bad (m sg)	seed	
+بری		buri	3	adj	bad (f)	seed	
+برے		bure	3	adj	bad (m pl/oblique)	seed	
+بڑا		bara|bada	5	adj	big, great (m sg)	seed	
+بڑی		bari|badi	4	adj	big, great (f)	seed	
+بڑے		bare|bade	4	adj	big, great (m pl/oblique)	seed	
+چھوٹا		chhota|chota	5	adj	small (m sg)	seed	
+چھوٹی		chhoti|choti	4	adj	small (f)	seed	
+چھوٹے		chhote|chote	4	adj	small (m pl/oblique)	seed	
+نیا		naya|nya	5	adj	new (m sg)	seed	
+نئی		nai|nayi	4	adj	new (f)	seed	
+نئے		naye|nae	4	adj	new (m pl/oblique)	seed	
+پرانا		purana	4	adj	old (things) (m sg)	seed	
+پرانی		purani	3	adj	old (things) (f)	seed	
+پرانے		purane	3	adj	old (things) (m pl/oblique)	seed	
+لمبا		lamba	3	adj	long, tall (m sg)	seed	
+لمبی		lambi	2	adj	long, tall (f)	seed	
+لمبے		lambe	2	adj	long, tall (m pl/oblique)	seed	
+اونچا		ooncha|uncha	3	adj	high (m sg)	seed	
+اونچی		oonchi	2	adj	high (f)	seed	
+اونچے		oonche	2	adj	high (m pl/oblique)	seed	
+گہرا		gehra|gahra	3	adj	deep (m sg)	seed	
+گہری		gehri	2	adj	deep (f)	seed	
+گہرے		gehre	2	adj	deep (m pl/oblique)	seed	
+سچا		sacha|sachcha	3	adj	true, honest (m sg)	seed	
+سچی		sachi	2	adj	true, honest (f)	seed	
+سچے		sache	2	adj	true, honest (m pl/oblique)	seed	
+جھوٹا		jhoota|jhuta	3	adj	false, liar (m sg)	seed	
+جھوٹی		jhooti	2	adj	false, liar (f)	seed	
+جھوٹے		jhoote	2	adj	false, liar (m pl/oblique)	seed	
+ٹھنڈا		thanda	3	adj	cold (m sg)	seed	
+ٹھنڈی		thandi	2	adj	cold (f)	seed	
+ٹھنڈے		thande	2	adj	cold (m pl/oblique)	seed	
+میٹھا		meetha|mitha	3	adj	sweet (m sg)	seed	
+میٹھی		meethi	2	adj	sweet (f)	seed	
+میٹھے		meethe	2	adj	sweet (m pl/oblique)	seed	
+ہلکا		halka	3	adj	light (not heavy) (m sg)	seed	
+ہلکی		halki	2	adj	light (not heavy) (f)	seed	
+ہلکے		halke	2	adj	light (not heavy) (m pl/oblique)	seed	
+کالا		kala|kaala	3	adj	black (m sg)	seed	
+کالی		kali	2	adj	black (f)	seed	
+کالے		kale	2	adj	black (m pl/oblique)	seed	
+نیلا		neela|nila	3	adj	blue (m sg)	seed	
+نیلی		neeli	2	adj	blue (f)	seed	
+نیلے		neele	2	adj	blue (m pl/oblique)	seed	
+ہرا		hara	3	adj	green (m sg)	seed	
+ہری		hari	2	adj	green (f)	seed	
+ہرے		hare	2	adj	green (m pl/oblique)	seed	
+پیلا		peela|pila	3	adj	yellow (m sg)	seed	
+پیلی		peeli	2	adj	yellow (f)	seed	
+پیلے		peele	2	adj	yellow (m pl/oblique)	seed	
+پورا		poora|pura	5	adj	whole, complete (m sg)	seed	
+پوری		poori|puri	4	adj	whole, complete (f)	seed	
+پورے		poore|pure	4	adj	whole, complete (m pl/oblique)	seed	
+تھوڑا		thora|thoda	4	adj	a little (m sg)	seed	
+تھوڑی		thori|thodi	3	adj	a little (f)	seed	
+تھوڑے		thore|thode	3	adj	a little (m pl/oblique)	seed	
+سارا		saara|sara	4	adj	all, whole (m sg)	seed	
+ساری		saari|sari	3	adj	all, whole (f)	seed	
+سارے		saare|sare	3	adj	all, whole (m pl/oblique)	seed	
+پچھلا		pichhla|pichla	4	adj	previous, last (m sg)	seed	
+پچھلی		pichhli	3	adj	previous, last (f)	seed	
+پچھلے		pichhle	3	adj	previous, last (m pl/oblique)	seed	
+اگلا		agla	4	adj	next (m sg)	seed	
+اگلی		agli	3	adj	next (f)	seed	
+اگلے		agle	3	adj	next (m pl/oblique)	seed	
+پہلا		pehla|pahla	5	adj	first (m sg)	seed	
+پہلی		pehli|pahli	4	adj	first (f)	seed	
+دوسرا		doosra|dusra	5	adj	second, other (m sg)	seed	
+دوسری		doosri|dusri	4	adj	second, other (f)	seed	
+دوسرے		doosre|dusre	4	adj	second, other (m pl/oblique)	seed	
+تیسرا		teesra|tisra	4	adj	third (m sg)	seed	
+تیسری		teesri	3	adj	third (f)	seed	
+تیسرے		teesre	3	adj	third (m pl/oblique)	seed	
+چوتھا		chautha|chotha	4	adj	fourth (m sg)	seed	
+چوتھی		chauthi	3	adj	fourth (f)	seed	
+چوتھے		chauthe	3	adj	fourth (m pl/oblique)	seed	
+پانچواں		panchwan|paanchvan	3	adj	fifth (m sg)	seed	
+پانچویں		panchwen	2	adj	fifth (f/oblique)	seed	
+چھٹا		chhata|chata	3	adj	sixth (m sg)	seed	
+چھٹے		chhate	2	adj	sixth (m pl/oblique)	seed	
+ساتواں		satwan|saatvan	3	adj	seventh (m sg)	seed	
+ساتویں		satwen	2	adj	seventh (f/oblique)	seed	
+آٹھواں		aathwan|athvan	3	adj	eighth (m sg)	seed	
+آٹھویں		aathwen	2	adj	eighth (f/oblique)	seed	
+نواں		nawan|nauvan	3	adj	ninth (m sg)	seed	
+نویں		nawen	2	adj	ninth (f/oblique)	seed	
+دسواں		daswan|dasvan	3	adj	tenth (m sg)	seed	
+دسویں		daswen	2	adj	tenth (f/oblique)	seed	
+آخری		aakhri|akhri	4	adj	last, final	seed	
+درمیانہ		darmiyana	3	adj	medium, middle (m sg)	seed	
+درمیانی		darmiyani	2	adj	medium, middle (f)	seed	
+سیدھا		seedha|sidha	3	adj	straight (m sg)	seed	
+سیدھی		seedhi	2	adj	straight (f)	seed	
+سیدھے		seedhe	2	adj	straight (m pl/oblique)	seed	
+الٹا		ulta	3	adj	reverse, upside down (m sg)	seed	
+الٹی		ulti	2	adj	reverse, upside down (f)	seed	
+الٹے		ulte	2	adj	reverse, upside down (m pl/oblique)	seed	
+آدھا		aadha|adha	4	adj	half (m sg)	seed	
+آدھی		aadhi|adhi	3	adj	half (f)	seed	
+آدھے		aadhe	3	adj	half (m pl/oblique)	seed	
+اکیلا		akela	3	adj	alone (m sg)	seed	
+اکیلی		akeli	2	adj	alone (f)	seed	
+اکٹھا		ikattha|ikatha	3	adj	together, collected (m sg)	seed	
+اکٹھی		ikatthi	2	adj	together, collected (f)	seed	
+اکٹھے		ikatthe	2	adj	together, collected (m pl/oblique)	seed	
+تیز		tez	4	adj	fast, sharp	seed	
+سست	سُسْت	sust	3	adj	slow, lazy	seed	
+آسان		asan|aasaan	5	adj	easy	seed	
+ضروری	ضَرُوری	zaroori|zaruri	5	adj	necessary, important	seed	
+اہم	اَہَم	aham|ehem	5	adj	important	seed	
+خاص		khaas|khas	5	adj	special	seed	
+عام		aam|am	5	adj	common, general	seed	
+صحیح	صَحِیح	sahih|saheeh|sahi	5	adj	correct, right	seed	
+غلط	غَلَط	ghalat|galat	5	adj	wrong	seed	
+درست	دُرُسْت	durust	4	adj	correct, accurate	seed	
+خوش		khush	4	adj	happy	seed	
+ناراض		naraz|naaraaz	3	adj	angry, displeased	seed	
+اداس	اُداس	udas|udaas	3	adj	sad	seed	
+بیمار		bimar|beemar	3	adj	ill	seed	
+امیر	اَمِیر	ameer|amir	3	adj	rich	seed	
+غریب	غَرِیب	ghareeb|gareeb|gharib	4	adj	poor	seed	
+خوبصورت		khoobsurat|khubsurat	4	adj	beautiful	seed	also written خوب صورت
+صاف		saaf|saf	4	adj	clean, clear	seed	
+گرم	گَرْم	garam|garm	4	adj	hot, warm	seed	
+سرد	سَرْد	sard	3	adj	cold	seed	
+نرم	نَرْم	naram|narm	3	adj	soft	seed	
+سخت	سَخْت	sakht	4	adj	hard, strict	seed	
+بھاری		bhari|bhaari	3	adj	heavy	seed	
+سفید	سَفید	safaid|safed	3	adj	white	seed	
+سرخ	سُرْخ	surkh	3	adj	red	seed	
+لال		laal|lal	3	adj	red	seed	
+سبز	سَبْز	sabz	3	adj	green	seed	
+زرد	زَرْد	zard	2	adj	yellow	seed	
+خالی		khali|khaali	4	adj	empty, free	seed	
+مکمل	مُکَمَّل	mukammal	5	adj	complete	seed	
+ادھورا		adhoora|adhura	3	adj	incomplete	seed	
+تمام	تَمام	tamam|tamaam	5	adj	all, entire	seed	
+مختلف	مُخْتَلِف	mukhtalif	5	adj	different, various	seed	
+الگ		alag	4	adj	separate	seed	
+برابر		barabar	4	adj	equal	seed	
+مساوی	مُساوی	musawi|musavi	3	adj	equal	seed	
+واضح	واضِح	wazeh|wazih	5	adj	clear, evident	seed	
+ممکن	مُمْکِن	mumkin	5	adj	possible	seed	
+ناممکن		namumkin|na mumkin	4	adj	impossible	seed	
+آزاد		azad|aazad	4	adj	free, independent	seed	
+محفوظ	مَحْفُوظ	mehfooz|mahfuz	4	adj	safe, preserved	seed	
+خطرناک		khatarnak|khatarnaak	3	adj	dangerous	seed	
+مفید	مُفِید	mufeed|mufid	4	adj	useful	seed	
+مضبوط	مَضْبُوط	mazboot|mazbut	4	adj	strong	seed	
+کمزور		kamzor	4	adj	weak	seed	
+قدیم	قَدِیم	qadeem|qadim	4	adj	ancient, old	seed	
+جدید	جَدِید	jadeed|jadid	4	adj	modern, new	seed	
+موجودہ	مَوجُودہ	maujooda|mojuda	5	adj	current, present	seed	
+موجود	مَوجُود	maujood|mojud	5	adj	present, existing	seed	
+سابق	سابِق	sabiq|saabiq	4	adj	former	seed	
+سابقہ	سابِقہ	sabiqa	3	adj	previous, former	seed	
+آئندہ		aainda|ainda	4	adj	next, future	seed	
+گزشتہ	گُزَشْتہ	guzashta	4	adj	last, past	seed	
+ابتدائی		ibtidai	4	adj	initial, primary	seed	
+بنیادی		buniyadi|bunyadi	5	adj	basic, fundamental	seed	
+اصل	اَصْل	asal|asl	4	adj	original, real	seed	
+اصلی	اَصْلی	asli	3	adj	real, genuine	seed	
+حقیقی	حَقِیقی	haqeeqi|haqiqi	4	adj	real, actual	seed	
+اضافی	اِضافی	izafi	3	adj	additional, extra	seed	
+عالمی	عالَمی	aalmi|almi	4	adj	global, world	seed	
+قومی	قَومی	qaumi|qomi	4	adj	national	seed	
+مقامی	مَقامی	maqami	4	adj	local	seed	
+بین		bain|bayn	3	adj	between (بین الاقوامی = international)	seed	
+الاقوامی		alaqwami|al aqwami	3	adj	-national (بین الاقوامی = international)	seed	
+سرکاری		sarkari	4	adj	governmental, official	seed	
+نجی	نِجی	niji	3	adj	private	seed	
+ذاتی		zaati|zati	4	adj	personal	seed	
+عوامی		awami	3	adj	public	seed	
+شہری		shehri|shahri	4	adj	urban; citizen	seed	
+دیہی		dehi	3	adj	rural	seed	
+معاشی	مَعاشی	maashi|muashi	4	adj	economic	seed	
+سماجی	سَماجی	samaji	4	adj	social	seed	
+سیاسی	سِیاسی	siyasi	4	adj	political	seed	
+تعلیمی	تَعْلِیمی	taleemi|talimi	4	adj	educational	seed	
+تحقیقی	تَحْقِیقی	tahqeeqi|tehqiqi	4	adj	research (adj)	seed	
+علمی	عِلْمی	ilmi	4	adj	academic, scholarly	seed	
+سائنسی		sainsi	4	adj	scientific	seed	
+عملی	عَمَلی	amli	4	adj	practical	seed	
+نظری	نَظَری	nazari	3	adj	theoretical	seed	
+تاریخی	تارِیخی	tareekhi|tarikhi	4	adj	historical	seed	
+ثقافتی	ثَقافَتی	saqafti	3	adj	cultural	seed	
+مذہبی	مَذْہَبی	mazhabi	4	adj	religious	seed	
+اسلامی	اِسْلامی	islami	4	adj	Islamic	seed	
+اخلاقی	اَخْلاقی	akhlaqi	3	adj	moral, ethical	seed	
+قانونی	قانُونی	qanooni|qanuni	4	adj	legal	seed	
+طبی	طِبّی	tibbi	3	adj	medical	seed	
+ماحولیاتی		maholiyati	3	adj	environmental	seed	
+موسمیاتی		mausmiyati|mosmiyati	3	adj	climatic (موسمیاتی تبدیلی = climate change)	seed	
+زرعی	زَرْعی	zarai|zarayi	3	adj	agricultural	seed	
+صنعتی	صَنْعَتی	sanati	3	adj	industrial	seed	
+تکنیکی		takneeki|tekniki	3	adj	technical	seed	
+فنی	فَنّی	fanni	3	adj	technical, artistic	seed	
+لسانی	لِسانی	lisani	3	adj	linguistic	seed	
+ادبی	اَدَبی	adabi	3	adj	literary	seed	
+شماریاتی		shumariyati	2	adj	statistical	seed	
+معیاری	مِعْیاری	miyari	3	adj	standard, of good quality	seed	
+مثبت	مُثْبَت	musbat	4	adj	positive	seed	
+منفی	مَنْفی	manfi	4	adj	negative	seed	
+بالواسطہ		bilwasta	2	adj	indirect	seed	
+جزوی	جُزْوی	juzvi|juzwi	3	adj	partial	seed	
+مجموعی	مَجْمُوعی	majmooi|majmui	4	adj	overall, total	seed	
+بہتر	بِہْتَر	behtar|bahtar	5	adj	better	seed	
+بہترین	بِہْتَرِین	behtareen|behtarin	5	adj	best	seed	
+بدتر		badtar	3	adj	worse	seed	
+بدترین		badtareen	3	adj	worst	seed	
+ترین		tareen	3	adj	-est (superlative: اہم ترین)	seed	
+اعلی	اَعْلیٰ	aala|ala	4	adj	high, excellent	seed	standard spelling اعلیٰ with the standing alif mark
+کامیاب		kamyab|kaamyaab	4	adj	successful	seed	
+ناکام		nakam|nakaam	3	adj	unsuccessful	seed	
+مشہور	مَشْہُور	mashhoor|mashhur	4	adj	famous	seed	
+معروف	مَعْرُوف	maroof|maruf	3	adj	well known	seed	
+دلچسپ		dilchasp	4	adj	interesting	seed	
+قابل	قابِل	qabil|qaabil	5	adj	able, capable; worthy of (قابل ذکر)	seed	
+لائق		laiq|laaiq	3	adj	capable, competent	seed	
+ذہین	ذَہِین	zaheen|zahin	3	adj	intelligent	seed	
+مصروف	مَصْرُوف	masroof|masruf	4	adj	busy	seed	
+فارغ	فارِغ	farigh|farig	3	adj	free, at leisure	seed	
+تیار	تَیّار	tayyar|tayar	4	adj	ready	seed	
+لازمی	لازِمی	lazmi	4	adj	compulsory, necessary	seed	
+لازم	لازِم	lazim|laazim	3	adj	necessary, required	seed	
+اختیاری	اِخْتِیاری	ikhtiyari	3	adj	optional	seed	
+مناسب	مُناسِب	munasib	4	adj	appropriate, suitable	seed	
+نامناسب		namunasib	3	adj	inappropriate	seed	
+مخصوص	مَخْصُوص	makhsoos|makhsus	4	adj	specific, particular	seed	
+متعلقہ	مُتَعَلِّقہ	mutalliqa|mutaliqa	4	adj	relevant, concerned	seed	
+مخالف	مُخالِف	mukhalif	3	adj	opposite, opposing	seed	
+مختصر	مُخْتَصَر	mukhtasar	4	adj	brief, short	seed	
+طویل	طَوِیل	taweel|tawil	4	adj	long, lengthy	seed	
+تفصیلی	تَفْصِیلی	tafseeli|tafsili	4	adj	detailed	seed	
+جامع	جامِع	jaame|jami	3	adj	comprehensive	seed	
+عجیب	عَجِیب	ajeeb|ajib	3	adj	strange	seed	
+کثیر	کَثِیر	kaseer|kasir	3	adj	many, abundant	seed	
+قلیل	قَلِیل	qaleel|qalil	2	adj	few, little	seed	
+شدید	شَدِید	shadeed|shadid	4	adj	severe, intense	seed	
+معمولی	مَعْمُولی	mamooli|mamuli	4	adj	ordinary, minor	seed	
+مستقل	مُسْتَقِل	mustaqil	3	adj	permanent	seed	
+عارضی	عارِضی	aarzi|arzi	3	adj	temporary	seed	
+مستحکم	مُسْتَحْکَم	mustahkam	3	adj	stable, firm	seed	
+پائیدار		paidar|paaedar	3	adj	durable, sustainable	seed	
+معتبر	مُعْتَبَر	motabar|mutabar	3	adj	reliable, authoritative	seed	
+فوری		fori|fauri	3	adj	immediate	seed	
+آباد		abad|aabaad	3	adj	populated, inhabited (also in names: اسلام آباد)	seed	
+شامل	شامِل	shamil|shaamil	5	adj	included	seed	
+حاصل	حاصِل	hasil|haasil	5	adj	obtained, gained (حاصل کرنا)	seed	
+ختم	خَتْم	khatam|khatm	4	adj	finished, ended	seed	
+بند	بَنْد	band	4	adj	closed	seed	
+ثابت	ثابِت	sabit|saabit	4	adj	proven (ثابت کرنا)	seed	
+معلوم	مَعْلُوم	maloom|malum	5	adj	known (معلوم ہونا = to come to know)	seed	
+منتخب	مُنْتَخَب	muntakhab	3	adj	selected, elected	seed	
+جمع	جَمْع	jama|jamaa	4	adj	collected, gathered; plural	seed	
+تبدیل	تَبْدِیل	tabdeel|tabdil	4	adj	changed (تبدیل کرنا)	seed	
+مقرر	مُقَرَّر	muqarrar	3	adj	appointed, fixed	seed	
+منعقد	مُنْعَقِد	munaqid	3	adj	held (a meeting, event)	seed	
+فراہم	فَراہَم	faraham	4	adj	provided (فراہم کرنا)	seed	
+مہیا	مُہَیّا	muhayya|muhaiya	3	adj	provided, available	seed	
+قائم	قائِم	qaim|qaaim	4	adj	established	seed	
+برقرار		barqarar|baraqrar	3	adj	maintained, intact	seed	
+طے		tay|tai|tey	3	adj	settled, decided (طے کرنا)	seed	
+محسوس	مَحْسُوس	mehsoos|mahsus	4	adj	felt (محسوس کرنا)	seed	
+پیش		pesh	5	adj	forward, presented (پیش کرنا = to present)	seed	
+شائع	شائِع	shaya|shaai|shaaya	3	adj	published (شائع کرنا)	seed	
+شدہ	شُدہ	shuda	3	adj	-ed (participle in compounds: شائع شدہ)	seed	
+متاثر		mutasir|mutaassir	4	adj	affected (متاثر کرنا)	seed	
+واقع	واقِع	waqe|waqay	3	adj	situated; occurred	seed	
+پسند	پَسَنْد	pasand	4	adj	liked; liking (noun-f)	seed	
+ناپسند		napasand	2	adj	disliked	seed	
+مشترک	مُشْتَرَک	mushtarak	3	adj	common, shared	seed	
+مشترکہ	مُشْتَرَکہ	mushtarka	3	adj	joint, common	seed	
+انفرادی	اِنْفِرادی	infiradi	3	adj	individual	seed	
+اجتماعی	اِجْتِماعی	ijtimai	3	adj	collective	seed	
+ممتاز	مُمْتاز	mumtaz	3	adj	distinguished	seed	
+بیرونی		beroni|bairooni	3	adj	external, foreign	seed	
+اندرونی		andaroni|andruni	3	adj	internal	seed	
+ملکی	مُلْکی	mulki	3	adj	national, domestic	seed	
+غیرملکی		ghairmulki	3	adj	foreign	seed	also written غیر ملکی
+صفر	صِفْر	sifar|sifr|safar	4	num|noun-m	zero; Safar (second Hijri month)	seed	
+ایک		ek|aik	5	num	one	seed	
+تین		teen|tin	5	num	three	seed	
+چار		char|chaar	5	num	four	seed	
+پانچ		panch|paanch	5	num	five	seed	
+چھ		chhe|che|chay|chhay	4	num	six	seed	
+سات		saat|sat	4	num	seven	seed	
+آٹھ		aath|ath	4	num	eight	seed	
+نو		nau|no	4	num	nine	seed	نَو (nau) = nine; also "new" in compounds (نوجوان)
+دس		das	5	num	ten	seed	
+گیارہ		gyarah|gyara|giyara	3	num	eleven	seed	
+بارہ		barah|bara|baara	3	num	twelve	seed	
+تیرہ		terah|tera	3	num	thirteen	seed	
+چودہ		chaudah|chauda|choda	3	num	fourteen	seed	
+پندرہ		pandrah|pandra	3	num	fifteen	seed	
+سولہ		solah|sola	3	num	sixteen	seed	
+سترہ		satrah|satra	3	num	seventeen	seed	
+اٹھارہ		atharah|athara	3	num	eighteen	seed	
+انیس		unnees|unees|unis	3	num	nineteen	seed	
+بیس		bees|bis	4	num	twenty	seed	
+اکیس		ikkees|ikees	2	num	twenty-one	seed	
+بائیس		baees|bais	2	num	twenty-two	seed	
+تئیس		teis|taees	2	num	twenty-three	seed	
+چوبیس		chaubees|chobees	3	num	twenty-four	seed	
+پچیس		pachees|pachchees	3	num	twenty-five	seed	
+چھبیس		chhabbees|chabees	2	num	twenty-six	seed	
+ستائیس		sattaees|sataees	2	num	twenty-seven	seed	
+اٹھائیس		athaees|athais	2	num	twenty-eight	seed	
+انتیس		untees|unatees	2	num	twenty-nine	seed	
+تیس		tees|tis	4	num	thirty	seed	
+چالیس		chalees|chalis	4	num	forty	seed	
+پچاس		pachaas|pachas	4	num	fifty	seed	
+ساٹھ		saath|sath	3	num	sixty	seed	
+ستر		sattar|satar	3	num	seventy	seed	
+نوے		nawe|navve|nabbe	3	num	ninety	seed	
+ہزار	ہَزار	hazar|hazaar	5	num	thousand	seed	
+لاکھ		lakh|laakh	4	num	hundred thousand (lakh)	seed	
+کروڑ		karor|crore|karod	4	num	ten million (crore)	seed	
+ارب	اَرَب	arab	3	num	billion (thousand million)	seed	
+کھرب		kharab	2	num	hundred billion	seed	
+ڈیڑھ		derh|dedh	3	num	one and a half	seed	
+ڈھائی		dhai|dhaai	3	num	two and a half	seed	
+پونے		paune|pone	3	num	less a quarter (پونے دو = 1.75)	seed	
+دگنا		dugna	3	num	double	seed	
+بھگ		bhag	2	adv	(لگ بھگ = approximately)	seed	
+پیر		peer|pir	4	noun-m	Monday; spiritual guide	seed	پَیر (pair) = foot
+سوموار		somwar|somvar	3	noun-m	Monday	seed	
+منگل	مَنْگَل	mangal	4	noun-m	Tuesday	seed	
+بدھ	بُدھ	budh|budhh	4	noun-m	Wednesday	seed	
+جمعہ	جُمْعہ	juma|jumma|jumah	4	noun-m	Friday	seed	
+اتوار		itwar|itvar	4	noun-m	Sunday	seed	
+جنوری		january|janwari	4	noun-m	January	seed	
+فروری		february|farwari	4	noun-m	February	seed	
+مارچ		march|maarch	4	noun-m	March	seed	
+اپریل		april|aprail	4	noun-m	April	seed	
+مئی		may|mai|mayi	4	noun-m	May	seed	
+جون		june|joon	4	noun-m	June	seed	
+جولائی		july|julai	4	noun-m	July	seed	
+اگست		august|agast	4	noun-m	August	seed	
+ستمبر		september|sitambar	4	noun-m	September	seed	
+اکتوبر		october|aktubar	4	noun-m	October	seed	
+نومبر		november|navambar	4	noun-m	November	seed	
+دسمبر		december|disambar	4	noun-m	December	seed	
+محرم	مُحَرَّم	muharram|muharam	4	noun-m	Muharram (first Hijri month)	seed	مَحْرَم (mahram) = close relative
+ربیع	رَبِیع	rabi|rabee	3	noun-m	Rabi (ربیع الاول، ربیع الثانی)	seed	
+الاول		al awwal|ul awwal	3	noun-m	the first (ربیع الاول)	seed	
+الثانی		al sani|us sani	3	noun-m	the second (ربیع الثانی)	seed	
+جمادی	جُمادی	jamadi|jumada	3	noun-m	Jumada (جمادی الاول، جمادی الثانی)	seed	
+رجب	رَجَب	rajab	3	noun-m	Rajab	seed	
+شعبان	شَعْبان	shaban|shaaban	3	noun-m	Shaban	seed	
+رمضان	رَمَضان	ramzan|ramazan|ramadan	4	noun-m	Ramadan	seed	
+شوال	شَوّال	shawwal|shawal	3	noun-m	Shawwal	seed	
+ذوالقعدہ		zulqada|zul qada	2	noun-m	Dhu al-Qadah	seed	also written ذیقعد، ذی قعدہ
+ذوالحجہ		zulhijja|zul hajj	3	noun-m	Dhu al-Hijjah	seed	also written ذی الحجہ
+چیت		chet|chait	2	noun-m	Chet (Bikrami month, March to April)	seed	
+بیساکھ		baisakh|besakh	2	noun-m	Baisakh (Bikrami month, April to May)	seed	
+جیٹھ		jeth	2	noun-m	Jeth (Bikrami month, May to June)	seed	
+ساون		saawan|sawan	3	noun-m	Sawan (Bikrami month, July to August; monsoon)	seed	
+بھادوں		bhadon|bhaadon	2	noun-m	Bhadon (Bikrami month, August to September)	seed	
+پھاگن		phagan|phagun	2	noun-m	Phagan (Bikrami month, February to March)	seed	
+عیسوی		eeswi|isvi	3	adj	AD, of the Common Era	seed	
+ہجری	ہِجْری	hijri	3	adj	Hijri (Islamic calendar)	seed	
+قبل	قَبْل	qabl	3	adj	before (قبل مسیح = BC)	seed	
+مسیح	مَسِیح	maseeh|masih	3	name	Christ (قبل مسیح = BC)	seed	
+پاکستان		pakistan	5	name	Pakistan	seed	
+بھارت		bharat	4	name	India	seed	
+ہندوستان		hindustan	3	name	India (historical name)	seed	
+افغانستان		afghanistan	4	name	Afghanistan	seed	
+ایران		iran	4	name	Iran	seed	
+چین		cheen|chin	4	name	China; peace, rest (چین = calm)	seed	
+بنگلہ		bangla	3	name	Bangla (بنگلہ دیش = Bangladesh)	seed	
+دیش		desh	3	name	country (بنگلہ دیش)	seed	
+سری		sri	2	name	Sri (سری لنکا)	seed	
+لنکا		lanka	2	name	Lanka (سری لنکا)	seed	
+نیپال		nepal	3	name	Nepal	seed	
+سعودی		saudi	4	name	Saudi (سعودی عرب = Saudi Arabia)	seed	
+عرب	عَرَب	arab	4	name	Arab, Arabia	seed	
+ترکی		turki|turkey	4	name	Turkey; Turkish	seed	
+امریکہ		amreeka|america	4	name	America, United States	seed	
+برطانیہ		bartania|bartaniya	4	name	Britain	seed	
+انگلینڈ		england	3	name	England	seed	
+کینیڈا		canada|kaneda	3	name	Canada	seed	
+آسٹریلیا		australia	3	name	Australia	seed	
+جرمنی		germany|jarmani	3	name	Germany	seed	
+فرانس		france|faraans	3	name	France	seed	
+جاپان		japan|jaapan	3	name	Japan	seed	
+روس		roos|rus	3	name	Russia	seed	
+ملائیشیا		malaysia|malaishia	3	name	Malaysia	seed	
+انڈونیشیا		indonesia	3	name	Indonesia	seed	
+مصر	مِصْر	misr|misar	3	name	Egypt	seed	
+قطر	قَطَر	qatar	3	name	Qatar	seed	
+کویت		kuwait|kuwet	3	name	Kuwait	seed	
+عمان		oman|umaan	3	name	Oman	seed	
+امارات	اِمارات	emarat|imarat	3	name	Emirates (متحدہ عرب امارات)	seed	
+متحدہ	مُتَّحِدہ	muttahida	4	name	united (اقوام متحدہ، متحدہ عرب امارات)	seed	
+عراق	عِراق	iraq	3	name	Iraq	seed	
+فلسطین	فِلَسْطِین	falasteen|filistin	3	name	Palestine	seed	
+ازبکستان		uzbekistan	2	name	Uzbekistan	seed	
+پنجاب		punjab|panjab	5	name	Punjab	seed	
+سندھ		sindh|sind	4	name	Sindh; the Indus river	seed	
+بلوچستان		balochistan|baluchistan	4	name	Balochistan	seed	
+خیبر		khyber|khaibar	4	name	Khyber (خیبر پختونخوا)	seed	
+پختونخوا		pakhtunkhwa	4	name	Pakhtunkhwa (خیبر پختونخوا)	seed	
+گلگت		gilgit	3	name	Gilgit	seed	
+بلتستان		baltistan	3	name	Baltistan (گلگت بلتستان)	seed	
+کشمیر	کَشْمِیر	kashmir|kashmeer	4	name	Kashmir	seed	
+جہلم	جِہْلَم	jhelum|jehlum	3	name	Jhelum (river and city)	seed	
+چناب		chenab|chanab	3	name	Chenab river	seed	
+راوی		ravi|raavi	3	name	Ravi river	seed	
+ستلج		sutlej|satluj	2	name	Sutlej river	seed	
+کراچی		karachi	5	name	Karachi	seed	
+لاہور		lahore|lahaur	5	name	Lahore	seed	
+راولپنڈی		rawalpindi|pindi	4	name	Rawalpindi	seed	
+پشاور		peshawar|pishawar	4	name	Peshawar	seed	
+کوئٹہ		quetta|koita	4	name	Quetta	seed	
+ملتان		multan	4	name	Multan	seed	
+فیصل	فَیصَل	faisal	3	name	Faisal (فیصل آباد)	seed	
+حیدرآباد		hyderabad|haidarabad	3	name	Hyderabad	seed	also written حیدر آباد
+سیالکوٹ		sialkot	3	name	Sialkot	seed	
+گوجرانوالہ		gujranwala	3	name	Gujranwala	seed	
+سرگودھا		sargodha	3	name	Sargodha	seed	
+بہاولپور		bahawalpur	3	name	Bahawalpur	seed	
+سکھر		sukkur|sakhar	3	name	Sukkur	seed	
+لاڑکانہ		larkana	2	name	Larkana	seed	
+ایبٹ		abbott|aibat	3	name	Abbott (ایبٹ آباد)	seed	
+مظفرآباد		muzaffarabad	3	name	Muzaffarabad	seed	also written مظفر آباد
+مری		murree|mari	3	name	Murree	seed	
+گجرات		gujrat	3	name	Gujrat	seed	
+ساہیوال		sahiwal	3	name	Sahiwal	seed	
+ڈیرہ		dera	3	name	Dera (ڈیرہ غازی خان، ڈیرہ اسماعیل خان)	seed	
+مردان		mardan	3	name	Mardan	seed	
+سوات		swat|sawat	3	name	Swat	seed	
+چترال		chitral	2	name	Chitral	seed	
+ٹیکسلا		taxila|teksila	3	name	Taxila	seed	
+اٹک		attock|atak	3	name	Attock	seed	
+کوہاٹ		kohat	2	name	Kohat	seed	
+گوادر		gwadar|gawadar	3	name	Gwadar	seed	
+میرپور		mirpur	3	name	Mirpur	seed	
+دہلی		delhi|dehli	3	name	Delhi	seed	
+ممبئی		mumbai	3	name	Mumbai	seed	
+کابل		kabul	3	name	Kabul	seed	
+تہران		tehran	3	name	Tehran	seed	
+ریاض		riyadh|riyaz	3	name	Riyadh	seed	
+مکہ	مَکّہ	makkah|makka|mecca	4	name	Makkah	seed	
+مدینہ	مَدِینہ	madina|madinah	4	name	Madinah	seed	
+جدہ	جِدّہ	jeddah|jidda	3	name	Jeddah	seed	
+دبئی		dubai	4	name	Dubai	seed	
+لندن		london	3	name	London	seed	
+بیجنگ		beijing	2	name	Beijing	seed	
+ڈھاکہ		dhaka	3	name	Dhaka	seed	
+علیکم	عَلَیکُم	alaikum|alaykum	4	part	on you (السلام علیکم)	seed	
+وعلیکم	وَعَلَیکُم	walaikum|wa alaikum	4	part	and on you (وعلیکم السلام)	seed	
+الحمدللہ		alhamdulillah	4	part	praise be to God	seed	
+شاء		sha	3	part	willed (ان شاء اللہ)	seed	
+ماشاءاللہ		mashallah|masha allah	3	part	what God has willed	seed	also written ما شاء اللہ
+انشاءاللہ		inshallah|insha allah	3	part	God willing	seed	also written ان شاء اللہ

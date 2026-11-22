@@ -1,0 +1,11 @@
+{
+  "id": "cle-urdu-spellchecker",
+  "name": "Urdu Spell Checker v1.0 word list",
+  "by": "Center for Language Engineering (CLE), KICS, UET Lahore (originally CRULP)",
+  "license": "GPL-3.0",
+  "url": "https://www.cle.org.pk/software/langproc/spellcheck.htm",
+  "download": "https://www.cle.org.pk/Downloads/langproc/urdu_components/Urdu_SpellChecker_SourceCode_v1.0.zip",
+  "file": "cle-wordlist.tsv",
+  "columns": { "word": "word", "count": "count" },
+  "credit": "Urdu word list from the Urdu Spell Checker v1.0 by the Center for Language Engineering (CLE), KICS, UET Lahore (originally CRULP), used under the GNU GPL v3."
+}

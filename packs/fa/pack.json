@@ -1,0 +1,66 @@
+{
+  "code": "fa",
+  "name": "Persian",
+  "nativeName": "فارسی",
+  "region": "Iran",
+  "dir": "rtl",
+  "version": "2.0.0",
+  "font": {
+    "family": "Vazirmatn",
+    "bundled": true,
+    "lineHeight": 1.8
+  },
+  "digits": "persian",
+  "spelling": {
+    "mode": "full"
+  },
+  "clitics": {
+    "prefix": [],
+    "suffix": []
+  },
+  "license": "Apache-2.0 (word list); CC-BY-SA-4.0 (rules)",
+  "sources": [
+    {
+      "what": "Spelling word list (Lilak, Persian spell checking dictionary)",
+      "license": "Apache-2.0",
+      "url": "https://github.com/b00f/lilak"
+    },
+    {
+      "what": "Hunspell files, npm package dictionary-fa 2.0.0",
+      "license": "Apache-2.0",
+      "url": "https://github.com/wooorm/dictionaries/tree/main/dictionaries/fa"
+    }
+  ],
+  "downloads": [
+    {
+      "name": "index.aff",
+      "url": "https://cdn.jsdelivr.net/npm/dictionary-fa@2.0.0/index.aff",
+      "sha256": "dba0980816354ad969aa46dda0c040eeebda4a9381be331e17eae8647a2a1e1c",
+      "license": "Apache-2.0",
+      "what": "dictionary-fa 2.0.0 index.aff (Lilak)"
+    },
+    {
+      "name": "index.dic",
+      "url": "https://cdn.jsdelivr.net/npm/dictionary-fa@2.0.0/index.dic",
+      "sha256": "314f31e059994f26e8016c834b14dfd10f74834b3f623a6040265b8f2a9dddab",
+      "license": "Apache-2.0",
+      "what": "dictionary-fa 2.0.0 index.dic (Lilak)"
+    },
+    {
+      "name": "license",
+      "url": "https://cdn.jsdelivr.net/npm/dictionary-fa@2.0.0/license",
+      "sha256": "7429736f069a84049bcfbee436e5cea3a3fd9b98348d880d9e43ebcf39721989",
+      "license": "Apache-2.0",
+      "what": "dictionary-fa 2.0.0 license notice"
+    }
+  ],
+  "hunspell": {
+    "aff": "index.aff",
+    "dic": "index.dic"
+  },
+  "licenseFiles": {
+    "word-list-NOTICE.txt": "download:license",
+    "Apache-2.0.txt": "licenses/Apache-2.0.txt"
+  },
+  "maintainers": []
+}

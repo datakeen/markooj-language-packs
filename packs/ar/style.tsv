@@ -1,0 +1,96 @@
+# Arabic style hints for Markooj: wordy, informal or overused phrases and a better choice. Columns are separated by Tabs. See README.md.
+phrase	better	why
+قام بدراسة	درس	قام بـ followed by a noun is a long way to say the verb itself.
+قام بإجراء	أجرى	قام بـ followed by a noun is a long way to say the verb itself.
+قام بتحليل	حلل	قام بـ followed by a noun is a long way to say the verb itself.
+قام بجمع	جمع	قام بـ followed by a noun is a long way to say the verb itself.
+قام بإعداد	أعد	قام بـ followed by a noun is a long way to say the verb itself.
+قام بتطوير	طور	قام بـ followed by a noun is a long way to say the verb itself.
+قام بتصميم	صمم	قام بـ followed by a noun is a long way to say the verb itself.
+قام باستخدام	استخدم	قام بـ followed by a noun is a long way to say the verb itself.
+قامت بدراسة	درست	قامت بـ followed by a noun is a long way to say the verb itself.
+قام الباحث بدراسة	درس الباحث	قام بـ followed by a noun is a long way to say the verb itself.
+قام الباحث بتحليل	حلل الباحث	قام بـ followed by a noun is a long way to say the verb itself.
+تم إجراء	أجري	تم with a verbal noun is an indirect passive. The passive verb itself is shorter and clearer.
+تم استخدام	استخدم	تم with a verbal noun is an indirect passive. The passive verb (استُخدم) is shorter, or name who did it.
+تم تحليل	حلل	تم with a verbal noun is an indirect passive. The passive verb (حُلّل) is shorter, or name who did it.
+تم جمع	جمع	تم with a verbal noun is an indirect passive. The passive verb (جُمع) is shorter, or name who did it.
+تم اختيار	اختير	تم with a verbal noun is an indirect passive. The passive verb itself is shorter.
+تم تطبيق	طبق	تم with a verbal noun is an indirect passive. The passive verb (طُبّق) is shorter, or name who did it.
+تم تحديد	حدد	تم with a verbal noun is an indirect passive. The passive verb (حُدّد) is shorter, or name who did it.
+تم إعداد	أعد	تم with a verbal noun is an indirect passive. The passive verb (أُعدّ) is shorter, or name who did it.
+تمت دراسة	درس	تمت with a verbal noun is an indirect passive. The passive verb (دُرس) is shorter, or name who did it.
+تمت مراجعة	روجع	تمت with a verbal noun is an indirect passive. The passive verb itself is shorter.
+تمت مناقشة	نوقش	تمت with a verbal noun is an indirect passive. The passive verb itself is shorter.
+تم التوصل إلى	توصلت الدراسة إلى|توصلنا إلى	Say who reached the finding: the study or the researchers.
+يتم استخدام	يستخدم	يتم with a verbal noun is an indirect passive. The passive verb (يُستخدم) is shorter.
+يتم تحليل	يحلل	يتم with a verbal noun is an indirect passive. The passive verb (يُحلَّل) is shorter.
+يتم إجراء	يجرى	يتم with a verbal noun is an indirect passive. The passive verb (يُجرى) is shorter.
+يتم تطبيق	يطبق	يتم with a verbal noun is an indirect passive. The passive verb (يُطبَّق) is shorter.
+يتم تحديد	يحدد	يتم with a verbal noun is an indirect passive. The passive verb (يُحدَّد) is shorter.
+بشكل كبير	كثيرا|إلى حد كبير	بشكل كبير is used very often; a single adverb is shorter.
+بشكل عام	عموما	A single adverb is shorter.
+بشكل خاص	خصوصا	A single adverb is shorter.
+بشكل واضح	بوضوح	A single word says the same.
+بصورة واضحة	بوضوح	A single word says the same.
+بشكل مباشر	مباشرة	A single word says the same.
+بشكل كامل	تماما|كاملا	A single word says the same.
+بشكل سريع	بسرعة	A single word says the same.
+بشكل دقيق	بدقة	A single word says the same.
+بشكل مستمر	باستمرار	A single word says the same.
+بشكل فعال	بفعالية	A single word says the same.
+بصورة كبيرة	كثيرا|إلى حد كبير	A single adverb is shorter.
+بطريقة سريعة	بسرعة	A single word says the same.
+في الوقت الحالي	حاليا	A single word says the same.
+في الوقت الحاضر	حاليا|الآن	A single word says the same.
+في نفس الوقت	في الوقت نفسه	Careful writers put نفس after the noun it stresses: الوقت نفسه.
+نفس الشيء	الشيء نفسه	Careful writers put نفس after the noun it stresses: الشيء نفسه.
+نفس النتيجة	النتيجة نفسها	Careful writers put نفس after the noun it stresses: النتيجة نفسها.
+بالإضافة إلى ذلك	كذلك|فضلا عن ذلك	بالإضافة إلى ذلك is used very often; vary it, or use a shorter link.
+من خلال استخدام	باستخدام	من خلال adds nothing here.
+وذلك لأن	لأن	وذلك adds nothing before لأن.
+حيث أن	حيث إن|إذ إن|لأن	حيث is about place. To give a reason, use إذ إن or لأن. (After حيث, if used, write إن: حيث إن.)
+بحيث أن	بحيث	بحيث is followed directly by a sentence, without أن.
+سوف لن	لن	لن already points to the future; سوف before it is wrong.
+سوف لا	لن	To deny the future, use لن alone.
+متواجد	موجود	Careful writers use موجود (present, available).
+يلعب دورا	يؤدي دورا	"Plays a role" is borrowed from English. In Arabic a role is performed: يؤدي دورا, or say يسهم.
+تلعب دورا	تؤدي دورا	"Plays a role" is borrowed from English. In Arabic a role is performed: تؤدي دورا, or say تسهم.
+يلعب دورًا	يؤدي دورًا	"Plays a role" is borrowed from English. In Arabic a role is performed: يؤدي دورًا.
+تلعب دورًا	تؤدي دورًا	"Plays a role" is borrowed from English. In Arabic a role is performed: تؤدي دورًا.
+تحت الدراسة	قيد الدراسة	"Under study" is borrowed from English. Arabic says قيد الدراسة.
+يجب علينا أن	علينا أن|يجب أن	يجب and علينا say the same thing; one is enough.
+مما لا شك فيه أن	لا شك أن	A shorter form says the same.
+في حالة إذا	إذا	في حالة and إذا say the same thing; إذا alone is enough.
+في حالة ما إذا	إذا	في حالة ما and إذا say the same thing; إذا alone is enough.
+من أجل أن	لكي|كي	A shorter link says the same.
+عدد كبير من	كثير من	A shorter form says the same.
+عاد مرة أخرى	عاد	عاد already means "came back": مرة أخرى repeats it.
+أعاد مرة أخرى	أعاد	أعاد already means "did again": مرة أخرى repeats it.
+التعاون المشترك	التعاون	Cooperation is always shared: المشترك repeats it.
+النتيجة النهائية	النتيجة	Often النهائية adds nothing; keep it only when there were earlier results.
+إن دل على شيء فإنما يدل على	يدل على	A long set phrase; the short verb says the same.
+أخذ بعين الاعتبار	راعى	A long set phrase; the verb راعى says the same.
+يأخذ بعين الاعتبار	يراعي	A long set phrase; the verb يراعي says the same.
+على الرغم من أن	مع أن|رغم أن	A shorter link says the same.
+عشان	لأن|من أجل	Spoken word. In writing use لأن (because) or من أجل (for).
+علشان	لأن|من أجل	Spoken word. In writing use لأن (because) or من أجل (for).
+ليش	لماذا	Spoken word. In writing use لماذا (why).
+ايش	ماذا|ما	Spoken word. In writing use ماذا or ما (what).
+إيش	ماذا|ما	Spoken word. In writing use ماذا or ما (what).
+وش	ماذا|ما	Spoken word (Gulf). In writing use ماذا or ما (what).
+اللي	الذي|التي|الذين	Spoken word. In writing use الذي, التي or الذين (who, which).
+هذي	هذه	Spoken form. In writing use هذه (this, f.).
+كمان	أيضا	Spoken word. In writing use أيضا (also).
+هيك	هكذا	Spoken word. In writing use هكذا (like this).
+دحين	الآن	Spoken word (Hijaz). In writing use الآن (now).
+يبغى	يريد	Spoken word (Gulf). In writing use يريد (wants).
+أبغى	أريد	Spoken word (Gulf). In writing use أريد (I want).
+نبغى	نريد	Spoken word (Gulf). In writing use نريد (we want).
+شوي	قليلا	Spoken word. In writing use قليلا (a little).
+شوية	قليلا	Spoken word. In writing use قليلا (a little).
+وايد	كثيرا|كثير	Spoken word (Gulf). In writing use كثير (much, many).
+مو	ليس|لا	Spoken word. In writing use ليس or لا (not).
+مش	ليس|لا	Spoken word. In writing use ليس or لا (not).
+بس	لكن|فقط	Spoken word. In writing use لكن (but) or فقط (only).
+كده	هكذا|كذلك	Spoken word (Egypt). In writing use هكذا (like this).

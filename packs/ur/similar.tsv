@@ -1,0 +1,31 @@
+# Letters that sound alike (sound) or look alike (shape) in Urdu. Markooj uses them to rank spelling suggestions:
+# a word that differs from the typed word only by letters of the same group comes first.
+# group: the letters, separated by spaces. kind: sound or shape. note: where the group comes from.
+# Most groups follow the letter groups of the Urdu Spell Checker v1.0 by the Center for Language Engineering (CLE),
+# KICS, UET Lahore (files soundex.spl and shapex.spl), written again here as data.
+group	kind	note
+ث س ص ش	sound	CLE soundex group 1 (s sounds)
+ت ٹ ط ۃ	sound	CLE soundex group 2 (t sounds)
+ذ ز ض ظ	sound	CLE soundex group 3 (z sounds)
+ج چ	sound	CLE soundex group 4
+ح ہ ھ	sound	CLE soundex group 5 (h sounds); ھ added
+خ ک ق غ گ	sound	CLE soundex group 6 (sounds made at the back of the mouth)
+د ڈ ر ڑ	sound	CLE soundex group 7
+ب پ ف و	sound	CLE soundex group 8 (sounds made with the lips)
+م ن ں	sound	CLE soundex group 9 (nasal sounds)
+ز ژ	sound	CLE soundex group 0 has ژ alone; paired with ز here
+ا ع	sound	added: both often carry only a vowel, as in علم and الم
+ی ے	sound	added: choti ye and bari ye at the end of a word
+ا آ ل	shape	CLE shapex group 1
+ب پ ہ	shape	CLE shapex group 2
+ئ ث ٹ ن ش س	shape	CLE shapex group 3
+ب پ ت ٹ ث ن	shape	added: the same body with different dots
+ح خ ج چ	shape	CLE shapex group 4
+د ڈ ذ ر ڑ ز ژ و ؤ	shape	CLE shapex group 5
+ص ض	shape	CLE shapex group 6
+ط ظ	shape	CLE shapex group 7
+ع غ ف ق م	shape	CLE shapex group 8
+ک گ	shape	CLE shapex group 9
+ے ۓ	shape	CLE shapex group 0
+ی ئ	shape	added: ye with and without hamza
+ہ ۂ ۃ	shape	added: the end forms of he

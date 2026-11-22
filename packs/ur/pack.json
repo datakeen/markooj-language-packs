@@ -1,0 +1,24 @@
+{
+  "code": "ur",
+  "name": "Urdu",
+  "nativeName": "اردو",
+  "region": "Pakistan",
+  "dir": "rtl",
+  "version": "2.1.0",
+  "font": {
+    "family": "Noto Nastaliq Urdu",
+    "bundled": true,
+    "lineHeight": 2.15
+  },
+  "digits": "urdu",
+  "spelling": {
+    "mode": "full"
+  },
+  "clitics": {
+    "prefix": [],
+    "suffix": []
+  },
+  "license": "CC BY-SA 4.0 (Markooj words and rules); GPL-3.0 (CLE word list)",
+  "phrases": false,
+  "maintainers": []
+}

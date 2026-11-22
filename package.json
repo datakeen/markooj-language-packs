@@ -1,0 +1,24 @@
+{
+  "name": "markooj-language-packs",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Language packs for Markooj: word lists, spelling and writing rules for Urdu, Arabic, Punjabi (Shahmukhi) and Persian.",
+  "license": "AGPL-3.0-or-later",
+  "author": "Ahmed Bilal",
+  "homepage": "https://github.com/datakeen/markooj-language-packs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datakeen/markooj-language-packs.git"
+  },
+  "scripts": {
+    "build": "node tools/build.js",
+    "check": "node tools/build.js --check",
+    "test": "node tools/test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1"
+  }
+}

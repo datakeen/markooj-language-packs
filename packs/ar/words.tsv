@@ -1,0 +1,2496 @@
+# Arabic (Saudi Arabia, Modern Standard Arabic) word list for Markooj. Columns are separated by Tabs. See README.md.
+# aarab: nouns and adjectives are written without the case ending; verbs with their usual ending. status seed = not yet checked by a native speaker.
+word	aarab	roman	freq	pos	meaning	status	note
+من	مِنْ	min|man	5	prep	from	seed	also مَنْ: who
+إلى	إِلَى	ila|ilaa	5	prep	to	seed	
+على	عَلَى	ala|alaa	5	prep	on	seed	
+في	فِي	fi|fee	5	prep	in	seed	
+عن	عَنْ	an	5	prep	about, from	seed	
+مع	مَعَ	maa|ma	5	prep	with	seed	
+بين	بَيْنَ	bayna|bain|bayn|bayan|bayyan	5	prep	between	seed	also بَيَّنَ: show, make clear (past: he)
+عند	عِنْدَ	inda|ind	5	prep	at, with	seed	
+لدى	لَدَى	lada|ladaa	5	prep	at, with, has	seed	
+حتى	حَتَّى	hatta|hata	5	prep	until, even	seed	
+منذ	مُنْذُ	mundhu|munzu|mundh	5	prep	since	seed	
+خلال	خِلَالَ	khilal|khilala|khilaal	4	prep	during, through	seed	
+قبل	قَبْلَ	qabl|qabla|kabl	5	prep	before	seed	
+بعد	بَعْدَ	bad|baad|bada	5	prep	after	seed	
+فوق	فَوْقَ	fawq|fawqa|fauq	4	prep	above	seed	
+تحت	تَحْتَ	taht|tahta	4	prep	under	seed	
+أمام	أَمَامَ	amam|amama|amaam	4	prep	in front of	seed	
+خلف	خَلْفَ	khalf|khalfa	3	prep	behind	seed	
+وراء	وَرَاءَ	wara|waraa	3	prep	behind, beyond	seed	
+حول	حَوْلَ	hawl|hawla|haul	4	prep	around, about	seed	
+ضد	ضِدَّ	didd|did|zid	3	prep	against	seed	
+نحو	نَحْوَ	nahw|nahwa	4	prep	toward, about	seed	
+دون	دُونَ	dun|doon|duna	4	prep	without, below	seed	
+عبر	عَبْرَ	abr|abra	4	prep	across, via	seed	
+حسب	حَسَبَ	hasab|hasaba	4	prep	according to	seed	also حَسِبَ (he thought) and حَسْب (enough)
+وفق	وَفْقَ	wafq|wafqa	3	prep	according to	seed	
+مثل	مِثْلَ	mithl|mithla|misl|mathal|maththal	4	prep	like	seed	noun مِثْل; also مَثَّلَ: represent (past: he)
+غير	غَيْرَ	ghayr|ghair|ghayra|ghayar|ghayyar	4	prep	other than, non-	seed	noun غَيْر; also غَيَّرَ: change (past: he)
+سوى	سِوَى	siwa|siwaa	3	prep	except	seed	
+بدون	بِدُونِ	bidun|bidoon	4	prep	without	seed	
+طوال	طِوَالَ	tiwal|tiwaal	3	prep	throughout	seed	
+أثناء	أَثْنَاءَ	athna|athnaa|asna	4	prep	during	seed	
+إزاء	إِزَاءَ	izaa|iza	2	prep	regarding, facing	seed	
+تجاه	تُجَاهَ	tujah|tujaha|tujaah	3	prep	toward	seed	
+قرب	قُرْبَ	qurb|qurba	3	prep	near	seed	
+مقابل	مُقَابِلَ	muqabil|muqabila|muqaabil	3	prep	opposite, in return for	seed	
+رغم	رَغْمَ	raghm|raghma	4	prep	despite	seed	
+لدن	لَدُنْ	ladun	1	prep	from, at (formal)	seed	
+عليه	عَلَيْهِ	alayhi|alaih	5	prep	on him, on it	seed	
+عليها	عَلَيْهَا	alayha|alaiha	4	prep	on her, on it	seed	
+عليهم	عَلَيْهِمْ	alayhim|alaihim	4	prep	on them	seed	
+عليهما	عَلَيْهِمَا	alayhima	2	prep	on the two of them	seed	
+عليهن	عَلَيْهِنَّ	alayhinna	2	prep	on them (f.)	seed	
+علينا	عَلَيْنَا	alayna|alaina	4	prep	on us	seed	
+عليك	عَلَيْكَ	alayk|alaika|alayka	3	prep	on you	seed	
+عليكم	عَلَيْكُمْ	alaykum|alaikum	3	prep	on you (pl.)	seed	
+إليه	إِلَيْهِ	ilayhi|ilaih	4	prep	to him, to it	seed	
+إليها	إِلَيْهَا	ilayha|ilaiha	4	prep	to her, to it	seed	
+إليهم	إِلَيْهِمْ	ilayhim|ilaihim	3	prep	to them	seed	
+إلينا	إِلَيْنَا	ilayna|ilaina	3	prep	to us	seed	
+إليك	إِلَيْكَ	ilayk|ilaika	3	prep	to you	seed	
+إليكم	إِلَيْكُمْ	ilaykum|ilaikum	3	prep	to you (pl.)	seed	
+إلي	إِلَيَّ	ilayya|ilaiya	2	prep	to me	seed	
+لديه	لَدَيْهِ	ladayhi|ladaih	4	prep	he has	seed	
+لديها	لَدَيْهَا	ladayha|ladaiha	3	prep	she has	seed	
+لديهم	لَدَيْهِمْ	ladayhim|ladaihim	3	prep	they have	seed	
+لدينا	لَدَيْنَا	ladayna|ladaina	3	prep	we have	seed	
+لديك	لَدَيْكَ	ladayk|ladaika	3	prep	you have	seed	
+لديكم	لَدَيْكُمْ	ladaykum|ladaikum	2	prep	you have (pl.)	seed	
+لدي	لَدَيَّ	ladayya|ladaiya	3	prep	I have	seed	
+له	لَهُ	lahu|lah	5	prep	for him, he has	seed	
+لها	لَهَا	laha	5	prep	for her, she has	seed	
+لهم	لَهُمْ	lahum	4	prep	for them	seed	
+لهما	لَهُمَا	lahuma	2	prep	for the two of them	seed	
+لنا	لَنَا	lana	4	prep	for us	seed	
+لي	لِي	li|lee	4	prep	for me	seed	
+لك	لَكَ	laka|lak|laki	4	prep	for you	seed	also لَكِ: for you (f.)
+لكم	لَكُمْ	lakum	3	prep	for you (pl.)	seed	
+به	بِهِ	bihi|bih	4	prep	with it, with him	seed	
+بها	بِهَا	biha	4	prep	with it, with her	seed	
+بهم	بِهِمْ	bihim	3	prep	with them	seed	
+بي	بِي	bi|bee	2	prep	with me	seed	
+بك	بِكَ	bika|bik	2	prep	with you	seed	
+منه	مِنْهُ	minhu|minh	4	prep	from him, from it	seed	
+منها	مِنْهَا	minha	4	prep	from her, from it	seed	
+منهم	مِنْهُمْ	minhum	4	prep	from them	seed	
+منهما	مِنْهُمَا	minhuma	3	prep	from the two of them	seed	
+مني	مِنِّي	minni|mini	3	prep	from me	seed	
+منا	مِنَّا	minna|mina	3	prep	from us	seed	
+فيه	فِيهِ	fihi|feeh	4	prep	in it	seed	
+فيها	فِيهَا	fiha|feeha	4	prep	in it, in her	seed	
+فيهم	فِيهِمْ	fihim|feehim	3	prep	in them	seed	
+عنه	عَنْهُ	anhu|anh	4	prep	about him, about it	seed	
+عنها	عَنْهَا	anha	4	prep	about her, about it	seed	
+عنهم	عَنْهُمْ	anhum	3	prep	about them	seed	
+معه	مَعَهُ	maahu|maah	3	prep	with him	seed	
+معها	مَعَهَا	maaha	3	prep	with her	seed	
+معهم	مَعَهُمْ	maahum	3	prep	with them	seed	
+بينهم	بَيْنَهُمْ	baynahum|bainahum	3	prep	between them	seed	
+بينهما	بَيْنَهُمَا	baynahuma|bainahuma	3	prep	between the two	seed	
+عنده	عِنْدَهُ	indahu|indah	3	prep	he has, with him	seed	
+عندما	عِنْدَمَا	indama|indamaa	5	conj	when	seed	
+مما	مِمَّا	mimma|mima	4	part	from what, which	seed	
+عما	عَمَّا	amma|ama	3	part	about what	seed	
+فيما	فِيمَا	fima|feema	4	part	in what, while	seed	
+ممن	مِمَّنْ	mimman	2	part	from whom	seed	
+عمن	عَمَّنْ	amman	2	part	about whom	seed	
+أو	أَوْ	aw|ow|au	5	conj	or	seed	
+أم	أُمّ	um|umm|am	4	noun-f	mother	seed	also أَمْ: or (in questions)
+ثم	ثُمَّ	thumma|summa|thuma	5	conj	then	seed	
+بل	بَلْ	bal	4	conj	rather, but	seed	
+لكن	لَكِنْ	lakin|lakinna|laakin	5	conj	but	seed	also لَكِنَّ before a noun
+إذا	إِذَا	idha|iza|itha	5	conj	if, when	seed	also إِذًا (so, then)
+إن	إِنْ	in|inna|ina	5	conj	if	seed	also إِنَّ: indeed, that
+لو	لَوْ	law|lau	4	conj	if (unreal)	seed	
+لولا	لَوْلَا	lawla|laula	3	conj	were it not for	seed	
+كي	كَيْ	kay|kai	3	conj	so that	seed	
+لكي	لِكَيْ	likay|likai	3	conj	so that	seed	
+حيث	حَيْثُ	haythu|haith|hais	4	conj	where, since	seed	
+إذ	إِذْ	idh|iz	4	conj	since, when	seed	
+لأن	لِأَنَّ	lianna|li-anna|liana	5	conj	because	seed	
+أن	أَنَّ	anna|ana|an	5	conj	that	seed	also أَنْ: to, that
+كأن	كَأَنَّ	kaanna|kaana	3	conj	as if	seed	
+كما	كَمَا	kama|kamaa	5	conj	as, also	seed	
+بينما	بَيْنَمَا	baynama|bainama	4	conj	while	seed	
+كلما	كُلَّمَا	kullama|kulama	3	conj	whenever	seed	
+لما	لَمَّا	lamma|lama	3	conj	when, not yet	seed	
+حين	حِينَ	hina|heena	3	conj	when	seed	
+حينما	حِينَمَا	hinama|heenama	2	conj	when	seed	
+إذن	إِذَنْ	idhan|izan|ithan	3	conj	therefore, so	seed	
+أما	أَمَّا	amma|ama	4	conj	as for	seed	
+إما	إِمَّا	imma|ima	3	conj	either	seed	
+لذلك	لِذَلِكَ	lidhalik|lizalik|lithalik	4	conj	therefore	seed	
+لذا	لِذَا	lidha|liza|litha	4	conj	therefore	seed	
+كذلك	كَذَلِكَ	kadhalik|kazalik|kathalik	4	conj	likewise, also	seed	
+ألا	أَلَّا	alla|ala	3	conj	that not	seed	
+لئلا	لِئَلَّا	lialla	2	conj	so that not	seed	
+بيد	بَيْدَ	bayda|baida	2	conj	however	seed	
+مهما	مَهْمَا	mahma	3	conj	whatever	seed	
+لا	لَا	la|laa	5	part	no, not	seed	
+لم	لَمْ	lam	5	part	did not	seed	
+لن	لَنْ	lan	5	part	will not	seed	
+قد	قَدْ	qad|kad	5	part	may, already	seed	
+لقد	لَقَدْ	laqad|lakad	4	part	indeed (has)	seed	
+سوف	سَوْفَ	sawfa|sawf|sauf	4	part	will	seed	
+ليس	لَيْسَ	laysa|laisa|lays	5	part	is not	seed	
+ليست	لَيْسَتْ	laysat|laisat	4	part	is not (f.)	seed	
+لست	لَسْتُ	lastu|last	3	part	I am not	seed	
+ليسوا	لَيْسُوا	laysu|laisu	3	part	they are not	seed	
+نعم	نَعَمْ	naam|naem|nam	4	part	yes	seed	
+كلا	كَلَّا	kalla|kala|kila|kilaa	2	part	no, never	seed	also كِلَا: both
+بلى	بَلَى	bala|balaa	2	part	yes (after a negative question)	seed	
+هل	هَلْ	hal	5	part	question word (yes/no)	seed	
+ما	مَا	ma|maa	5	part	what, not	seed	
+ماذا	مَاذَا	madha|maza|matha	5	part	what	seed	
+لماذا	لِمَاذَا	limadha|limaza|limatha	5	part	why	seed	
+كيف	كَيْفَ	kayfa|kaif|kayf	5	part	how	seed	
+أين	أَيْنَ	ayna|ain|ayn	5	part	where	seed	
+متى	مَتَى	mata|mataa	4	part	when	seed	
+كم	كَمْ	kam	4	part	how many, how much	seed	
+أي	أَيّ	ayy|ay|ai	4	part	which, any	seed	also أَيْ (that is)
+أيها	أَيُّهَا	ayyuha|ayuha	2	part	O (calling)	seed	
+يا	يَا	ya|yaa	4	part	O (calling)	seed	
+إنما	إِنَّمَا	innama|inama	3	part	only, rather	seed	
+لعل	لَعَلَّ	laalla|lalla|laala	3	part	perhaps	seed	
+ليت	لَيْتَ	layta|laita	2	part	if only	seed	
+فقط	فَقَطْ	faqat|fakat	5	part	only	seed	
+أيضا	أَيْضًا	aydan|aizan|aydhan|ayzan	5	part	also	seed	
+جدا	جِدًّا	jiddan|jidan	5	part	very	seed	
+ربما	رُبَّمَا	rubbama|rubama	4	part	perhaps	seed	
+إلا	إِلَّا	illa|ila	5	part	except, only	seed	
+أنا	أَنَا	ana|anaa	5	pron	I	seed	
+أنت	أَنْتَ	anta|ant|inta	5	pron	you (m.)	seed	also أَنْتِ (you, f.)
+أنتما	أَنْتُمَا	antuma	2	pron	you two	seed	
+أنتم	أَنْتُمْ	antum	4	pron	you (pl.)	seed	
+أنتن	أَنْتُنَّ	antunna	2	pron	you (f. pl.)	seed	
+هو	هُوَ	huwa|howa|hua	5	pron	he, it	seed	
+هي	هِيَ	hiya|hia|heya	5	pron	she, it	seed	
+هما	هُمَا	huma	4	pron	they two	seed	
+هم	هُمْ	hum	5	pron	they	seed	
+هن	هُنَّ	hunna|huna	3	pron	they (f.)	seed	
+نحن	نَحْنُ	nahnu|nahn	5	pron	we	seed	
+هذا	هَذَا	hadha|haza|hatha|hada	5	pron	this (m.)	seed	
+هذه	هَذِهِ	hadhihi|hazihi|hathihi|hadhi	5	pron	this (f.)	seed	
+ذلك	ذَلِكَ	dhalika|zalik|thalik|dhalik	5	pron	that (m.)	seed	
+تلك	تِلْكَ	tilka|tilk	5	pron	that (f.)	seed	
+هؤلاء	هَؤُلَاءِ	haulai|haula|haulaa	4	pron	these	seed	
+أولئك	أُولَئِكَ	ulaika|ulaaika|ulaik	3	pron	those	seed	
+هذان	هَذَانِ	hadhani|hazan|hazani	3	pron	these two (m.)	seed	
+هذين	هَذَيْنِ	hadhayn|hazain|hadhayni	3	pron	these two (m., after a verb or preposition)	seed	
+هاتان	هَاتَانِ	hatani|hataan	2	pron	these two (f.)	seed	
+هاتين	هَاتَيْنِ	hatayn|hatain	2	pron	these two (f., after a verb or preposition)	seed	
+ذاك	ذَاكَ	dhak|zak|dhaka	2	pron	that	seed	
+هنا	هُنَا	huna|hona	5	adv	here	seed	
+هناك	هُنَاكَ	hunak|hunaka|honak	5	adv	there	seed	
+هنالك	هُنَالِكَ	hunalik|hunalika	2	adv	there	seed	
+الذي	الَّذِي	alladhi|allazi|allathi	5	pron	who, which (m.)	seed	
+التي	الَّتِي	allati|allatee	5	pron	who, which (f.)	seed	
+الذين	الَّذِينَ	alladhina|allazina|allatheen	5	pron	who (m. pl.)	seed	
+اللذان	اللَّذَانِ	alladhan|alladhani	2	pron	who (two, m.)	seed	
+اللذين	اللَّذَيْنِ	alladhayn|allazain	2	pron	who (two, m., after a verb or preposition)	seed	
+اللتان	اللَّتَانِ	allatan|allatani	2	pron	who (two, f.)	seed	
+اللتين	اللَّتَيْنِ	allatayn|allatain	2	pron	who (two, f., after a verb or preposition)	seed	
+اللواتي	اللَّوَاتِي	allawati|allawatee	2	pron	who (f. pl.)	seed	
+اللاتي	اللَّاتِي	allati|allatee	2	pron	who (f. pl.)	seed	
+كل	كُلّ	kull|kul	5	pron	all, every	seed	
+بعض	بَعْض	bad|baad|baadh	5	pron	some	seed	
+جميع	جَمِيع	jami|jamee|jamia	5	pron	all	seed	
+كلتا	كِلْتَا	kilta|kiltaa	2	pron	both (f.)	seed	
+أحد	أَحَد	ahad	4	pron	one, someone	seed	
+إحدى	إِحْدَى	ihda|ihdaa	4	pron	one (f.)	seed	
+ذو	ذُو	dhu|zu|thu	3	pron	having, owner of	seed	
+ذوي	ذَوِي	dhawi|zawi	2	pron	people of, having	seed	
+الآن	الْآنَ	alan|alaan|al-an	5	adv	now	seed	
+اليوم	الْيَوْمَ	alyawm|alyaum|alyom	5	adv	today	seed	
+أمس	أَمْسِ	ams|amsi	4	adv	yesterday	seed	
+غدا	غَدًا	ghadan|ghada	4	adv	tomorrow	seed	
+دائما	دَائِمًا	daiman|daaiman|dayman	4	adv	always	seed	
+أحيانا	أَحْيَانًا	ahyanan|ahyaanan	4	adv	sometimes	seed	
+غالبا	غَالِبًا	ghaliban|ghaaliban	4	adv	often, mostly	seed	
+عادة	عَادَةً	adatan|aadatan|aada	4	adv	usually	seed	noun عَادَة (habit)
+أبدا	أَبَدًا	abadan|abada	3	adv	never, ever	seed	
+قريبا	قَرِيبًا	qariban|kareeban|qareeban	3	adv	soon	seed	
+مؤخرا	مُؤَخَّرًا	muakhkharan|muakharan	3	adv	recently	seed	
+سابقا	سَابِقًا	sabiqan|saabiqan	4	adv	previously	seed	
+لاحقا	لَاحِقًا	lahiqan|laahiqan	4	adv	later	seed	
+مباشرة	مُبَاشَرَةً	mubasharatan|mubashara|mubashira|mubaashira	4	adv	directly, right away	seed	also مُبَاشِرَة: direct (f.)
+تقريبا	تَقْرِيبًا	taqriban|takreeban|taqreeban	4	adv	approximately	seed	
+خصوصا	خُصُوصًا	khususan|khusoosan	3	adv	especially	seed	
+عموما	عُمُومًا	umuman|umooman	3	adv	generally	seed	
+مثلا	مَثَلًا	mathalan|masalan	4	adv	for example	seed	
+أولا	أَوَّلًا	awwalan|awalan	4	adv	first(ly)	seed	
+ثانيا	ثَانِيًا	thaniyan|saniyan|thaaniyan	4	adv	second(ly)	seed	
+ثالثا	ثَالِثًا	thalithan|salisan	3	adv	third(ly)	seed	
+رابعا	رَابِعًا	rabian|raabian	2	adv	fourth(ly)	seed	
+أخيرا	أَخِيرًا	akhiran|akheeran	4	adv	finally, at last	seed	
+معا	مَعًا	maan|maaan	4	adv	together	seed	
+كثيرا	كَثِيرًا	kathiran|kaseeran|katheeran	4	adv	a lot, often	seed	
+قليلا	قَلِيلًا	qalilan|qaleelan|kaleelan	4	adv	a little	seed	
+سريعا	سَرِيعًا	sarian|sareean	3	adv	quickly	seed	
+حقا	حَقًّا	haqqan|haqan	3	adv	truly	seed	
+فعلا	فِعْلًا	filan|feelan	3	adv	actually, indeed	seed	
+طبعا	طَبْعًا	taban|tabaan	3	adv	of course	seed	
+حاليا	حَالِيًّا	haliyyan|haaliyan|haliyan	4	adv	currently	seed	
+أصلا	أَصْلًا	aslan	3	adv	originally, at all	seed	
+تماما	تَمَامًا	tamaman|tamaaman	3	adv	completely	seed	
+نسبيا	نِسْبِيًّا	nisbiyyan|nisbiyan	3	adv	relatively	seed	
+إطلاقا	إِطْلَاقًا	itlaqan|itlaaqan	2	adv	at all	seed	
+فورا	فَوْرًا	fawran|fauran	3	adv	immediately	seed	
+بعيدا	بَعِيدًا	baidan|baeedan	3	adv	far away	seed	
+جيدا	جَيِّدًا	jayyidan|jayidan	3	adv	well	seed	
+هكذا	هَكَذَا	hakadha|hakaza|hakatha	4	adv	like this, thus	seed	
+أينما	أَيْنَمَا	aynama|ainama	2	adv	wherever	seed	
+حيثما	حَيْثُمَا	haythuma|haithuma	2	adv	wherever	seed	
+كيفما	كَيْفَمَا	kayfama|kaifama	2	adv	however, in whatever way	seed	
+قط	قَطُّ	qattu|qat	2	adv	never (in the past)	seed	
+ليلا	لَيْلًا	laylan|lailan	2	adv	at night	seed	
+نهارا	نَهَارًا	naharan|nahaaran	2	adv	by day	seed	
+صباحا	صَبَاحًا	sabahan|sabaahan	3	adv	in the morning, a.m.	seed	
+يوم	يَوْم	yawm|yaum|yom	5	noun-m	day	seed	
+أيام	أَيَّام	ayyam|ayam|ayyaam	4	noun-m	days	seed	
+ليلة	لَيْلَة	layla|laila|lailah	4	noun-f	night	seed	
+ليال	لَيَالٍ	layalin|layal	2	noun-f	nights	seed	
+ليالي	لَيَالِي	layali|layalee	2	noun-f	nights (with ال or in a phrase)	seed	
+ليل	لَيْل	layl|lail	4	noun-m	night	seed	
+نهار	نَهَار	nahar|nahaar	3	noun-m	daytime	seed	
+صباح	صَبَاح	sabah|sabaah	4	noun-m	morning	seed	
+مساء	مَسَاء	masa|masaa	4	noun-m	evening	seed	
+ظهر	ظُهْر	zuhr|dhuhr|zohr|zahar|zahara	3	noun-m	noon	seed	also ظَهَرَ: appear (past: he)
+عصر	عَصْر	asr	4	noun-m	afternoon, era	seed	
+فجر	فَجْر	fajr	3	noun-m	dawn	seed	
+مغرب	مَغْرِب	maghrib	3	noun-m	sunset	seed	المغرب is also Morocco
+عشاء	عِشَاء	isha|ishaa	3	noun-m	nightfall, evening prayer	seed	
+ساعة	سَاعَة	saa|saaa|saah	5	noun-f	hour, clock	seed	
+ساعات	سَاعَات	saat	4	noun-f	hour, clock (pl.)	seed	
+دقيقة	دَقِيقَة	daqiqa|daqeeqa|dakika	4	noun-f	minute / precise, fine (f.)	seed	
+دقائق	دَقَائِق	daqaiq|dakaik	3	noun-f	minutes	seed	
+ثانية	ثَانِيَة	thaniya|saniya|thaaniya	4	noun-f	second (of time)	seed	
+ثوان	ثَوَانٍ	thawanin|sawani	2	noun-f	seconds	seed	
+أسبوع	أُسْبُوع	usbu|usboo|usbooa	4	noun-m	week	seed	
+أسابيع	أَسَابِيع	asabi|asabee	3	noun-m	weeks	seed	
+شهر	شَهْر	shahr	5	noun-m	month	seed	
+أشهر	أَشْهُر	ashhur	4	noun-m	months	seed	
+شهور	شُهُور	shuhur|shuhoor	3	noun-m	months	seed	
+سنة	سَنَة	sana|sanah	5	noun-f	year	seed	
+سنوات	سَنَوَات	sanawat|sanawaat	5	noun-f	years	seed	
+سنين	سِنِينَ	sinin|sineen	2	noun-f	years	seed	
+عام	عَام	am|aam|aamm	5	noun-m	year	seed	also عَامّ (general, public)
+أعوام	أَعْوَام	awam|aawaam	3	noun-m	years	seed	
+قرن	قَرْن	qarn|karn	4	noun-m	century	seed	
+قرون	قُرُون	qurun|quroon	3	noun-m	centuries	seed	
+وقت	وَقْت	waqt|wakt	5	noun-m	time	seed	
+أوقات	أَوْقَات	awqat|auqat	3	noun-m	times	seed	
+زمن	زَمَن	zaman	4	noun-m	time, era	seed	
+زمان	زَمَان	zaman|zamaan	3	noun-m	time	seed	
+تاريخ	تَارِيخ	tarikh|tareekh|taareekh	5	noun-m	history, date	seed	
+مرة	مَرَّة	marra|mara|marrah	5	noun-f	time (one occurrence)	seed	
+مرات	مَرَّات	marat|marraat|maraat	4	noun-f	time (one occurrence) (pl.)	seed	
+فترة	فَتْرَة	fatra|fatrah	4	noun-f	period	seed	
+فترات	فَتَرَات	fatarat	3	noun-f	periods	seed	
+مدة	مُدَّة	mudda|muddah|muda	4	noun-f	duration	seed	
+لحظة	لَحْظَة	lahza|lahdha	3	noun-f	moment	seed	
+عهد	عَهْد	ahd	3	noun-m	era, pledge	seed	
+مستقبل	مُسْتَقْبَل	mustaqbal|mustakbal	4	noun-m	future	seed	
+ماض	مَاضٍ	madin|maad|maz	3	noun-m	past	seed	
+ماضي	مَاضِي	madi|maadi|mazi	3	noun-m	past (with ال or in a phrase)	seed	
+حاضر	حَاضِر	hadir|haadir|hazir	3	noun-m	present	seed	
+موسم	مَوْسِم	mawsim|mausim	3	noun-m	season	seed	
+صيف	صَيْف	sayf|saif	3	noun-m	summer	seed	
+شتاء	شِتَاء	shita|shitaa	3	noun-m	winter	seed	
+ربيع	رَبِيع	rabi|rabee	3	noun-m	spring, Rabi (month)	seed	
+خريف	خَرِيف	kharif|khareef	3	noun-m	autumn	seed	
+الأحد	الْأَحَد	alahad|al-ahad	4	noun-m	Sunday	seed	أَحَد alone means one
+الاثنين	الِاثْنَيْن	alithnayn|alithnain|alisnain	4	noun-m	Monday	seed	
+الثلاثاء	الثُّلَاثَاء	althulatha|aththulathaa|alsulasa	4	noun-m	Tuesday	seed	
+الأربعاء	الْأَرْبِعَاء	alarbia|alarbiaa|al-arbia	4	noun-m	Wednesday	seed	
+الخميس	الْخَمِيس	alkhamis|alkhamees	4	noun-m	Thursday	seed	
+الجمعة	الْجُمُعَة	aljuma|aljumua|aljumuah	4	noun-f	Friday	seed	
+السبت	السَّبْت	alsabt|assabt|as-sabt	4	noun-m	Saturday	seed	
+يناير		yanayir|yanair|yanayer	3	noun-m	January	seed	
+فبراير		fibrayir|fabrayir|febrayer	3	noun-m	February	seed	
+مارس		maris|mars|maaris	3	noun-m	March	seed	also مَارَسَ (he practiced)
+أبريل		abril|ibril	3	noun-m	April	seed	also written إبريل
+مايو		mayu|mayo|maayo	3	noun-m	May	seed	
+يونيو		yunyu|yunyo|younio	3	noun-m	June	seed	
+يوليو		yulyu|yulyo|youlio	3	noun-m	July	seed	
+أغسطس		ughustus|aghustus|aghostos	3	noun-m	August	seed	
+سبتمبر		sibtambir|sebtember|september	3	noun-m	September	seed	
+أكتوبر		uktubar|oktober|october	3	noun-m	October	seed	
+نوفمبر		nufambir|novamber|november	3	noun-m	November	seed	
+ديسمبر		disambir|disember|december	3	noun-m	December	seed	
+محرم	مُحَرَّم	muharram|muharam	3	noun-m	Muharram (1st Hijri month)	seed	
+صفر	صَفَر	safar|sifr	3	noun-m	Safar (2nd Hijri month)	seed	also صِفْر: zero
+جمادى	جُمَادَى	jumada|jumaada	3	noun-m	Jumada (5th and 6th Hijri months)	seed	
+رجب	رَجَب	rajab	3	noun-m	Rajab (7th Hijri month)	seed	
+شعبان	شَعْبَان	shaban|shaaban	3	noun-m	Shaban (8th Hijri month)	seed	
+رمضان	رَمَضَان	ramadan|ramazan|ramadhan	4	noun-m	Ramadan (9th Hijri month)	seed	
+شوال	شَوَّال	shawwal|shawal	3	noun-m	Shawwal (10th Hijri month)	seed	
+القعدة	الْقَعْدَة	alqada|alqiada|alqaada	3	noun-m	al-Qada, in ذو القعدة (11th Hijri month)	seed	also read الْقِعْدَة
+الحجة	الْحِجَّة	alhijja|alhijjah|alhajja	3	noun-m	al-Hijja, in ذو الحجة (12th Hijri month)	seed	also read الْحَجَّة
+هجري	هِجْرِيّ	hijri|hijree	3	adj	Hijri	seed	
+هجرية	هِجْرِيَّة	hijriya|hijriyya	2	adj	Hijri (f.)	seed	
+ميلادي	مِيلَادِيّ	miladi|meelaadi	3	adj	Gregorian (AD)	seed	
+ميلادية	مِيلَادِيَّة	miladiya|meelaadiyya|meelaadiya	2	adj	Gregorian (AD) (f.)	seed	
+واحد	وَاحِد	wahid|waahid	5	num	one	seed	
+واحدة	وَاحِدَة	wahida|waahida	4	num	one (f.)	seed	
+اثنان	اثْنَان	ithnan|ithnaan|isnaan	4	num	two	seed	
+اثنين	اثْنَيْنِ	ithnayni|isnayni	4	num	two (after a verb or preposition)	seed	
+اثنتان	اثْنَتَانِ	ithnatani|ithnataani|isnataani	3	num	two (f.)	seed	
+اثنتين	اثْنَتَيْنِ	ithnatayni|isnatayni	3	num	two (f., after a verb or preposition)	seed	
+اثنا	اثْنَا	ithna|ithnaa|isnaa	3	num	two (in twelve)	seed	
+اثنتا	اثْنَتَا	ithnata|ithnataa|isnataa	2	num	two (f., in twelve)	seed	
+ثلاثة	ثَلَاثَة	thalatha|thalaatha|salaasa	4	num	three	seed	
+ثلاث	ثَلَاث	thalath|thalaath|salaas	4	num	three (before f. nouns)	seed	
+أربعة	أَرْبَعَة	arbaa	4	num	four	seed	
+أربع	أَرْبَع	arba	4	num	four (before f. nouns)	seed	
+خمسة	خَمْسَة	khamsa	4	num	five	seed	
+خمس	خَمْس	khams	4	num	five (before f. nouns)	seed	also خُمُس (a fifth)
+ستة	سِتَّة	sita|sitta	4	num	six	seed	
+ست	سِتّ	sit|sitt	4	num	six (before f. nouns)	seed	
+سبعة	سَبْعَة	saba	4	num	seven	seed	
+سبع	سَبْع	sab	4	num	seven (before f. nouns)	seed	
+ثمانية	ثَمَانِيَة	thamaniya|thamaaniya|samaaniya	4	num	eight	seed	
+ثمان	ثَمَانٍ	thamanin|thamaanin|samaanin	3	num	eight (before f. nouns)	seed	
+ثماني	ثَمَانِي	thamani|thamaanee|samaanee	3	num	eight (before f. nouns, in a phrase)	seed	
+تسعة	تِسْعَة	tisa	4	num	nine	seed	
+تسع	تِسْع	tis	4	num	nine (before f. nouns)	seed	
+عشرة	عَشَرَة	ashara	4	num	ten	seed	
+عشر	عَشْر	ashr	4	num	ten (before f. nouns)	seed	also عَشَرَ (in eleven to nineteen) and عُشْر (a tenth)
+عشرون	عِشْرُونَ	ishruna|ishroona	4	num	twenty	seed	
+عشرين	عِشْرِينَ	ishrina|ishreena	4	num	twenty (after a verb or preposition)	seed	
+ثلاثون	ثَلَاثُونَ	thalathuna|thalaathoona|salaasoona	4	num	thirty	seed	
+ثلاثين	ثَلَاثِينَ	thalathina|thalaatheena|salaaseena	4	num	thirty (after a verb or preposition)	seed	
+أربعون	أَرْبَعُونَ	arbauna|arbaoona	4	num	forty	seed	
+أربعين	أَرْبَعِينَ	arbaina|arbaeena	4	num	forty (after a verb or preposition)	seed	
+خمسون	خَمْسُونَ	khamsuna|khamsoona	4	num	fifty	seed	
+خمسين	خَمْسِينَ	khamsina|khamseena	4	num	fifty (after a verb or preposition)	seed	
+ستون	سِتُّونَ	situna|sittoona|sitoona	3	num	sixty	seed	
+ستين	سِتِّينَ	sitina|sitteena|siteena	3	num	sixty (after a verb or preposition)	seed	
+سبعون	سَبْعُونَ	sabuna|saboona	3	num	seventy	seed	
+سبعين	سَبْعِينَ	sabina|sabeena	3	num	seventy (after a verb or preposition)	seed	
+ثمانون	ثَمَانُونَ	thamanuna|thamaanoona|samaanoona	3	num	eighty	seed	
+ثمانين	ثَمَانِينَ	thamanina|thamaaneena|samaaneena	3	num	eighty (after a verb or preposition)	seed	
+تسعون	تِسْعُونَ	tisuna|tisoona	3	num	ninety	seed	
+تسعين	تِسْعِينَ	tisina|tiseena	3	num	ninety (after a verb or preposition)	seed	
+مائة	مِائَة	mia|miah|miya	4	num	hundred	seed	also written مئة
+مئة	مِئَة	mia|miah|miya	4	num	hundred	seed	also written مائة
+مائتان	مِائَتَانِ	miaatani|miaataani	2	num	two hundred	seed	
+مائتين	مِائَتَيْنِ	miaatayni	2	num	two hundred (after a verb or preposition)	seed	
+ألف	أَلْف	alf	4	num	thousand	seed	
+ألفان	أَلْفَانِ	alfani|alfaani	3	num	two thousand	seed	
+ألفين	أَلْفَيْنِ	alfayni	3	num	two thousand (after a verb or preposition)	seed	
+آلاف	آلَاف	alaf|aalaaf	4	num	thousands	seed	
+مليون	مِلْيُون	milyun|milyoon	4	num	million	seed	
+ملايين	مَلَايِين	malayin|malaayeen	3	num	millions	seed	
+مليار	مِلْيَار	milyar|milyaar	3	num	billion	seed	
+مليارات	مِلْيَارَات	milyarat|milyaaraat	2	num	billions	seed	
+أول	أَوَّل	awal|awwal	5	adj	first	seed	
+أولى	أُولَى	ula|oolaa	4	adj	first (f.)	seed	
+ثان	ثَانٍ	thanin|thaanin|saanin	3	adj	second	seed	
+ثاني	ثَانِي	thani|thaanee|saanee	4	adj	second (with ال or in a phrase)	seed	
+ثالث	ثَالِث	thalith|thaalith|saalis	4	adj	third	seed	
+ثالثة	ثَالِثَة	thalitha|thaalitha|saalisa	3	adj	third (f.)	seed	
+رابع	رَابِع	rabi|raabi	4	adj	fourth	seed	
+رابعة	رَابِعَة	rabia|raabia	3	adj	fourth (f.)	seed	
+خامس	خَامِس	khamis|khaamis	3	adj	fifth	seed	
+خامسة	خَامِسَة	khamisa|khaamisa	2	adj	fifth (f.)	seed	
+سادس	سَادِس	sadis|saadis	3	adj	sixth	seed	
+سادسة	سَادِسَة	sadisa|saadisa	2	adj	sixth (f.)	seed	
+سابع	سَابِع	sabi|saabi	3	adj	seventh	seed	
+سابعة	سَابِعَة	sabia|saabia	2	adj	seventh (f.)	seed	
+ثامن	ثَامِن	thamin|thaamin|saamin	3	adj	eighth	seed	
+ثامنة	ثَامِنَة	thamina|thaamina|saamina	2	adj	eighth (f.)	seed	
+تاسع	تَاسِع	tasi|taasi	3	adj	ninth	seed	
+تاسعة	تَاسِعَة	tasia|taasia	2	adj	ninth (f.)	seed	
+عاشر	عَاشِر	ashir|aashir	3	adj	tenth	seed	
+عاشرة	عَاشِرَة	ashira|aashira	2	adj	tenth (f.)	seed	
+أخير	أَخِير	akhir|akheer	4	adj	last, final	seed	
+أخيرة	أَخِيرَة	akhira|akheera	4	adj	last, final (f.) / last (f.)	seed	
+نصف	نِصْف	nisf|nasif|nasifu	4	noun-m	half	seed	also نَصِفُ: describe (present: we)
+ثلث	ثُلُث	thuluth|sulus	3	noun-m	a third	seed	
+ربع	رُبْع	rub	3	noun-m	a quarter	seed	
+عدد	عَدَد	adad	5	noun-m	number	seed	
+أعداد	أَعْدَاد	adad|adaad	4	noun-m	numbers	seed	
+رقم	رَقْم	raqm	4	noun-m	number, figure	seed	
+أرقام	أَرْقَام	arqam|arqaam	3	noun-m	numbers, figures	seed	
+نسبة	نِسْبَة	nisba	4	noun-f	ratio, percentage	seed	
+نسب	نِسَب	nisab	3	noun-f	ratios	seed	
+مئوي	مِئَوِيّ	miawi	3	adj	percent (adj.)	seed	
+مئوية	مِئَوِيَّة	miawiya|miawiyya	2	adj	percent (adj.) (f.)	seed	
+مجموع	مَجْمُوع	majmu|majmoo	4	noun-m	total	seed	
+حجم	حَجْم	hajm	4	noun-m	size, volume	seed	
+كمية	كَمِّيَّة	kamiya|kammiyya	4	noun-f	quantity / quantitative (f.)	seed	
+كميات	كَمِّيَّات	kamiyat|kammiyyaat|kamiyaat	3	noun-f	quantity (pl.)	seed	
+دراسة	دِرَاسَة	dirasa|diraasa	5	noun-f	study	seed	
+دراسات	دِرَاسَات	dirasat|diraasaat	4	noun-f	study (pl.)	seed	
+بحث	بَحْث	bahth|bahs|bahath|bahas|bahatha	5	noun-m	research, search	seed	also بَحَثَ: search, research (past: he)
+أبحاث	أَبْحَاث	abhath|abhaath|abhaas	4	noun-m	research papers	seed	
+بحوث	بُحُوث	buhuth|buhooth|buhoos	3	noun-m	research papers	seed	
+باحث	بَاحِث	bahith|baahith|baahis	4	noun-m	researcher	seed	
+باحثة	بَاحِثَة	bahitha|baahitha|baahisa	3	noun-f	researcher (f.)	seed	
+باحثات	بَاحِثَات	bahithat|baahithaat|baahisaat	3	noun-f	researcher (f. pl.)	seed	
+نتيجة	نَتِيجَة	natija|nateeja	5	noun-f	result	seed	
+نتائج	نَتَائِج	nataij|nataaij	5	noun-f	results	seed	
+منهج	مَنْهَج	manhaj	4	noun-m	method, curriculum	seed	
+مناهج	مَنَاهِج	manahij|manaahij	3	noun-m	methods, curricula	seed	
+منهجية	مَنْهَجِيَّة	manhajiya|manhajiyya	4	noun-f	methodology	seed	
+طريقة	طَرِيقَة	tariqa|tareeqa	5	noun-f	method, way	seed	
+طرق	طُرُق	turuq	4	noun-f	methods, roads	seed	
+طرائق	طَرَائِق	taraiq|taraaiq	2	noun-f	methods	seed	
+أسلوب	أُسْلُوب	uslub|usloob	4	noun-m	style, method	seed	
+أساليب	أَسَالِيب	asalib|asaaleeb	3	noun-m	styles, methods	seed	
+بيانات	بَيَانَات	bayanat|bayaanaat	5	noun-f	data	seed	
+بياني	بَيَانِيّ	bayani|bayaani	3	adj	graphic (as in رسم بياني)	seed	
+معلومة	مَعْلُومَة	maluma|malooma	3	noun-f	piece of information	seed	
+معلومات	مَعْلُومَات	malumat|maloomaat	5	noun-f	information	seed	
+جدول	جَدْوَل	jadwal	4	noun-m	table, schedule	seed	
+جداول	جَدَاوِل	jadawil|jadaawil	3	noun-m	tables	seed	
+شكل	شَكْل	shakl	5	noun-m	figure, shape, form	seed	
+أشكال	أَشْكَال	ashkal|ashkaal	4	noun-m	figures, shapes	seed	
+رسم	رَسْم	rasm	4	noun-m	drawing, chart, fee	seed	
+رسوم	رُسُوم	rusum|rusoom	3	noun-m	drawings, fees	seed	
+فصل	فَصْل	fasl	5	noun-m	chapter, season, class	seed	
+فصول	فُصُول	fusul|fusool	4	noun-m	chapters, classes	seed	
+باب	بَاب	bab|baab	4	noun-m	door, chapter	seed	
+أبواب	أَبْوَاب	abwab|abwaab	3	noun-m	doors, chapters	seed	
+جامعة	جَامِعَة	jamia|jaamia	5	noun-f	university	seed	
+جامعات	جَامِعَات	jamiat|jaamiaat	4	noun-f	university (pl.)	seed	
+جامعي	جَامِعِيّ	jamii|jaamii	4	adj	university (adj.)	seed	
+جامعية	جَامِعِيَّة	jamiiya|jaamiiyya|jaamiiya	3	adj	university (adj.) (f.)	seed	
+كلية	كُلِّيَّة	kuliya|kulliyya	4	noun-f	college, faculty	seed	
+كليات	كُلِّيَّات	kuliyat|kulliyyaat|kuliyaat	3	noun-f	college, faculty (pl.)	seed	
+قسم	قِسْم	qism	5	noun-m	department, section	seed	
+أقسام	أَقْسَام	aqsam|aqsaam	4	noun-m	departments, sections	seed	
+تحليل	تَحْلِيل	tahlil|tahleel	5	noun-m	analysis	seed	
+تحليلات	تَحْلِيلَات	tahlilat|tahleelaat	3	noun-m	analyses	seed	
+إحصاء	إِحْصَاء	ihsa|ihsaa	3	noun-m	statistics, census	seed	
+إحصاءات	إِحْصَاءَات	ihsaat	3	noun-m	statistics	seed	
+إحصائي	إِحْصَائِيّ	ihsai|ihsaai	4	adj	statistical	seed	
+إحصائية	إِحْصَائِيَّة	ihsaiya|ihsaaiyya|ihsaaiya	3	adj	statistical (f.)	seed	
+عينة	عَيِّنَة	ayina|ayyina	4	noun-f	sample	seed	
+عينات	عَيِّنَات	ayinat|ayyinaat|ayinaat	3	noun-f	sample (pl.)	seed	
+متغير	مُتَغَيِّر	mutaghayir|mutaghayyir	4	noun-m	variable	seed	
+متغيرات	مُتَغَيِّرَات	mutaghayirat|mutaghayyiraat|mutaghayiraat	4	noun-m	variables	seed	
+فرضية	فَرْضِيَّة	fardiya|fardiyya|farziya	4	noun-f	hypothesis	seed	also read فَرَضِيَّة
+فرضيات	فَرْضِيَّات	fardiyat|fardiyyaat|farziyaat	3	noun-f	hypothesis (pl.)	seed	
+سؤال	سُؤَال	sual|suaal	5	noun-m	question	seed	
+أسئلة	أَسْئِلَة	asila	4	noun-m	questions	seed	
+إجابة	إِجَابَة	ijaba|ijaaba	4	noun-f	answer	seed	
+إجابات	إِجَابَات	ijabat|ijaabaat	3	noun-f	answer (pl.)	seed	
+جواب	جَوَاب	jawab|jawaab	3	noun-m	answer	seed	
+أجوبة	أَجْوِبَة	ajwiba	2	noun-m	answers	seed	
+استبانة	اسْتِبَانَة	istibana|istibaana	3	noun-f	questionnaire	seed	
+استبانات	اسْتِبَانَات	istibanat|istibaanaat	2	noun-f	questionnaire (pl.)	seed	
+استبيان	اسْتِبْيَان	istibyan|istibyaan	3	noun-m	questionnaire	seed	
+مقابلة	مُقَابَلَة	muqabala|muqaabala	4	noun-f	interview	seed	
+مقابلات	مُقَابَلَات	muqabalat|muqaabalaat	3	noun-f	interview (pl.)	seed	
+تجربة	تَجْرِبَة	tajriba	4	noun-f	experiment, experience	seed	
+تجارب	تَجَارِب	tajarib|tajaarib	4	noun-f	experiments	seed	
+تجريبي	تَجْرِيبِيّ	tajribi|tajreebi	3	adj	experimental	seed	
+تجريبية	تَجْرِيبِيَّة	tajribiya|tajreebiyya|tajreebiya	2	adj	experimental (f.)	seed	
+نموذج	نَمُوذَج	namudhaj|namoodhaj|namoozaj	4	noun-m	model, form	seed	
+نماذج	نَمَاذِج	namadhij|namaadhij|namaazij	3	noun-m	models, forms	seed	
+نظرية	نَظَرِيَّة	nazariya|nazariyya	4	noun-f	theory	seed	
+نظريات	نَظَرِيَّات	nazariyat|nazariyyaat|nazariyaat	3	noun-f	theory (pl.)	seed	
+إطار	إِطَار	itar|itaar	4	noun-m	framework, frame	seed	
+مفهوم	مَفْهُوم	mafhum|mafhoom	4	noun-m	concept	seed	
+مفاهيم	مَفَاهِيم	mafahim|mafaaheem	3	noun-m	concepts	seed	
+مصطلح	مُصْطَلَح	mustalah	4	noun-m	term	seed	
+مصطلحات	مُصْطَلَحَات	mustalahat|mustalahaat	3	noun-m	terms	seed	
+تعريف	تَعْرِيف	tarif|tareef	4	noun-m	definition	seed	
+هدف	هَدَف	hadaf|hadafa	5	noun-m	aim, goal	seed	also هَدَفَ: aim (past: he)
+أهداف	أَهْدَاف	ahdaf|ahdaaf	5	noun-m	aims, goals	seed	
+مشكلة	مُشْكِلَة	mushkila	5	noun-f	problem	seed	
+مشكلات	مُشْكِلَات	mushkilat|mushkilaat	4	noun-f	problem (pl.)	seed	
+مشاكل	مَشَاكِل	mashakil|mashaakil	4	noun-f	problems	seed	
+أهمية	أَهَمِّيَّة	ahamiya|ahammiyya	4	noun-f	importance	seed	
+حدود	حُدُود	hudud|hudood	4	noun-m	limits, borders	seed	
+حد	حَدّ	had|hadd	4	noun-m	limit, edge	seed	
+ملخص	مُلَخَّص	mulakhas|mulakhkhas	4	noun-m	summary, abstract	seed	
+مقدمة	مُقَدِّمَة	muqadima|muqaddima|muqadama|muqaddama	4	noun-f	introduction	seed	also read مُقَدَّمَة (front part)
+خاتمة	خَاتِمَة	khatima|khaatima	4	noun-f	conclusion (closing part)	seed	
+توصية	تَوْصِيَة	tawsiya	4	noun-f	recommendation	seed	
+توصيات	تَوْصِيَات	tawsiyat|tawsiyaat	3	noun-f	recommendation (pl.)	seed	
+مرجع	مَرْجِع	marji	4	noun-m	reference	seed	
+مراجع	مَرَاجِع	maraji|maraaji	4	noun-m	references	seed	
+مصدر	مَصْدَر	masdar	4	noun-m	source	seed	
+مصادر	مَصَادِر	masadir|masaadir	4	noun-m	sources	seed	
+اقتباس	اقْتِبَاس	iqtibas|iqtibaas	3	noun-m	quotation	seed	
+مؤلف	مُؤَلِّف	mualif|muallif	4	noun-m	author	seed	also read مُؤَلَّف (a written work)
+كاتب	كَاتِب	katib|kaatib	4	noun-m	writer	seed	
+كاتبة	كَاتِبَة	katiba|kaatiba	3	noun-f	writer (f.)	seed	
+كتاب	كِتَاب	kitab|kitaab|kutab|kuttaab|kutaab	5	noun-m	book	seed	also كُتَّاب: writers
+مقالة	مَقَالَة	maqala|maqaala	4	noun-f	article	seed	
+مقالات	مَقَالَات	maqalat|maqaalaat	3	noun-f	article (pl.)	seed	
+مقال	مَقَال	maqal|maqaal	4	noun-m	article	seed	
+مجلة	مَجَلَّة	majala|majalla	4	noun-f	journal, magazine	seed	
+مجلات	مَجَلَّات	majalat|majallaat|majalaat	3	noun-f	journal, magazine (pl.)	seed	
+مؤتمر	مُؤْتَمَر	mutamar	4	noun-m	conference	seed	
+مؤتمرات	مُؤْتَمَرَات	mutamarat|mutamaraat	3	noun-m	conferences	seed	
+رسالة	رِسَالَة	risala|risaala	5	noun-f	letter, thesis	seed	
+رسائل	رَسَائِل	rasail|rasaail	4	noun-f	letters, theses	seed	
+أطروحة	أُطْرُوحَة	utruha|utrooha	3	noun-f	dissertation	seed	
+ماجستير	مَاجِسْتِير	majistir|maajisteer	3	noun-m	master's degree	seed	
+دكتوراه	دُكْتُورَاه	dukturah|duktooraah	3	noun-m	doctorate	seed	
+بكالوريوس	بَكَالُورِيُوس	bakaluriyus|bakaalooriyoos	3	noun-m	bachelor's degree	seed	
+طالب	طَالِب	talib|taalib	5	noun-m	student	seed	
+طالبة	طَالِبَة	taliba|taaliba	4	noun-f	student (f.)	seed	
+طالبات	طَالِبَات	talibat|taalibaat	4	noun-f	student (f. pl.)	seed	
+طلاب	طُلَّاب	tulab|tullaab|tulaab	5	noun-m	students	seed	
+طلبة	طَلَبَة	talaba	4	noun-m	students	seed	
+أستاذ	أُسْتَاذ	ustadh|ustaadh|ustaaz	4	noun-m	professor, teacher	seed	
+أستاذة	أُسْتَاذَة	ustadha|ustaadha|ustaaza	3	noun-f	professor, teacher (f.)	seed	
+أساتذة	أَسَاتِذَة	asatidha|asaatidha|asaatiza	4	noun-m	professors, teachers	seed	
+معلم	مُعَلِّم	mualim|muallim	4	noun-m	teacher	seed	
+معلمة	مُعَلِّمَة	mualima|muallima	3	noun-f	teacher (f.)	seed	
+معلمات	مُعَلِّمَات	mualimat|muallimaat|mualimaat	3	noun-f	teacher (f. pl.)	seed	
+مدرس	مُدَرِّس	mudaris|mudarris	3	noun-m	teacher	seed	
+مدرسة	مَدْرَسَة	madrasa|mudarisa|mudarrisa	5	noun-f	school	seed	also مُدَرِّسَة: teacher (f.)
+مشرف	مُشْرِف	mushrif	4	noun-m	supervisor	seed	
+مشرفة	مُشْرِفَة	mushrifa	3	noun-f	supervisor (f.)	seed	
+محاضر	مُحَاضِر	muhadir|muhaadir|muhaazir	3	noun-m	lecturer	seed	
+محاضرة	مُحَاضَرَة	muhadara|muhaadara|muhaazara	4	noun-f	lecture	seed	
+محاضرات	مُحَاضَرَات	muhadarat|muhaadaraat|muhaazaraat	3	noun-f	lecture (pl.)	seed	
+درس	دَرَسَ	daras|darasa|dars	5	verb	study (past: he)	seed	also دَرْس: lesson
+دروس	دُرُوس	durus|duroos	4	noun-m	lessons	seed	
+مادة	مَادَّة	mada|maadda|maada	4	noun-f	subject, material	seed	
+مواد	مَوَادّ	mawad|mawaadd|mawaad	4	noun-f	subjects, materials	seed	
+مقرر	مُقَرَّر	muqarar|muqarrar	3	noun-m	course	seed	
+امتحان	امْتِحَان	imtihan|imtihaan	4	noun-m	exam	seed	
+امتحانات	امْتِحَانَات	imtihanat|imtihaanaat	3	noun-m	exams	seed	
+اختبار	اخْتِبَار	ikhtibar|ikhtibaar	4	noun-m	test	seed	
+اختبارات	اخْتِبَارَات	ikhtibarat|ikhtibaaraat	3	noun-m	tests	seed	
+درجة	دَرَجَة	daraja	5	noun-f	degree, grade	seed	
+درجات	دَرَجَات	darajat|darajaat	4	noun-f	degree, grade (pl.)	seed	
+تقدير	تَقْدِير	taqdir|taqdeer	4	noun-m	estimate, grade, appreciation	seed	
+تقرير	تَقْرِير	taqrir|taqreer	4	noun-m	report	seed	
+تقارير	تَقَارِير	taqarir|taqaareer	4	noun-m	reports	seed	
+مشروع	مَشْرُوع	mashru|mashroo	4	noun-m	project	seed	
+مشاريع	مَشَارِيع	mashari|mashaaree	3	noun-m	projects	seed	
+مشروعات	مَشْرُوعَات	mashruat|mashrooaat	2	noun-m	projects	seed	
+برنامج	بَرْنَامَج	barnamaj|barnaamaj	4	noun-m	program	seed	
+برامج	بَرَامِج	baramij|baraamij	4	noun-m	programs	seed	
+نظام	نِظَام	nizam|nizaam	5	noun-m	system	seed	
+أنظمة	أَنْظِمَة	anzima	4	noun-m	systems	seed	
+نظم	نَظَّمَ	nazam|nazzam|nazama|nazzama|nuzum	4	verb	organize (past: he)	seed	also نُظُم: systems
+عملية	عَمَلِيَّة	amaliya|amaliyya	5	noun-f	process, operation / practical (f.)	seed	
+عمليات	عَمَلِيَّات	amaliyat|amaliyyaat|amaliyaat	4	noun-f	process, operation (pl.)	seed	
+مرحلة	مَرْحَلَة	marhala	4	noun-f	stage	seed	
+مراحل	مَرَاحِل	marahil|maraahil	4	noun-f	stages	seed	
+خطوة	خُطْوَة	khutwa	4	noun-f	step	seed	
+خطوات	خُطُوَات	khutuwat|khutuwaat	4	noun-f	steps	seed	
+معيار	مِعْيَار	miyar|miyaar	4	noun-m	standard, criterion	seed	
+معايير	مَعَايِير	maayir|maayeer	4	noun-m	standards, criteria	seed	
+معياري	مِعْيَارِيّ	miyari|miyaari	3	adj	standard (adj.)	seed	
+معيارية	مِعْيَارِيَّة	miyariya|miyaariyya|miyaariya	2	adj	standard (adj.) (f.)	seed	
+مؤشر	مُؤَشِّر	muashir|muashshir	4	noun-m	indicator	seed	
+مؤشرات	مُؤَشِّرَات	muashirat|muashshiraat|muashiraat	4	noun-m	indicators	seed	
+قيمة	قِيمَة	qima|qeema	5	noun-f	value	seed	
+قيم	قِيَم	qiyam|qayam|qayyam|qayama|qayyama	4	noun-f	values	seed	also قَيَّمَ: evaluate (past: he)
+متوسط	مُتَوَسِّط	mutawasit|mutawassit	4	noun-m	average, medium	seed	
+متوسطة	مُتَوَسِّطَة	mutawasita|mutawassita	3	noun-f	average, medium (f.)	seed	
+انحراف	انْحِرَاف	inhiraf|inhiraaf	3	noun-m	deviation	seed	
+ارتباط	ارْتِبَاط	irtibat|irtibaat	4	noun-m	correlation, link	seed	
+ارتباطي	ارْتِبَاطِيّ	irtibati|irtibaati	2	adj	correlational	seed	
+ارتباطية	ارْتِبَاطِيَّة	irtibatiya|irtibaatiyya|irtibaatiya	1	adj	correlational (f.)	seed	
+علاقة	عَلَاقَة	alaqa|alaaqa	5	noun-f	relationship	seed	
+علاقات	عَلَاقَات	alaqat|alaaqaat	4	noun-f	relationship (pl.)	seed	
+أثر	أَثَر	athar|asar|aththar|athara	5	noun-m	effect, trace	seed	also أَثَّرَ: affect (past: he)
+آثار	آثَار	athar|aathaar|aasaar	4	noun-m	effects, ruins	seed	
+تأثير	تَأْثِير	tathir|tatheer|taseer	5	noun-m	influence	seed	
+تأثيرات	تَأْثِيرَات	tathirat|tatheeraat|taseeraat	3	noun-m	influences	seed	
+عامل	عَامِل	amil|aamil	4	noun-m	factor, worker	seed	
+عوامل	عَوَامِل	awamil|awaamil	4	noun-m	factors	seed	
+عمال	عُمَّال	umal|ummaal|umaal	3	noun-m	workers	seed	
+سبب	سَبَب	sabab	5	noun-m	reason	seed	
+أسباب	أَسْبَاب	asbab|asbaab	5	noun-m	reasons	seed	
+فرق	فَرْق	farq	4	noun-m	difference	seed	
+فروق	فُرُوق	furuq|furooq	4	noun-m	differences	seed	
+فريق	فَرِيق	fariq|fareeq	4	noun-m	team	seed	
+مقارنة	مُقَارَنَة	muqarana|muqaarana	4	noun-f	comparison	seed	
+تصميم	تَصْمِيم	tasmim|tasmeem	4	noun-m	design	seed	
+تطبيق	تَطْبِيق	tatbiq|tatbeeq	4	noun-m	application	seed	
+تطبيقات	تَطْبِيقَات	tatbiqat|tatbeeqaat	4	noun-m	applications	seed	
+تطوير	تَطْوِير	tatwir|tatweer	4	noun-m	development	seed	
+تقييم	تَقْيِيم	taqyim|taqyeem	4	noun-m	evaluation	seed	
+قياس	قِيَاس	qiyas|qiyaas	4	noun-m	measurement	seed	
+أداة	أَدَاة	adah|adaah	4	noun-f	tool	seed	
+أدوات	أَدَوَات	adawat|adawaat	4	noun-f	tools	seed	
+وسيلة	وَسِيلَة	wasila|waseela	4	noun-f	means	seed	
+وسائل	وَسَائِل	wasail|wasaail	4	noun-f	means	seed	
+مجال	مَجَال	majal|majaal	5	noun-m	field, domain	seed	
+مجالات	مَجَالَات	majalat|majaalaat	4	noun-m	fields, domains	seed	
+موضوع	مَوْضُوع	mawdu|mawdoo|mawzoo	5	noun-m	topic	seed	
+مواضيع	مَوَاضِيع	mawadi|mawaadee|mawaazee	3	noun-m	topics	seed	
+موضوعات	مَوْضُوعَات	mawduat|mawdooaat|mawzooaat	3	noun-m	topics	seed	
+مسألة	مَسْأَلَة	masala	4	noun-f	question, issue	seed	
+مسائل	مَسَائِل	masail|masaail	3	noun-f	questions, issues	seed	
+قضية	قَضِيَّة	qadiya|qadiyya|qaziya	4	noun-f	issue, case	seed	
+قضايا	قَضَايَا	qadaya|qadaayaa|qazaayaa	4	noun-f	issues, cases	seed	
+ظاهرة	ظَاهِرَة	zahira|zaahira	4	noun-f	phenomenon	seed	
+ظواهر	ظَوَاهِر	zawahir|zawaahir	3	noun-f	phenomena	seed	
+حالة	حَالَة	hala|haala	5	noun-f	case, state	seed	
+حالات	حَالَات	halat|haalaat	4	noun-f	case, state (pl.)	seed	
+مثال	مِثَال	mithal|mithaal|misaal	4	noun-m	example	seed	
+أمثلة	أَمْثِلَة	amthila|amsila	4	noun-m	examples	seed	
+نص	نَصّ	nas|nass	4	noun-m	text	seed	
+نصوص	نُصُوص	nusus|nusoos	4	noun-m	texts	seed	
+صفحة	صَفْحَة	safha	4	noun-f	page	seed	
+صفحات	صَفَحَات	safahat|safahaat	4	noun-f	pages	seed	
+كتب	كَتَبَ	katab|kataba|kutub	5	verb	write (past: he)	seed	also كُتُب: books
+مكتبة	مَكْتَبَة	maktaba	4	noun-f	library, bookshop	seed	
+محتوى	مُحْتَوَى	muhtawa|muhtawaa	4	noun-m	content	seed	
+محتويات	مُحْتَوَيَات	muhtawayat|muhtawayaat	3	noun-m	contents	seed	
+فهرس	فِهْرِس	fihris	3	noun-m	index	seed	
+ملحق	مُلْحَق	mulhaq	3	noun-m	appendix	seed	
+ملاحق	مَلَاحِق	malahiq|malaahiq	2	noun-m	appendices	seed	
+جزء	جُزْء	juz	4	noun-m	part	seed	
+أجزاء	أَجْزَاء	ajza|ajzaa	4	noun-m	parts	seed	
+عنوان	عُنْوَان	unwan|unwaan	4	noun-m	title, address	seed	
+عناوين	عَنَاوِين	anawin|anaaween	3	noun-m	titles, addresses	seed	
+فقرة	فِقْرَة	fiqra	3	noun-f	paragraph	seed	also read فَقْرَة
+فقرات	فِقْرَات	fiqrat|fiqraat	2	noun-f	paragraph (pl.)	seed	
+سطر	سَطْر	satr	3	noun-m	line	seed	
+أسطر	أَسْطُر	astur	2	noun-m	lines	seed	
+كلمة	كَلِمَة	kalima	5	noun-f	word	seed	
+كلمات	كَلِمَات	kalimat|kalimaat	4	noun-f	word (pl.)	seed	
+جملة	جُمْلَة	jumla	4	noun-f	sentence	seed	
+جمل	جُمَل	jumal	3	noun-f	sentences	seed	
+لغة	لُغَة	lugha	5	noun-f	language	seed	
+لغات	لُغَات	lughat|lughaat	4	noun-f	language (pl.)	seed	
+لغوي	لُغَوِيّ	lughawi	3	adj	linguistic	seed	
+لغوية	لُغَوِيَّة	lughawiya|lughawiyya	2	adj	linguistic (f.)	seed	
+علم	عِلْم	ilm|alim|alima|alam|allam	5	noun-m	science, knowledge	seed	also عَلِمَ: know, learn (past: he); also عَلَّمَ: teach (past: he)
+علوم	عُلُوم	ulum|uloom	4	noun-m	sciences	seed	
+عالم	عَالَم	alam|aalam|alim|aalim	5	noun-m	world	seed	also عَالِم: scientist, scholar
+علماء	عُلَمَاء	ulama|ulamaa	4	noun-m	scientists, scholars	seed	
+معرفة	مَعْرِفَة	marifa	4	noun-f	knowledge	seed	
+فكرة	فِكْرَة	fikra	5	noun-f	idea	seed	
+أفكار	أَفْكَار	afkar|afkaar	4	noun-f	ideas	seed	
+رأي	رَأْي	ray	4	noun-m	opinion	seed	
+آراء	آرَاء	ara|aaraa	4	noun-m	opinions	seed	
+موقف	مَوْقِف	mawqif	4	noun-m	position, situation	seed	
+مواقف	مَوَاقِف	mawaqif|mawaaqif	3	noun-m	positions	seed	
+واقع	وَاقِع	waqi|waaqi	4	noun-m	reality	seed	
+حقيقة	حَقِيقَة	haqiqa|haqeeqa	4	noun-f	fact, truth	seed	
+حقائق	حَقَائِق	haqaiq|haqaaiq	3	noun-f	facts	seed	
+مستوى	مُسْتَوَى	mustawa|mustawaa	5	noun-m	level	seed	
+مستويات	مُسْتَوَيَات	mustawayat|mustawayaat	4	noun-m	levels	seed	
+نوع	نَوْع	naw	5	noun-m	type, kind	seed	
+أنواع	أَنْوَاع	anwa|anwaa	4	noun-m	types, kinds	seed	
+فئة	فِئَة	fia	4	noun-f	category, group	seed	
+فئات	فِئَات	fiat|fiaat	3	noun-f	category, group (pl.)	seed	
+مجموعة	مَجْمُوعَة	majmua|majmooa	5	noun-f	group, set	seed	
+مجموعات	مَجْمُوعَات	majmuat|majmooaat	4	noun-f	group, set (pl.)	seed	
+مجتمع	مُجْتَمَع	mujtama	5	noun-m	society	seed	
+مجتمعات	مُجْتَمَعَات	mujtamaat	3	noun-m	societies	seed	
+سكان	سُكَّان	sukan|sukkaan|sukaan	4	noun-m	population, inhabitants	seed	
+تعليم	تَعْلِيم	talim|taleem	5	noun-m	education	seed	
+تعليمي	تَعْلِيمِيّ	talimi|taleemi	4	adj	educational	seed	
+تعليمية	تَعْلِيمِيَّة	talimiya|taleemiyya|taleemiya	3	adj	educational (f.)	seed	
+تربية	تَرْبِيَة	tarbiya	4	noun-f	education, upbringing	seed	
+تربوي	تَرْبَوِيّ	tarbawi	4	adj	educational	seed	
+تربوية	تَرْبَوِيَّة	tarbawiya|tarbawiyya	3	adj	educational (f.)	seed	
+تعلم	تَعَلُّم	taalum|taallum|talam|talamu|tualim	4	noun-m	learning	seed	also تَعْلَمُ: know, learn (present: she, you); also تُعَلِّمُ: teach (present: she, you); also تَعَلَّمَ: learn (past: he)
+تدريس	تَدْرِيس	tadris|tadrees	4	noun-m	teaching	seed	
+تدريب	تَدْرِيب	tadrib|tadreeb	4	noun-m	training	seed	
+مهارة	مَهَارَة	mahara|mahaara	4	noun-f	skill	seed	
+مهارات	مَهَارَات	maharat|mahaaraat	3	noun-f	skill (pl.)	seed	
+قدرة	قُدْرَة	qudra	4	noun-f	ability	seed	
+قدرات	قُدْرَات	qudrat|qudraat	3	noun-f	ability (pl.)	seed	
+خبرة	خِبْرَة	khibra	4	noun-f	experience, expertise	seed	
+خبرات	خِبْرَات	khibrat|khibraat	3	noun-f	experience, expertise (pl.)	seed	
+مشاركة	مُشَارَكَة	musharaka|mushaaraka|musharika|mushaarika	4	noun-f	participation	seed	also مُشَارِكَة: participant (f.)
+استخدام	اسْتِخْدَام	istikhdam|istikhdaam	5	noun-m	use	seed	
+استعمال	اسْتِعْمَال	istimal|istimaal	3	noun-m	use	seed	
+إجراء	إِجْرَاء	ijra|ijraa	4	noun-m	procedure	seed	
+إجراءات	إِجْرَاءَات	ijraat	4	noun-m	procedures	seed	
+تحقيق	تَحْقِيق	tahqiq|tahqeeq	4	noun-m	achievement, investigation	seed	
+تحسين	تَحْسِين	tahsin|tahseen	4	noun-m	improvement	seed	
+تغيير	تَغْيِير	taghyir|taghyeer	4	noun-m	change	seed	
+تغييرات	تَغْيِيرَات	taghyirat|taghyeeraat	3	noun-m	changes	seed	
+تغير	تَغَيَّرَ	taghayar|taghayyar|taghayara|taghayyara|taghayur	4	verb	change (oneself) (past: he)	seed	also تَغَيُّر: change (process); also تُغَيِّرُ: change (present: she, you)
+تطور	تَطَوُّر	tatawur|tatawwur|tutawir|tutawwir|tutawiru	4	noun-m	development, evolution	seed	also تُطَوِّرُ: develop (present: she, you); also تَطَوَّرَ: develop (oneself) (past: he)
+نمو	نُمُوّ	numu	4	noun-m	growth	seed	
+زيادة	زِيَادَة	ziyada|ziyaada	4	noun-f	increase	seed	
+انخفاض	انْخِفَاض	inkhifad|inkhifaad|inkhifaaz	4	noun-m	decrease	seed	
+ارتفاع	ارْتِفَاع	irtifa|irtifaa	4	noun-m	rise, height	seed	
+نقص	نَقْص	naqs	3	noun-m	shortage	seed	
+توزيع	تَوْزِيع	tawzi|tawzee	4	noun-m	distribution	seed	
+تصنيف	تَصْنِيف	tasnif|tasneef	3	noun-m	classification	seed	
+تركيز	تَرْكِيز	tarkiz|tarkeez	4	noun-m	concentration, focus	seed	
+تفسير	تَفْسِير	tafsir|tafseer	4	noun-m	interpretation	seed	
+توضيح	تَوْضِيح	tawdih|tawdeeh|tawzeeh	3	noun-m	clarification	seed	
+وصف	وَصْف	wasf|wasaf|wasafa	4	noun-m	description	seed	also وَصَفَ: describe (past: he)
+عرض	عَرْض	ard|arz|arad|araz|arada	4	noun-m	presentation, width, offer	seed	also عَرَضَ: present, show (past: he)
+مناقشة	مُنَاقَشَة	munaqasha|munaaqasha	4	noun-f	discussion	seed	
+مراجعة	مُرَاجَعَة	murajaa|muraajaa	4	noun-f	review	seed	
+استنتاج	اسْتِنْتَاج	istintaj|istintaaj	4	noun-m	conclusion, inference	seed	
+استنتاجات	اسْتِنْتَاجَات	istintajat|istintaajaat	3	noun-m	conclusions	seed	
+ملاحظة	مُلَاحَظَة	mulahaza|mulaahaza	4	noun-f	observation, note	seed	
+ملاحظات	مُلَاحَظَات	mulahazat|mulaahazaat	4	noun-f	observation, note (pl.) / notes, observations	seed	
+اقتراح	اقْتِرَاح	iqtirah|iqtiraah	4	noun-m	proposal	seed	
+اقتراحات	اقْتِرَاحَات	iqtirahat|iqtiraahaat	3	noun-m	proposals	seed	
+توقع	تَوَقَّعَ	tawaqa|tawaqqa|tawaqaa|tawaqqaa|tawaqu	4	verb	expect (past: he)	seed	also تَوَقُّع: expectation
+احتمال	احْتِمَال	ihtimal|ihtimaal	4	noun-m	probability	seed	
+افتراض	افْتِرَاض	iftirad|iftiraad|iftiraaz	3	noun-m	assumption	seed	
+دليل	دَلِيل	dalil|daleel	4	noun-m	evidence, guide	seed	
+أدلة	أَدِلَّة	adila|adilla	3	noun-m	evidence (pl.)	seed	
+برهان	بُرْهَان	burhan|burhaan	3	noun-m	proof	seed	
+معادلة	مُعَادَلَة	muadala|muaadala	3	noun-f	equation	seed	
+معادلات	مُعَادَلَات	muadalat|muaadalaat	2	noun-f	equation (pl.)	seed	
+دالة	دَالَّة	dala|daalla|daala	3	noun-f	function (math)	seed	
+قانون	قَانُون	qanun|qaanoon	4	noun-m	law	seed	
+قوانين	قَوَانِين	qawanin|qawaaneen	3	noun-m	laws	seed	
+قاعدة	قَاعِدَة	qaida|qaaida	4	noun-f	rule, base	seed	
+قواعد	قَوَاعِد	qawaid|qawaaid	4	noun-f	rules, bases	seed	
+مبدأ	مَبْدَأ	mabda	4	noun-m	principle	seed	
+مبادئ	مَبَادِئ	mabadi|mabaadi	4	noun-m	principles	seed	
+أساس	أَسَاس	asas|asaas	4	noun-m	basis	seed	
+أسس	أُسُس	usus	3	noun-m	bases	seed	
+شرط	شَرْط	shart	4	noun-m	condition	seed	
+شروط	شُرُوط	shurut|shuroot	4	noun-m	conditions	seed	
+ظروف	ظُرُوف	zuruf|zuroof	4	noun-m	circumstances	seed	
+بيئة	بِيئَة	bia|beea	4	noun-f	environment	seed	
+بيئي	بِيئِيّ	bii|beei	3	adj	environmental	seed	
+بيئية	بِيئِيَّة	biiya|beeiyya|beeiya	2	adj	environmental (f.)	seed	
+مورد	مَوْرِد	mawrid	3	noun-m	resource	seed	
+موارد	مَوَارِد	mawarid|mawaarid	4	noun-m	resources	seed	
+تكلفة	تَكْلِفَة	taklifa	4	noun-f	cost	seed	
+تكاليف	تَكَالِيف	takalif|takaaleef	3	noun-f	costs	seed	
+سعر	سِعْر	sir	4	noun-m	price	seed	
+أسعار	أَسْعَار	asar|asaar	4	noun-m	prices	seed	
+جودة	جَوْدَة	jawda	4	noun-f	quality	seed	
+كفاءة	كَفَاءَة	kafaa	4	noun-f	efficiency, competence	seed	
+فاعلية	فَاعِلِيَّة	failiya|faailiyya|faailiya	3	noun-f	effectiveness	seed	also written فعالية (فَعَّالِيَّة)
+أداء	أَدَاء	ada|adaa	4	noun-m	performance	seed	
+إنتاج	إِنْتَاج	intaj|intaaj	4	noun-m	production	seed	
+إنتاجية	إِنْتَاجِيَّة	intajiya|intaajiyya|intaajiya	3	noun-f	productivity	seed	
+خدمة	خِدْمَة	khidma	4	noun-f	service	seed	
+خدمات	خِدْمَات	khidmat|khidmaat|khadamat	4	noun-f	services	seed	
+حاجة	حَاجَة	haja|haaja	4	noun-f	need	seed	
+احتياجات	احْتِيَاجَات	ihtiyajat|ihtiyaajaat	3	noun-f	needs	seed	
+مستخدم	مُسْتَخْدِم	mustakhdim|mustakhdam	4	noun-m	user	seed	also مُسْتَخْدَم: used
+مشارك	مُشَارِك	musharik|mushaarik	4	noun-m	participant	seed	
+مشاركات	مُشَارِكَات	musharikat|mushaarikaat	3	noun-f	participant (f. pl.)	seed	
+عضو	عُضْو	udw|uzw	4	noun-m	member	seed	
+أعضاء	أَعْضَاء	ada|adaa|azaa	4	noun-m	members	seed	
+لجنة	لَجْنَة	lajna	4	noun-f	committee	seed	
+لجان	لِجَان	lijan|lijaan	3	noun-f	committees	seed	
+مدير	مُدِير	mudir|mudeer	4	noun-m	director, manager	seed	
+مديرة	مُدِيرَة	mudira|mudeera	3	noun-f	director, manager (f.)	seed	
+إدارة	إِدَارَة	idara|idaara	4	noun-f	administration	seed	
+رئيس	رَئِيس	rais|raees	5	noun-m	president, head	seed	
+رؤساء	رُؤَسَاء	ruasa|ruasaa	3	noun-m	presidents, heads	seed	
+عميد	عَمِيد	amid|ameed	3	noun-m	dean	seed	
+مركز	مَرْكَز	markaz	4	noun-m	center	seed	
+مراكز	مَرَاكِز	marakiz|maraakiz	3	noun-m	centers	seed	
+معهد	مَعْهَد	mahad	3	noun-m	institute	seed	
+مؤسسة	مُؤَسَّسَة	muasasa|muassasa	4	noun-f	institution	seed	
+مؤسسات	مُؤَسَّسَات	muasasat|muassasaat|muasasaat	3	noun-f	institution (pl.)	seed	
+شركة	شَرِكَة	sharika	4	noun-f	company	seed	
+شركات	شَرِكَات	sharikat|sharikaat	3	noun-f	company (pl.)	seed	
+وزارة	وِزَارَة	wizara|wizaara	4	noun-f	ministry	seed	
+وزير	وَزِير	wazir|wazeer	4	noun-m	minister	seed	
+وزراء	وُزَرَاء	wuzara|wuzaraa	3	noun-m	ministers	seed	
+حكومة	حُكُومَة	hukuma|hukooma	4	noun-f	government	seed	
+حكومي	حُكُومِيّ	hukumi|hukoomi	4	adj	governmental, public	seed	
+حكومية	حُكُومِيَّة	hukumiya|hukoomiyya|hukoomiya	3	adj	governmental, public (f.)	seed	
+دولة	دَوْلَة	dawla	5	noun-f	state, country	seed	
+دول	دُوَل	duwal	4	noun-f	states, countries	seed	
+مملكة	مَمْلَكَة	mamlaka	4	noun-f	kingdom	seed	
+ملك	مَلِك	malik	4	noun-m	king	seed	
+ملوك	مُلُوك	muluk|mulook	3	noun-m	kings	seed	
+أمير	أَمِير	amir|ameer	3	noun-m	prince	seed	
+مدينة	مَدِينَة	madina|madeena	5	noun-f	city	seed	
+مدن	مُدُن	mudun	4	noun-f	cities	seed	
+قرية	قَرْيَة	qarya	3	noun-f	village	seed	
+قرى	قُرًى	qura|quraa	2	noun-f	villages	seed	
+منطقة	مِنْطَقَة	mintaqa	5	noun-f	region, area	seed	
+مناطق	مَنَاطِق	manatiq|manaatiq	4	noun-f	regions, areas	seed	
+بلد	بَلَد	balad	4	noun-m	country	seed	
+بلاد	بِلَاد	bilad|bilaad	4	noun-m	country, lands	seed	
+بلدان	بُلْدَان	buldan|buldaan	3	noun-m	countries	seed	
+وطن	وَطَن	watan	4	noun-m	homeland	seed	
+أرض	أَرْض	ard|arz	5	noun-f	land, earth	seed	
+سماء	سَمَاء	sama|samaa	3	noun-f	sky	seed	
+بحر	بَحْر	bahr	4	noun-m	sea	seed	
+شمس	شَمْس	shams	3	noun-f	sun	seed	
+قمر	قَمَر	qamar	3	noun-m	moon	seed	
+نور	نُور	nur|noor	4	noun-m	light	seed	
+هواء	هَوَاء	hawa|hawaa	3	noun-m	air	seed	
+نار	نَار	nar|naar	3	noun-f	fire	seed	
+ماء	مَاء	ma|maa	4	noun-m	water	seed	
+مياه	مِيَاه	miyah|miyaah	4	noun-m	water, waters	seed	
+جبل	جَبَل	jabal	3	noun-m	mountain	seed	
+جبال	جِبَال	jibal|jibaal	2	noun-m	mountains	seed	
+نهر	نَهْر	nahr	3	noun-m	river	seed	
+صحراء	صَحْرَاء	sahra|sahraa	3	noun-f	desert	seed	
+طقس	طَقْس	taqs	3	noun-m	weather	seed	
+مناخ	مُنَاخ	munakh|munaakh	3	noun-m	climate	seed	
+حرارة	حَرَارَة	harara|haraara	4	noun-f	heat, temperature	seed	
+مطر	مَطَر	matar	3	noun-m	rain	seed	
+أمطار	أَمْطَار	amtar|amtaar	3	noun-m	rains	seed	
+طريق	طَرِيق	tariq|tareeq	5	noun-m	road, way	seed	
+شارع	شَارِع	shari|shaari	4	noun-m	street	seed	
+بيت	بَيْت	bayt	5	noun-m	house	seed	
+بيوت	بُيُوت	buyut|buyoot	3	noun-m	houses	seed	
+منزل	مَنْزِل	manzil	4	noun-m	home	seed	
+غرفة	غُرْفَة	ghurfa	4	noun-f	room	seed	
+مكتب	مَكْتَب	maktab	4	noun-m	office, desk	seed	
+مدارس	مَدَارِس	madaris|madaaris	4	noun-f	schools	seed	
+مسجد	مَسْجِد	masjid	4	noun-m	mosque	seed	
+مساجد	مَسَاجِد	masajid|masaajid	3	noun-m	mosques	seed	
+مستشفى	مُسْتَشْفَى	mustashfa|mustashfaa	4	noun-m	hospital	seed	
+سيارة	سَيَّارَة	sayara|sayyaara|sayaara	4	noun-f	car	seed	
+سيارات	سَيَّارَات	sayarat|sayyaaraat|sayaaraat	3	noun-f	car (pl.)	seed	
+طائرة	طَائِرَة	taira|taaira	3	noun-f	airplane	seed	
+مطار	مَطَار	matar|mataar	3	noun-m	airport	seed	
+سوق	سُوق	suq|sooq	4	noun-m	market	seed	
+أسواق	أَسْوَاق	aswaq|aswaaq	3	noun-m	markets	seed	
+عمل	عَمَل	amal|amil|amila	5	noun-m	work	seed	also عَمِلَ: work, do (past: he)
+أعمال	أَعْمَال	amal|amaal	4	noun-m	works, business	seed	
+وظيفة	وَظِيفَة	wazifa|wazeefa	4	noun-f	job, function	seed	
+وظائف	وَظَائِف	wazaif|wazaaif	3	noun-f	jobs, functions	seed	
+مال	مَال	mal|maal	4	noun-m	money	seed	
+أموال	أَمْوَال	amwal|amwaal	3	noun-m	funds	seed	
+اقتصاد	اقْتِصَاد	iqtisad|iqtisaad	4	noun-m	economy	seed	
+تجارة	تِجَارَة	tijara|tijaara	4	noun-f	trade	seed	
+صناعة	صِنَاعَة	sinaa	4	noun-f	industry	seed	
+زراعة	زِرَاعَة	ziraa	3	noun-f	agriculture	seed	
+طاقة	طَاقَة	taqa|taaqa	4	noun-f	energy	seed	
+كهرباء	كَهْرَبَاء	kahraba|kahrabaa	3	noun-f	electricity	seed	
+نفط	نِفْط	nift	3	noun-m	oil (petroleum)	seed	
+سياسة	سِيَاسَة	siyasa|siyaasa	4	noun-f	politics, policy	seed	
+سياسات	سِيَاسَات	siyasat|siyaasaat	3	noun-f	politics, policy (pl.)	seed	
+أمن	أَمْن	amn	4	noun-m	security	seed	
+سلام	سَلَام	salam|salaam	4	noun-m	peace	seed	
+حرب	حَرْب	harb	4	noun-f	war	seed	
+حرية	حُرِّيَّة	huriya|hurriyya	3	noun-f	freedom	seed	
+حق	حَقّ	haq|haqq	4	noun-m	right, truth	seed	
+حقوق	حُقُوق	huquq|huqooq	4	noun-m	rights	seed	
+واجب	وَاجِب	wajib|waajib	4	noun-m	duty	seed	
+ثقافة	ثَقَافَة	thaqafa|thaqaafa|saqaafa	4	noun-f	culture	seed	
+ثقافي	ثَقَافِيّ	thaqafi|thaqaafi|saqaafi	4	adj	cultural	seed	
+ثقافية	ثَقَافِيَّة	thaqafiya|thaqaafiyya|saqaafiya	3	adj	cultural (f.)	seed	
+تراث	تُرَاث	turath|turaath|turaas	3	noun-m	heritage	seed	
+فن	فَنّ	fan|fann	3	noun-m	art	seed	
+فنون	فُنُون	funun|funoon	3	noun-m	arts	seed	
+أدب	أَدَب	adab	3	noun-m	literature	seed	
+شعر	شِعْر	shir	3	noun-m	poetry	seed	
+دين	دِين	din|deen	4	noun-m	religion	seed	
+إسلام	إِسْلَام	islam|islaam	4	noun-m	Islam	seed	
+الله	اللَّه	allah|allaah	5	noun-m	God	seed	
+رب	رَبّ	rab|rabb	4	noun-m	Lord	seed	
+نبي	نَبِيّ	nabi	4	noun-m	prophet	seed	
+رسول	رَسُول	rasul|rasool	4	noun-m	messenger	seed	
+قرآن	قُرْآن	quran|qoran|koran	4	noun-m	Quran	seed	
+حديث	حَدِيث	hadith|hadeeth|hadees	4	noun-m	hadith, conversation / modern, recent	seed	
+صلاة	صَلَاة	salah|salaah	4	noun-f	prayer	seed	
+صوم	صَوْم	sawm	3	noun-m	fasting	seed	
+زكاة	زَكَاة	zakah|zakaah	3	noun-f	zakat (alms)	seed	
+حج	حَجّ	haj|hajj	3	noun-m	pilgrimage (Hajj)	seed	
+مسلم	مُسْلِم	muslim	4	noun-m	Muslim	seed	
+مسلمة	مُسْلِمَة	muslima	3	noun-f	Muslim (f.)	seed	
+مسلمات	مُسْلِمَات	muslimat|muslimaat	3	noun-f	Muslim (f. pl.)	seed	
+إنسان	إِنْسَان	insan|insaan	4	noun-m	human being	seed	
+فرد	فَرْد	fard	4	noun-m	individual	seed	
+أفراد	أَفْرَاد	afrad|afraad	4	noun-m	individuals	seed	
+شخص	شَخْص	shakhs	4	noun-m	person	seed	
+أشخاص	أَشْخَاص	ashkhas|ashkhaas	4	noun-m	persons	seed	
+ناس	نَاس	nas|naas	4	noun-m	people	seed	
+رجل	رَجُل	rajul	4	noun-m	man	seed	
+رجال	رِجَال	rijal|rijaal	4	noun-m	men	seed	
+امرأة	امْرَأَة	imraa	4	noun-f	woman	seed	
+نساء	نِسَاء	nisa|nisaa	4	noun-f	women	seed	
+طفل	طِفْل	tifl	4	noun-m	child	seed	
+أطفال	أَطْفَال	atfal|atfaal	4	noun-m	children	seed	
+ولد	وَلَد	walad|wulid|wulida	4	noun-m	boy, child	seed	also وُلِدَ: was born
+أولاد	أَوْلَاد	awlad|awlaad	3	noun-m	children, boys	seed	
+بنت	بِنْت	bint	4	noun-f	girl, daughter	seed	
+بنات	بَنَات	banat|banaat	3	noun-f	girls, daughters	seed	
+أب	أَب	ab	4	noun-m	father	seed	
+أبو	أَبُو	abu|abou	4	noun-m	father of (in names)	seed	
+آباء	آبَاء	aba|aabaa	3	noun-m	fathers, parents	seed	
+أمهات	أُمَّهَات	umahat|ummahaat|umahaat	3	noun-f	mothers	seed	
+أخ	أَخ	akh	4	noun-m	brother	seed	
+إخوة	إِخْوَة	ikhwa	3	noun-m	brothers, siblings	seed	
+إخوان	إِخْوَان	ikhwan|ikhwaan	3	noun-m	brothers	seed	
+أخت	أُخْت	ukht	3	noun-f	sister	seed	
+أخوات	أَخَوَات	akhawat|akhawaat	3	noun-f	sisters	seed	
+ابن	ابْن	ibn	4	noun-m	son	seed	
+أبناء	أَبْنَاء	abna|abnaa	4	noun-m	sons, children	seed	
+ابنة	ابْنَة	ibna	3	noun-f	daughter	seed	
+أسرة	أُسْرَة	usra	4	noun-f	family	seed	
+أسر	أُسَر	usar	3	noun-f	families	seed	
+عائلة	عَائِلَة	aila|aaila	4	noun-f	family	seed	
+صديق	صَدِيق	sadiq|sadeeq	4	noun-m	friend	seed	
+صديقة	صَدِيقَة	sadiqa|sadeeqa	3	noun-f	friend (f.)	seed	
+أصدقاء	أَصْدِقَاء	asdiqa|asdiqaa	4	noun-m	friends	seed	
+زوج	زَوْج	zawj	4	noun-m	husband, pair	seed	
+زوجة	زَوْجَة	zawja	4	noun-f	wife	seed	
+جد	جَدّ	jad|jadd	3	noun-m	grandfather	seed	
+جدة	جِدَّة	jidda|jeddah|judda|jadda	4	name	Jeddah	seed	also جَدَّة: grandmother; locally also read جُدَّة
+شباب	شَبَاب	shabab|shabaab	4	noun-m	young people	seed	
+شاب	شَابّ	shab|shaabb|shaab	3	noun-m	young man	seed	
+مواطن	مُوَاطِن	muwatin|muwaatin	4	noun-m	citizen	seed	
+مواطنة	مُوَاطِنَة	muwatina|muwaatina	3	noun-f	citizen (f.)	seed	
+مواطنات	مُوَاطِنَات	muwatinat|muwaatinaat	3	noun-f	citizen (f. pl.)	seed	
+سيد	سَيِّد	sayid|sayyid	4	noun-m	Mr., master	seed	
+سيدة	سَيِّدَة	sayida|sayyida	3	noun-f	Mrs., lady	seed	
+ضيف	ضَيْف	dayf|zayf	3	noun-m	guest	seed	
+جار	جَار	jar|jaar	3	noun-m	neighbor	seed	
+طبيب	طَبِيب	tabib|tabeeb	4	noun-m	doctor	seed	
+طبيبة	طَبِيبَة	tabiba|tabeeba	3	noun-f	doctor (f.)	seed	
+أطباء	أَطِبَّاء	atiba|atibbaa|atibaa	3	noun-m	doctors	seed	
+مهندس	مُهَنْدِس	muhandis	4	noun-m	engineer	seed	
+مهندسة	مُهَنْدِسَة	muhandisa	3	noun-f	engineer (f.)	seed	
+مريض	مَرِيض	marid|mareed|mareez	4	noun-m	patient, sick	seed	
+مريضة	مَرِيضَة	marida|mareeda|mareeza	3	noun-f	patient, sick (f.)	seed	
+مرضى	مَرْضَى	marda|mardaa|marzaa	3	noun-m	patients	seed	
+شيء	شَيْء	shay	5	noun-m	thing	seed	
+أشياء	أَشْيَاء	ashya|ashyaa	4	noun-m	things	seed	
+نفس	نَفْس	nafs	4	noun-f	self, soul, same	seed	
+ذات	ذَات	dhat|dhaat|zaat	4	noun-f	self, having	seed	
+جانب	جَانِب	janib|jaanib	4	noun-m	side, aspect	seed	
+جوانب	جَوَانِب	jawanib|jawaanib	4	noun-m	sides, aspects	seed	
+مكان	مَكَان	makan|makaan	5	noun-m	place	seed	
+أماكن	أَمَاكِن	amakin|amaakin	4	noun-m	places	seed	
+جهة	جِهَة	jiha	4	noun-f	side, party	seed	
+جهات	جِهَات	jihat|jihaat	3	noun-f	sides, parties	seed	
+أمر	أَمْر	amr	5	noun-m	matter, order	seed	
+أمور	أُمُور	umur|umoor	4	noun-m	matters	seed	
+حال	حَال	hal|haal	4	noun-m	condition, state	seed	
+أحوال	أَحْوَال	ahwal|ahwaal	3	noun-m	conditions	seed	
+شأن	شَأْن	shan	3	noun-m	affair	seed	
+شؤون	شُؤُون	shuun|shuoon	3	noun-m	affairs	seed	
+غرض	غَرَض	gharad|gharaz	3	noun-m	purpose	seed	
+نهاية	نِهَايَة	nihaya|nihaaya	4	noun-f	end	seed	
+بداية	بِدَايَة	bidaya|bidaaya	4	noun-f	beginning	seed	
+وسط	وَسَط	wasat	4	noun-m	middle	seed	
+معنى	مَعْنَى	mana|manaa	4	noun-m	meaning	seed	
+كيفية	كَيْفِيَّة	kayfiya|kayfiyya	3	noun-f	manner, how	seed	
+إمكانية	إِمْكَانِيَّة	imkaniya|imkaaniyya|imkaaniya	3	noun-f	possibility	seed	
+إمكانيات	إِمْكَانِيَّات	imkaniyat|imkaaniyyaat|imkaaniyaat	2	noun-f	possibility (pl.)	seed	
+مقدار	مِقْدَار	miqdar|miqdaar	3	noun-m	amount	seed	
+حركة	حَرَكَة	haraka	4	noun-f	movement	seed	
+حركات	حَرَكَات	harakat|harakaat	3	noun-f	movement (pl.)	seed	
+نشاط	نَشَاط	nashat|nashaat	4	noun-m	activity	seed	
+أنشطة	أَنْشِطَة	anshita	4	noun-m	activities	seed	
+جهد	جُهْد	juhd	4	noun-m	effort	seed	
+جهود	جُهُود	juhud|juhood	4	noun-m	efforts	seed	
+فرصة	فُرْصَة	fursa	4	noun-f	opportunity	seed	
+فرص	فُرَص	furas	3	noun-f	opportunities	seed	
+تحديات	تَحَدِّيَات	tahadiyat|tahaddiyaat|tahadiyaat	4	noun-f	challenges	seed	
+خطر	خَطَر	khatar	4	noun-m	danger	seed	
+مخاطر	مَخَاطِر	makhatir|makhaatir	3	noun-m	risks	seed	
+أزمة	أَزْمَة	azma	3	noun-f	crisis	seed	
+حل	حَلّ	hal|hall	4	noun-m	solution	seed	
+حلول	حُلُول	hulul|hulool	4	noun-m	solutions	seed	
+نجاح	نَجَاح	najah|najaah	4	noun-m	success	seed	
+فشل	فَشَل	fashal	3	noun-m	failure	seed	
+هيئة	هَيْئَة	haya	4	noun-f	authority, body	seed	
+سلطة	سُلْطَة	sulta	3	noun-f	authority, power	seed	
+قرار	قَرَار	qarar|qaraar	4	noun-m	decision	seed	
+قرارات	قَرَارَات	qararat|qaraaraat	3	noun-m	decisions	seed	
+خطة	خُطَّة	khuta|khutta	4	noun-f	plan	seed	
+خطط	خُطَط	khutat	3	noun-f	plans	seed	
+استراتيجية	اسْتِرَاتِيجِيَّة	istiratijiya|istiraateejiyya|istiraateejiya	3	noun-f	strategy	seed	
+استراتيجيات	اسْتِرَاتِيجِيَّات	istiratijiyat|istiraateejiyyaat|istiraateejiyaat	2	noun-f	strategy (pl.)	seed	
+سياق	سِيَاق	siyaq|siyaaq	4	noun-m	context	seed	
+محاولة	مُحَاوَلَة	muhawala|muhaawala	3	noun-f	attempt	seed	
+محاولات	مُحَاوَلَات	muhawalat|muhaawalaat	2	noun-f	attempt (pl.)	seed	
+وجود	وُجُود	wujud|wujood	4	noun-m	existence, presence	seed	
+غياب	غِيَاب	ghiyab|ghiyaab	3	noun-m	absence	seed	
+نطاق	نِطَاق	nitaq|nitaaq	3	noun-m	scope, range	seed	
+حياة	حَيَاة	hayah|hayaah	5	noun-f	life	seed	
+موت	مَوْت	mawt	3	noun-m	death	seed	
+حب	حُبّ	hub|hubb	3	noun-m	love	seed	
+خير	خَيْر	khayr	4	noun-m	good	seed	
+شر	شَرّ	shar|sharr	3	noun-m	evil	seed	
+قوة	قُوَّة	quwa|quwwa	4	noun-f	strength, force	seed	
+ضعف	ضَعْف	daf|zaf	3	noun-m	weakness	seed	
+سرعة	سُرْعَة	sura	3	noun-f	speed	seed	
+وزن	وَزْن	wazn	3	noun-m	weight	seed	
+طول	طُول	tul|tool	4	noun-m	length	seed	
+مساحة	مِسَاحَة	misaha|misaaha	3	noun-f	area (size)	seed	
+مسافة	مَسَافَة	masafa|masaafa	3	noun-f	distance	seed	
+عمر	عُمْر	umr|umar|omar	4	noun-m	age, life	seed	also عُمَر: Umar
+جنس	جِنْس	jins	3	noun-m	sex, kind	seed	
+ذكر	ذَكَرَ	dhakar|zakar|dhakara|zakara	4	verb	mention (past: he)	seed	also ذَكَر: male
+أنثى	أُنْثَى	untha|unthaa|unsaa	3	noun-f	female	seed	
+ذكور	ذُكُور	dhukur|dhukoor|zukoor	3	noun-m	males	seed	
+إناث	إِنَاث	inath|inaath|inaas	3	noun-f	females	seed	
+فعل	فِعْل	fil|faal|faala	4	noun-m	act, verb	seed	also فَعَلَ: do (past: he)
+أفعال	أَفْعَال	afal|afaal	3	noun-m	acts, verbs	seed	
+اسم	اسْم	ism	5	noun-m	name, noun	seed	
+أسماء	أَسْمَاء	asma|asmaa	4	noun-m	names	seed	
+حرف	حَرْف	harf	4	noun-m	letter (of the alphabet)	seed	
+حروف	حُرُوف	huruf|huroof	3	noun-m	letters	seed	
+خبر	خَبَر	khabar	4	noun-m	news, predicate	seed	
+أخبار	أَخْبَار	akhbar|akhbaar	4	noun-m	news	seed	
+قصة	قِصَّة	qisa|qissa	4	noun-f	story	seed	
+رياضة	رِيَاضَة	riyada|riyaada|riyaaza	3	noun-f	sport	seed	
+لعبة	لُعْبَة	luba	3	noun-f	game	seed	
+يد	يَد	yad	4	noun-f	hand	seed	
+عين	عَيْن	ayn	4	noun-f	eye, spring	seed	
+رأس	رَأْس	ras	4	noun-m	head	seed	
+قلب	قَلْب	qalb	4	noun-m	heart	seed	
+وجه	وَجْه	wajh	4	noun-m	face	seed	
+جسم	جِسْم	jism	4	noun-m	body	seed	
+صحة	صِحَّة	siha|sihha	4	noun-f	health	seed	
+صحي	صِحِّيّ	sihi|sihhi	4	adj	health (adj.)	seed	
+صحية	صِحِّيَّة	sihiya|sihhiyya	3	adj	health (adj.) (f.)	seed	
+مرض	مَرَض	marad|maraz	4	noun-m	disease	seed	
+أمراض	أَمْرَاض	amrad|amraad|amraaz	4	noun-m	diseases	seed	
+علاج	عِلَاج	ilaj|ilaaj	4	noun-m	treatment	seed	
+دواء	دَوَاء	dawa|dawaa	3	noun-m	medicine	seed	
+طعام	طَعَام	taam	4	noun-m	food	seed	
+غذاء	غِذَاء	ghidha|ghidhaa|ghizaa	3	noun-m	food, nutrition	seed	
+خبز	خُبْز	khubz	3	noun-m	bread	seed	
+لحم	لَحْم	lahm	3	noun-m	meat	seed	
+قهوة	قَهْوَة	qahwa	3	noun-f	coffee	seed	
+شاي	شَاي	shai|shaaee	3	noun-m	tea	seed	
+حليب	حَلِيب	halib|haleeb	3	noun-m	milk	seed	
+تمر	تَمْر	tamr	3	noun-m	dates (fruit)	seed	
+لون	لَوْن	lawn	4	noun-m	color	seed	
+ألوان	أَلْوَان	alwan|alwaan	3	noun-m	colors	seed	
+صورة	صُورَة	sura|soora	4	noun-f	picture, image	seed	
+صور	صُوَر	suwar	4	noun-f	pictures	seed	
+صوت	صَوْت	sawt	4	noun-m	voice, sound	seed	
+أصوات	أَصْوَات	aswat|aswaat	3	noun-m	voices, sounds	seed	
+هاتف	هَاتِف	hatif|haatif	4	noun-m	telephone	seed	
+بريد	بَرِيد	barid|bareed	3	noun-m	mail	seed	
+إلكتروني	إِلِكْتْرُونِيّ	iliktruni|iliktrooni	4	adj	electronic	seed	
+إلكترونية	إِلِكْتْرُونِيَّة	iliktruniya|iliktrooniyya|iliktrooniya	3	adj	electronic (f.)	seed	
+حاسوب	حَاسُوب	hasub|haasoob	3	noun-m	computer	seed	
+حاسب	حَاسِب	hasib|haasib	3	noun-m	computer	seed	
+جهاز	جِهَاز	jihaz|jihaaz	4	noun-m	device	seed	
+أجهزة	أَجْهِزَة	ajhiza	4	noun-m	devices	seed	
+شبكة	شَبَكَة	shabaka	4	noun-f	network	seed	
+شبكات	شَبَكَات	shabakat|shabakaat	3	noun-f	network (pl.)	seed	
+إنترنت		internet|intarnet	4	noun-m	internet	seed	
+موقع	مَوْقِع	mawqi	4	noun-m	site, location	seed	
+مواقع	مَوَاقِع	mawaqi|mawaaqi	3	noun-m	sites, locations	seed	
+برمجة	بَرْمَجَة	barmaja	3	noun-f	programming	seed	
+تقنية	تِقْنِيَة	tiqniya	4	noun-f	technology, technique	seed	
+تقنيات	تِقْنِيَات	tiqniyat|tiqniyaat	3	noun-f	technology, technique (pl.)	seed	
+تكنولوجيا		teknolojia|tiknulujiya|technology	3	noun-f	technology	seed	
+ذكاء	ذَكَاء	dhaka|dhakaa|zakaa	4	noun-m	intelligence	seed	
+اصطناعي	اصْطِنَاعِيّ	istinai|istinaai	3	adj	artificial	seed	
+اصطناعية	اصْطِنَاعِيَّة	istinaiya|istinaaiyya|istinaaiya	2	adj	artificial (f.)	seed	
+رقمي	رَقْمِيّ	raqmi	4	adj	digital	seed	
+رقمية	رَقْمِيَّة	raqmiya|raqmiyya	3	adj	digital (f.)	seed	
+رياضيات	رِيَاضِيَّات	riyadiyat|riyaadiyyaat|riyaaziyaat	3	noun-f	mathematics	seed	
+فيزياء		fiziya|fizya|physics	3	noun-f	physics	seed	
+كيمياء		kimya|kimiya|chemistry	3	noun-f	chemistry	seed	
+أحياء	أَحْيَاء	ahya|ahyaa	3	noun-m	biology, living beings	seed	
+طب	طِبّ	tib|tibb	4	noun-m	medicine (field)	seed	
+هندسة	هَنْدَسَة	handasa	4	noun-f	engineering	seed	
+فلسفة	فَلْسَفَة	falsafa	3	noun-f	philosophy	seed	
+جغرافيا		jughrafiya|jografia|geography	2	noun-f	geography	seed	
+اجتماع	اجْتِمَاع	ijtima|ijtimaa	4	noun-m	meeting, sociology	seed	
+السعودية	السُّعُودِيَّة	alsaudiya|saudia|saudiya	4	name	Saudi Arabia	seed	
+مصر	مِصْر	misr|masr	4	name	Egypt	seed	
+الأردن	الْأُرْدُنّ	alurdun|urdun	3	name	Jordan	seed	
+سوريا	سُورِيَا	suriya|syria|sooria	3	name	Syria	seed	
+العراق	الْعِرَاق	aliraq|iraq	3	name	Iraq	seed	
+لبنان	لُبْنَان	lubnan	3	name	Lebanon	seed	
+فلسطين	فِلَسْطِين	filastin|falasteen	3	name	Palestine	seed	
+اليمن	الْيَمَن	alyaman|yaman|yemen	3	name	Yemen	seed	
+عمان	عُمَان	uman|oman|amman	3	name	Oman	seed	also عَمَّان (Amman)
+الكويت	الْكُوَيْت	alkuwait|kuwait	3	name	Kuwait	seed	
+البحرين	الْبَحْرَيْن	albahrain|bahrain	3	name	Bahrain	seed	
+قطر	قَطَر	qatar|katar	3	name	Qatar	seed	
+الإمارات	الْإِمَارَات	alimarat|emarat|imarat	3	name	the Emirates (UAE)	seed	
+ليبيا	لِيبِيَا	libya	3	name	Libya	seed	
+تونس	تُونِس	tunis|tunisia	3	name	Tunisia, Tunis	seed	
+الجزائر	الْجَزَائِر	aljazair|jazair	3	name	Algeria, Algiers	seed	
+المغرب	الْمَغْرِب	almaghrib|maghrib	3	name	Morocco	seed	
+السودان	السُّودَان	alsudan|sudan	3	name	Sudan	seed	
+تركيا	تُرْكِيَا	turkiya|turkia	3	name	Turkey	seed	
+إيران	إِيرَان	iran	3	name	Iran	seed	
+باكستان	بَاكِسْتَان	pakistan|bakistan	3	name	Pakistan	seed	
+الهند	الْهِنْد	alhind|hind	3	name	India	seed	
+الصين	الصِّين	alsin|seen|sin	3	name	China	seed	
+اليابان	الْيَابَان	alyaban|yaban	3	name	Japan	seed	
+أمريكا	أَمْرِيكَا	amrika|amreeka|america	3	name	America	seed	
+بريطانيا	بَرِيطَانِيَا	britaniya|britania	3	name	Britain	seed	
+فرنسا	فَرَنْسَا	faransa|france	3	name	France	seed	
+ألمانيا	أَلْمَانِيَا	almaniya|almania	3	name	Germany	seed	
+روسيا	رُوسِيَا	rusiya|roosia	3	name	Russia	seed	
+إندونيسيا	إِنْدُونِيسِيَا	induniziya|indonesia	3	name	Indonesia	seed	
+ماليزيا	مَالِيزِيَا	maliziya|malaysia	3	name	Malaysia	seed	
+أفغانستان	أَفْغَانِسْتَان	afghanistan	3	name	Afghanistan	seed	
+الرياض	الرِّيَاض	alriyad|riyadh|riyad	4	name	Riyadh	seed	
+مكة	مَكَّة	makka|makkah|mecca	4	name	Makkah	seed	
+المكرمة	الْمُكَرَّمَة	almukarrama|mukarrama	2	name	al-Mukarramah (in مكة المكرمة)	seed	
+المنورة	الْمُنَوَّرَة	almunawwara|munawwara	2	name	al-Munawwarah (in المدينة المنورة)	seed	
+الدمام	الدَّمَّام	aldammam|dammam	2	name	Dammam	seed	
+الطائف	الطَّائِف	altaif|taif	2	name	Taif	seed	
+القاهرة	الْقَاهِرَة	alqahira|cairo|qahira	2	name	Cairo	seed	
+الإسكندرية	الْإِسْكَنْدَرِيَّة	aliskandariya|iskandariya	2	name	Alexandria	seed	
+دمشق	دِمَشْق	dimashq|dimashk	2	name	Damascus	seed	
+بغداد	بَغْدَاد	baghdad	2	name	Baghdad	seed	
+بيروت	بَيْرُوت	bayrut|beirut	2	name	Beirut	seed	
+القدس	الْقُدْس	alquds|quds	2	name	Jerusalem	seed	
+الدوحة	الدَّوْحَة	aldawha|doha	2	name	Doha	seed	
+دبي	دُبَيّ	dubai|dubay	2	name	Dubai	seed	usually written without marks: دبي
+سعود	سُعُود	saud|suud	2	name	Saud (as in جامعة الملك سعود)	seed	
+محمد	مُحَمَّد	muhammad|mohammed|mohamed	4	name	Muhammad	seed	
+أحمد	أَحْمَد	ahmad|ahmed	4	name	Ahmad	seed	
+علي	عَلِيّ	ali	4	name	Ali	seed	also عَلَيَّ (on me)
+عبد	عَبْد	abd|abdul	4	name	servant, Abd (in names)	seed	
+موسى	مُوسَى	musa|moosa	2	name	Musa	seed	
+عيسى	عِيسَى	isa|eesa	2	name	Isa (Jesus)	seed	
+كبير	كَبِير	kabir|kabeer	5	adj	big, great	seed	
+كبيرة	كَبِيرَة	kabira|kabeera	4	adj	big, great (f.)	seed	
+كبار	كِبَار	kibar|kibaar	3	adj	big, senior (pl.)	seed	
+صغير	صَغِير	saghir|sagheer	4	adj	small	seed	
+صغيرة	صَغِيرَة	saghira|sagheera	3	adj	small (f.)	seed	
+صغار	صِغَار	sighar|sighaar	3	adj	small, young (pl.)	seed	
+جديد	جَدِيد	jadid|jadeed	5	adj	new	seed	
+جديدة	جَدِيدَة	jadida|jadeeda	4	adj	new (f.)	seed	
+جدد	جُدُد	judud	2	adj	new (pl.)	seed	
+قديم	قَدِيم	qadim|qadeem	4	adj	old, ancient	seed	
+قديمة	قَدِيمَة	qadima|qadeema	3	adj	old, ancient (f.)	seed	
+كثير	كَثِير	kathir|katheer|kaseer	5	adj	many, much	seed	
+كثيرة	كَثِيرَة	kathira|katheera|kaseera	4	adj	many, much (f.)	seed	
+قليل	قَلِيل	qalil|qaleel	4	adj	few, little	seed	
+قليلة	قَلِيلَة	qalila|qaleela	3	adj	few, little (f.)	seed	
+طويل	طَوِيل	tawil|taweel	4	adj	long, tall	seed	
+طويلة	طَوِيلَة	tawila|taweela	3	adj	long, tall (f.)	seed	
+قصير	قَصِير	qasir|qaseer	4	adj	short	seed	
+قصيرة	قَصِيرَة	qasira|qaseera	3	adj	short (f.)	seed	
+جميل	جَمِيل	jamil|jameel	4	adj	beautiful	seed	
+جميلة	جَمِيلَة	jamila|jameela	3	adj	beautiful (f.)	seed	
+جيد	جَيِّد	jayid|jayyid	4	adj	good	seed	
+جيدة	جَيِّدَة	jayida|jayyida	3	adj	good (f.)	seed	
+سيئ	سَيِّئ	sayi|sayyi	3	adj	bad	seed	
+سيئة	سَيِّئَة	sayia|sayyia	2	adj	bad (f.)	seed	
+حسن	حَسَن	hasan|hassan|hasana|hassana	4	adj	good, fine	seed	also the name Hasan; also حَسَّنَ: improve (past: he)
+حسنة	حَسَنَة	hasana	3	adj	good, fine (f.)	seed	
+مهم	مُهِمّ	muhim|muhimm	5	adj	important	seed	
+مهمة	مُهِمَّة	muhima|muhimma	4	adj	important (f.) / task, mission	seed	
+مهمات	مُهِمَّات	muhimat|muhimmaat|muhimaat	2	noun-f	tasks	seed	
+مهام	مَهَامّ	maham|mahaamm|mahaam	3	noun-f	tasks, duties	seed	
+هام	هَامّ	ham|haamm|haam	3	adj	important	seed	
+هامة	هَامَّة	hama|haamma|haama	2	adj	important (f.)	seed	
+عامة	عَامَّة	ama|aamma|aama	4	adj	general, public (f.)	seed	also عَامَّةً (generally)
+خاص	خَاصّ	khas|khaass|khaas	4	adj	special, private	seed	
+خاصة	خَاصَّة	khasa|khaassa|khaasa	3	adj	special, private (f.)	seed	
+أساسي	أَسَاسِيّ	asasi|asaasi	4	adj	basic, main	seed	
+أساسية	أَسَاسِيَّة	asasiya|asaasiyya|asaasiya	3	adj	basic, main (f.)	seed	
+رئيسي	رَئِيسِيّ	raisi|raeesi	4	adj	main	seed	
+رئيسية	رَئِيسِيَّة	raisiya|raeesiyya|raeesiya	3	adj	main (f.)	seed	
+رئيسة	رَئِيسَة	raisa|raeesa	3	adj	main, chief (f.)	seed	
+عال	عَالٍ	alin|aalin	3	adj	high	seed	
+عالي	عَالِي	ali|aalee	3	adj	high (with ال or in a phrase)	seed	
+عالية	عَالِيَة	aliya|aaliya	4	adj	high (f.)	seed	
+منخفض	مُنْخَفِض	munkhafid|munkhafiz	4	adj	low	seed	
+منخفضة	مُنْخَفِضَة	munkhafida|munkhafiza	3	adj	low (f.)	seed	
+مرتفع	مُرْتَفِع	murtafi	4	adj	high, raised	seed	
+مرتفعة	مُرْتَفِعَة	murtafia	3	adj	high, raised (f.)	seed	
+سريع	سَرِيع	sari|saree	4	adj	fast	seed	
+سريعة	سَرِيعَة	saria|sareea	3	adj	fast (f.)	seed	
+بطيء	بَطِيء	bati|batee	3	adj	slow	seed	
+بطيئة	بَطِيئَة	batia|bateea	2	adj	slow (f.)	seed	
+صعب	صَعْب	sab	4	adj	difficult	seed	
+صعبة	صَعْبَة	saba	3	adj	difficult (f.)	seed	
+سهل	سَهْل	sahl	4	adj	easy	seed	
+سهلة	سَهْلَة	sahla	3	adj	easy (f.)	seed	
+واضح	وَاضِح	wadih|waadih|waazih	4	adj	clear	seed	
+واضحة	وَاضِحَة	wadiha|waadiha|waaziha	3	adj	clear (f.)	seed	
+غامض	غَامِض	ghamid|ghaamid|ghaamiz	3	adj	unclear, vague	seed	
+غامضة	غَامِضَة	ghamida|ghaamida|ghaamiza	2	adj	unclear, vague (f.)	seed	
+مختلف	مُخْتَلِف	mukhtalif	4	adj	different	seed	
+مختلفة	مُخْتَلِفَة	mukhtalifa	3	adj	different (f.)	seed	
+مختلفات	مُخْتَلِفَات	mukhtalifat|mukhtalifaat	2	adj	different (f. pl.)	seed	
+متشابه	مُتَشَابِه	mutashabih|mutashaabih	3	adj	similar	seed	
+متشابهة	مُتَشَابِهَة	mutashabiha|mutashaabiha	2	adj	similar (f.)	seed	
+مشابه	مُشَابِه	mushabih|mushaabih	3	adj	similar	seed	
+مشابهة	مُشَابِهَة	mushabiha|mushaabiha	2	adj	similar (f.)	seed	
+ممكن	مُمْكِن	mumkin	4	adj	possible	seed	
+ممكنة	مُمْكِنَة	mumkina	3	adj	possible (f.)	seed	
+مستحيل	مُسْتَحِيل	mustahil|mustaheel	3	adj	impossible	seed	
+ضروري	ضَرُورِيّ	daruri|daroori|zaroori	4	adj	necessary	seed	
+ضرورية	ضَرُورِيَّة	daruriya|darooriyya|zarooriya	3	adj	necessary (f.)	seed	
+كامل	كَامِل	kamil|kaamil	4	adj	complete	seed	
+كاملة	كَامِلَة	kamila|kaamila	3	adj	complete (f.)	seed	
+ناقص	نَاقِص	naqis|naaqis	3	adj	incomplete	seed	
+ناقصة	نَاقِصَة	naqisa|naaqisa	2	adj	incomplete (f.)	seed	
+أكبر	أَكْبَر	akbar	5	adj	bigger, biggest	seed	
+أصغر	أَصْغَر	asghar	4	adj	smaller, smallest	seed	
+أكثر	أَكْثَر	akthar|aksar	5	adj	more, most	seed	
+أقل	أَقَلّ	aqal|aqall	5	adj	less, least	seed	
+أفضل	أَفْضَل	afdal|afzal	5	adj	better, best	seed	
+أحسن	أَحْسَن	ahsan|uhasin|uhassin|uhasinu|uhassinu	4	adj	better, best	seed	also أُحَسِّنُ: improve (present: I)
+أهم	أَهَمّ	aham|ahamm	4	adj	more important, most important	seed	
+أعلى	أَعْلَى	ala|alaa	4	adj	higher, highest	seed	
+أدنى	أَدْنَى	adna|adnaa	3	adj	lower, lowest	seed	
+أطول	أَطْوَل	atwal	3	adj	longer, longest	seed	
+أسرع	أَسْرَع	asra	3	adj	faster, fastest	seed	
+أقوى	أَقْوَى	aqwa|aqwaa	3	adj	stronger, strongest	seed	
+أوسع	أَوْسَع	awsa	3	adj	wider, widest	seed	
+أعمق	أَعْمَق	amaq	2	adj	deeper, deepest	seed	
+أقرب	أَقْرَب	aqrab	4	adj	nearer, nearest	seed	
+أبعد	أَبْعَد	abad	3	adj	farther, farthest	seed	
+آخر	آخِر	akhir|aakhir	5	adj	last, end	seed	also آخَر (other, another)
+أخرى	أُخْرَى	ukhra|ukhraa	5	adj	other (f.)	seed	
+آخرون	آخَرُونَ	akharuna|aakharoona	3	adj	others	seed	
+آخرين	آخَرِينَ	akharina|aakhareena	4	adj	others (after a verb or preposition)	seed	
+أوائل	أَوَائِل	awail|awaail	3	adj	first ones, early part	seed	
+أواخر	أَوَاخِر	awakhir|awaakhir	3	adj	last part, late	seed	
+عربي	عَرَبِيّ	arabi	5	adj	Arab, Arabic	seed	
+عربية	عَرَبِيَّة	arabiya|arabiyya	4	adj	Arab, Arabic (f.)	seed	
+عرب	عَرَب	arab	4	noun-m	Arabs	seed	
+إسلامي	إِسْلَامِيّ	islami|islaami	4	adj	Islamic	seed	
+إسلامية	إِسْلَامِيَّة	islamiya|islaamiyya|islaamiya	3	adj	Islamic (f.)	seed	
+سعودي	سُعُودِيّ	suudi|suoodi	4	adj	Saudi	seed	
+سعودية	سُعُودِيَّة	suudiya|suoodiyya|suoodiya	3	adj	Saudi (f.)	seed	
+مصري	مِصْرِيّ	misri	3	adj	Egyptian	seed	
+مصرية	مِصْرِيَّة	misriya|misriyya	2	adj	Egyptian (f.)	seed	
+خليجي	خَلِيجِيّ	khaliji|khaleeji	3	adj	Gulf (adj.)	seed	
+خليجية	خَلِيجِيَّة	khalijiya|khaleejiyya|khaleejiya	2	adj	Gulf (adj.) (f.)	seed	
+خليج	خَلِيج	khalij|khaleej	4	noun-m	gulf	seed	
+وطني	وَطَنِيّ	watani	4	adj	national	seed	
+وطنية	وَطَنِيَّة	wataniya|wataniyya	3	adj	national (f.)	seed	
+دولي	دَوْلِيّ	dawli	4	adj	international	seed	also read دُوَلِيّ
+دولية	دَوْلِيَّة	dawliya|dawliyya	3	adj	international (f.)	seed	
+عالمي	عَالَمِيّ	alami|aalami	4	adj	global, worldwide	seed	
+عالمية	عَالَمِيَّة	alamiya|aalamiyya|aalamiya	3	adj	global, worldwide (f.)	seed	
+محلي	مَحَلِّيّ	mahali|mahalli	4	adj	local	seed	
+محلية	مَحَلِّيَّة	mahaliya|mahalliyya	3	adj	local (f.)	seed	
+إقليمي	إِقْلِيمِيّ	iqlimi|iqleemi	3	adj	regional	seed	
+إقليمية	إِقْلِيمِيَّة	iqlimiya|iqleemiyya|iqleemiya	2	adj	regional (f.)	seed	
+علمي	عِلْمِيّ	ilmi	4	adj	scientific	seed	
+علمية	عِلْمِيَّة	ilmiya|ilmiyya	3	adj	scientific (f.)	seed	
+عملي	عَمَلِيّ	amali	4	adj	practical	seed	
+نظري	نَظَرِيّ	nazari	3	adj	theoretical	seed	
+اجتماعي	اجْتِمَاعِيّ	ijtimai|ijtimaai	4	adj	social	seed	
+اجتماعية	اجْتِمَاعِيَّة	ijtimaiya|ijtimaaiyya|ijtimaaiya	3	adj	social (f.)	seed	
+اقتصادي	اقْتِصَادِيّ	iqtisadi|iqtisaadi	4	adj	economic	seed	
+اقتصادية	اقْتِصَادِيَّة	iqtisadiya|iqtisaadiyya|iqtisaadiya	3	adj	economic (f.)	seed	
+سياسي	سِيَاسِيّ	siyasi|siyaasi	4	adj	political	seed	
+سياسية	سِيَاسِيَّة	siyasiya|siyaasiyya|siyaasiya	3	adj	political (f.)	seed	
+تاريخي	تَارِيخِيّ	tarikhi|taareekhi	4	adj	historical	seed	
+تاريخية	تَارِيخِيَّة	tarikhiya|taareekhiyya|taareekhiya	3	adj	historical (f.)	seed	
+طبيعي	طَبِيعِيّ	tabii|tabeei	4	adj	natural, normal	seed	
+طبيعية	طَبِيعِيَّة	tabiiya|tabeeiyya|tabeeiya	3	adj	natural, normal (f.)	seed	
+طبيعة	طَبِيعَة	tabia|tabeea	4	noun-f	nature	seed	
+إنساني	إِنْسَانِيّ	insani|insaani	3	adj	human, humane	seed	
+إنسانية	إِنْسَانِيَّة	insaniya|insaaniyya|insaaniya	2	adj	human, humane (f.)	seed	
+نفسي	نَفْسِيّ	nafsi	4	adj	psychological	seed	
+نفسية	نَفْسِيَّة	nafsiya|nafsiyya	3	adj	psychological (f.)	seed	
+فكري	فِكْرِيّ	fikri	3	adj	intellectual	seed	
+فكرية	فِكْرِيَّة	fikriya|fikriyya	2	adj	intellectual (f.)	seed	
+أكاديمي	أَكَادِيمِيّ	akadimi|akaadeemi	4	adj	academic	seed	
+أكاديمية	أَكَادِيمِيَّة	akadimiya|akaadeemiyya|akaadeemiya	3	adj	academic (f.)	seed	
+حديثة	حَدِيثَة	haditha|hadeetha|hadeesa	4	adj	modern, recent (f.)	seed	
+معاصر	مُعَاصِر	muasir|muaasir	3	adj	contemporary	seed	
+معاصرة	مُعَاصِرَة	muasira|muaasira	2	adj	contemporary (f.)	seed	
+كمي	كَمِّيّ	kami|kammi	3	adj	quantitative	seed	
+نوعي	نَوْعِيّ	nawi	3	adj	qualitative	seed	
+نوعية	نَوْعِيَّة	nawiya|nawiyya	2	adj	qualitative (f.)	seed	
+وصفي	وَصْفِيّ	wasfi	3	adj	descriptive	seed	
+وصفية	وَصْفِيَّة	wasfiya|wasfiyya	2	adj	descriptive (f.)	seed	
+تحليلي	تَحْلِيلِيّ	tahlili|tahleeli	3	adj	analytical	seed	
+تحليلية	تَحْلِيلِيَّة	tahliliya|tahleeliyya|tahleeliya	2	adj	analytical (f.)	seed	
+إيجابي	إِيجَابِيّ	ijabi|eejaabi	4	adj	positive	seed	
+إيجابية	إِيجَابِيَّة	ijabiya|eejaabiyya|eejaabiya	3	adj	positive (f.)	seed	
+سلبي	سَلْبِيّ	salbi	4	adj	negative	seed	
+سلبية	سَلْبِيَّة	salbiya|salbiyya	3	adj	negative (f.)	seed	
+دقيق	دَقِيق	daqiq|daqeeq	4	adj	precise, fine	seed	دَقِيقَة is also a minute
+صحيح	صَحِيح	sahih|saheeh	4	adj	correct	seed	
+صحيحة	صَحِيحَة	sahiha|saheeha	3	adj	correct (f.)	seed	
+خاطئ	خَاطِئ	khati|khaati	4	adj	wrong	seed	
+خاطئة	خَاطِئَة	khatia|khaatia	3	adj	wrong (f.)	seed	
+خطأ	خَطَأ	khata	4	noun-m	mistake	seed	
+أخطاء	أَخْطَاء	akhta|akhtaa	4	noun-m	mistakes	seed	
+حقيقي	حَقِيقِيّ	haqiqi|haqeeqi	4	adj	real	seed	
+حقيقية	حَقِيقِيَّة	haqiqiya|haqeeqiyya|haqeeqiya	3	adj	real (f.)	seed	
+مباشر	مُبَاشِر	mubashir|mubaashir	4	adj	direct	seed	
+مستقل	مُسْتَقِلّ	mustaqil|mustaqill	4	adj	independent	seed	
+مستقلة	مُسْتَقِلَّة	mustaqila|mustaqilla	3	adj	independent (f.)	seed	
+تابع	تَابِع	tabi|taabi|taba|taaba|tabaa	4	adj	dependent, following	seed	also تَابَعَ: follow, continue (past: he)
+تابعة	تَابِعَة	tabia|taabia	3	adj	dependent, following (f.)	seed	
+حالي	حَالِيّ	hali|haali	4	adj	current	seed	
+حالية	حَالِيَّة	haliya|haaliyya|haaliya	3	adj	current (f.)	seed	
+سابق	سَابِق	sabiq|saabiq	4	adj	previous	seed	
+سابقة	سَابِقَة	sabiqa|saabiqa	3	adj	previous (f.)	seed	
+لاحق	لَاحِق	lahiq|laahiq	4	adj	later, subsequent	seed	
+لاحقة	لَاحِقَة	lahiqa|laahiqa	3	adj	later, subsequent (f.)	seed	
+تال	تَالٍ	talin|taalin	2	adj	following	seed	
+تالي	تَالِي	tali|taalee	3	adj	following (with ال or in a phrase)	seed	
+تالية	تَالِيَة	taliya|taaliya	3	adj	following (f.)	seed	
+مقبل	مُقْبِل	muqbil	4	adj	next, coming	seed	
+مقبلة	مُقْبِلَة	muqbila	3	adj	next, coming (f.)	seed	
+قادم	قَادِم	qadim|qaadim	4	adj	coming, next	seed	
+قادمة	قَادِمَة	qadima|qaadima	3	adj	coming, next (f.)	seed	
+ماضية	مَاضِيَة	madiya|maadiya|maaziya	3	adj	past (f.)	seed	
+شامل	شَامِل	shamil|shaamil	3	adj	comprehensive	seed	
+شاملة	شَامِلَة	shamila|shaamila	2	adj	comprehensive (f.)	seed	
+معين	مُعَيَّن	muayan|muayyan	4	adj	specific, certain	seed	
+معينة	مُعَيَّنَة	muayana|muayyana	3	adj	specific, certain (f.)	seed	
+محدد	مُحَدَّد	muhadad|muhaddad	4	adj	specific, defined	seed	
+محددة	مُحَدَّدَة	muhadada|muhaddada	3	adj	specific, defined (f.)	seed	
+متعدد	مُتَعَدِّد	mutaadid|mutaaddid	3	adj	multiple	seed	
+متعددة	مُتَعَدِّدَة	mutaadida|mutaaddida	2	adj	multiple (f.)	seed	
+متنوع	مُتَنَوِّع	mutanawi|mutanawwi	3	adj	varied	seed	
+متنوعة	مُتَنَوِّعَة	mutanawia|mutanawwia	2	adj	varied (f.)	seed	
+واسع	وَاسِع	wasi|waasi	4	adj	wide	seed	
+واسعة	وَاسِعَة	wasia|waasia	3	adj	wide (f.)	seed	
+ضيق	ضَيِّق	dayiq|dayyiq|zayiq	3	adj	narrow	seed	
+ضيقة	ضَيِّقَة	dayiqa|dayyiqa|zayiqa	2	adj	narrow (f.)	seed	
+قريب	قَرِيب	qarib|qareeb	4	adj	near	seed	
+قريبة	قَرِيبَة	qariba|qareeba	3	adj	near (f.)	seed	
+بعيد	بَعِيد	baid|baeed	4	adj	far	seed	
+بعيدة	بَعِيدَة	baida|baeeda	3	adj	far (f.)	seed	
+قوي	قَوِيّ	qawi	4	adj	strong	seed	
+قوية	قَوِيَّة	qawiya|qawiyya	3	adj	strong (f.)	seed	
+ضعيف	ضَعِيف	daif|daeef|zaeef	4	adj	weak	seed	
+ضعيفة	ضَعِيفَة	daifa|daeefa|zaeefa	3	adj	weak (f.)	seed	
+غني	غَنِيّ	ghani	3	adj	rich	seed	
+غنية	غَنِيَّة	ghaniya|ghaniyya	2	adj	rich (f.)	seed	
+فقير	فَقِير	faqir|faqeer	3	adj	poor	seed	
+فقيرة	فَقِيرَة	faqira|faqeera	2	adj	poor (f.)	seed	
+كاف	كَافٍ	kafin|kaafin	3	adj	enough	seed	
+كافية	كَافِيَة	kafiya|kaafiya	3	adj	enough (f.)	seed	
+مناسب	مُنَاسِب	munasib|munaasib	4	adj	suitable	seed	
+مناسبة	مُنَاسِبَة	munasiba|munaasiba	3	adj	suitable (f.)	seed	
+مفيد	مُفِيد	mufid|mufeed	4	adj	useful	seed	
+مفيدة	مُفِيدَة	mufida|mufeeda	3	adj	useful (f.)	seed	
+ممتاز	مُمْتَاز	mumtaz|mumtaaz	4	adj	excellent	seed	
+ممتازة	مُمْتَازَة	mumtaza|mumtaaza	3	adj	excellent (f.)	seed	
+فعال	فَعَّال	faal	4	adj	effective	seed	
+فعالة	فَعَّالَة	faala	3	adj	effective (f.)	seed	
+ناجح	نَاجِح	najih|naajih	4	adj	successful	seed	
+ناجحة	نَاجِحَة	najiha|naajiha	3	adj	successful (f.)	seed	
+متوقع	مُتَوَقَّع	mutawaqa|mutawaqqa	3	adj	expected	seed	
+متوقعة	مُتَوَقَّعَة	mutawaqaa|mutawaqqaa	2	adj	expected (f.)	seed	
+معروف	مَعْرُوف	maruf|maroof	4	adj	known	seed	
+معروفة	مَعْرُوفَة	marufa|maroofa	3	adj	known (f.)	seed	
+مجهول	مَجْهُول	majhul|majhool	3	adj	unknown	seed	
+مجهولة	مَجْهُولَة	majhula|majhoola	2	adj	unknown (f.)	seed	
+موجود	مَوْجُود	mawjud|mawjood	4	adj	existing, present	seed	
+موجودة	مَوْجُودَة	mawjuda|mawjooda	3	adj	existing, present (f.)	seed	
+مطلوب	مَطْلُوب	matlub|matloob	4	adj	required	seed	
+مطلوبة	مَطْلُوبَة	matluba|matlooba	3	adj	required (f.)	seed	
+مسؤول	مَسْؤُول	masul|masool	4	adj	responsible, official	seed	also written مسئول
+مسؤولة	مَسْؤُولَة	masula|masoola	3	adj	responsible, official (f.)	seed	
+مرتبط	مُرْتَبِط	murtabit	3	adj	related, linked	seed	
+مرتبطة	مُرْتَبِطَة	murtabita	2	adj	related, linked (f.)	seed	
+متعلق	مُتَعَلِّق	mutaaliq|mutaalliq	3	adj	related to	seed	
+متعلقة	مُتَعَلِّقَة	mutaaliqa|mutaalliqa	2	adj	related to (f.)	seed	
+مختص	مُخْتَصّ	mukhtas|mukhtass	3	adj	specialized	seed	
+مختصة	مُخْتَصَّة	mukhtasa|mukhtassa	2	adj	specialized (f.)	seed	
+متخصص	مُتَخَصِّص	mutakhasis|mutakhassis	3	adj	specialized	seed	
+متخصصة	مُتَخَصِّصَة	mutakhasisa|mutakhassisa	2	adj	specialized (f.)	seed	
+حر	حُرّ	hur|hurr	3	adj	free	seed	
+حرة	حُرَّة	hura|hurra	2	adj	free (f.)	seed	
+سعيد	سَعِيد	said|saeed	3	adj	happy	seed	
+سعيدة	سَعِيدَة	saida|saeeda	2	adj	happy (f.)	seed	
+حزين	حَزِين	hazin|hazeen	2	adj	sad	seed	
+حزينة	حَزِينَة	hazina|hazeena	1	adj	sad (f.)	seed	
+جاهز	جَاهِز	jahiz|jaahiz	3	adj	ready	seed	
+جاهزة	جَاهِزَة	jahiza|jaahiza	2	adj	ready (f.)	seed	
+مستعد	مُسْتَعِدّ	mustaid|mustaidd	3	adj	ready, prepared	seed	
+مستعدة	مُسْتَعِدَّة	mustaida|mustaidda	2	adj	ready, prepared (f.)	seed	
+وحيد	وَحِيد	wahid|waheed	3	adj	only, single	seed	
+وحيدة	وَحِيدَة	wahida|waheeda	2	adj	only, single (f.)	seed	
+أبيض	أَبْيَض	abyad|abyaz	3	adj	white	seed	
+بيضاء	بَيْضَاء	bayda|baydaa|bayzaa	3	adj	white (f.)	seed	
+أسود	أَسْوَد	aswad	3	adj	black	seed	
+سوداء	سَوْدَاء	sawda|sawdaa	3	adj	black (f.)	seed	
+أحمر	أَحْمَر	ahmar	3	adj	red	seed	
+حمراء	حَمْرَاء	hamra|hamraa	3	adj	red (f.)	seed	
+أخضر	أَخْضَر	akhdar|akhzar	3	adj	green	seed	
+خضراء	خَضْرَاء	khadra|khadraa|khazraa	3	adj	green (f.)	seed	
+أزرق	أَزْرَق	azraq	3	adj	blue	seed	
+زرقاء	زَرْقَاء	zarqa|zarqaa	3	adj	blue (f.)	seed	
+أصفر	أَصْفَر	asfar	3	adj	yellow	seed	
+صفراء	صَفْرَاء	safra|safraa	3	adj	yellow (f.)	seed	
+كبرى	كُبْرَى	kubra|kubraa	3	adj	greatest, major (f.)	seed	
+صغرى	صُغْرَى	sughra|sughraa	2	adj	smallest, minor (f.)	seed	
+عليا	عُلْيَا	ulya|ulyaa	3	adj	highest, higher (f.)	seed	
+دنيا	دُنْيَا	dunya|dunyaa	3	adj	lowest (f.), world	seed	
+وسطى	وُسْطَى	wusta|wustaa	2	adj	middle (f.)	seed	
+شرق	شَرْق	sharq	4	noun-m	east	seed	
+غرب	غَرْب	gharb	4	noun-m	west	seed	
+شمال	شَمَال	shamal|shamaal	4	noun-m	north	seed	
+جنوب	جَنُوب	janub|janoob	4	noun-m	south	seed	
+شرقي	شَرْقِيّ	sharqi	3	adj	eastern	seed	
+شرقية	شَرْقِيَّة	sharqiya|sharqiyya	2	adj	eastern (f.)	seed	
+غربي	غَرْبِيّ	gharbi	3	adj	western	seed	
+غربية	غَرْبِيَّة	gharbiya|gharbiyya	2	adj	western (f.)	seed	
+شمالي	شَمَالِيّ	shamali|shamaali	3	adj	northern	seed	
+شمالية	شَمَالِيَّة	shamaliya|shamaaliyya|shamaaliya	2	adj	northern (f.)	seed	
+جنوبي	جَنُوبِيّ	janubi|janoobi	3	adj	southern	seed	
+جنوبية	جَنُوبِيَّة	janubiya|janoobiyya|janoobiya	2	adj	southern (f.)	seed	
+يمين	يَمِين	yamin|yameen	3	noun-m	right (side)	seed	
+يسار	يَسَار	yasar|yasaar	3	noun-m	left (side)	seed	
+يكتب	يَكْتُبُ	yaktub|yaktubu	5	verb	write (present: he)	seed	
+كتبت	كَتَبَتْ	katabat|katabt|katabtu	4	verb	write (past: she)	seed	also كَتَبْتُ: write (past: I, you)
+تكتب	تَكْتُبُ	taktub|taktubu	4	verb	write (present: she, you)	seed	
+أكتب	أَكْتُبُ	aktub|aktubu	4	verb	write (present: I)	seed	
+نكتب	نَكْتُبُ	naktub|naktubu	4	verb	write (present: we)	seed	
+قرأ	قَرَأَ	qara|qaraa	5	verb	read (past: he)	seed	
+يقرأ	يَقْرَأُ	yaqra|yaqrau	5	verb	read (present: he)	seed	
+قرأت	قَرَأَتْ	qaraat|qarat|qaratu	4	verb	read (past: she)	seed	also قَرَأْتُ: read (past: I, you)
+تقرأ	تَقْرَأُ	taqra|taqrau	4	verb	read (present: she, you)	seed	
+أقرأ	أَقْرَأُ	aqra|aqrau	4	verb	read (present: I)	seed	
+نقرأ	نَقْرَأُ	naqra|naqrau	4	verb	read (present: we)	seed	
+يدرس	يَدْرُسُ	yadrus|yadrusu	5	verb	study (present: he)	seed	
+درست	دَرَسَتْ	darasat|darast|darastu	4	verb	study (past: she)	seed	also دَرَسْتُ: study (past: I, you)
+تدرس	تَدْرُسُ	tadrus|tadrusu	4	verb	study (present: she, you)	seed	
+أدرس	أَدْرُسُ	adrus|adrusu	4	verb	study (present: I)	seed	
+ندرس	نَدْرُسُ	nadrus|nadrusu	4	verb	study (present: we)	seed	
+يعمل	يَعْمَلُ	yamal|yamalu	5	verb	work, do (present: he)	seed	
+عملت	عَمِلَتْ	amilat|amilt|amiltu	4	verb	work, do (past: she)	seed	also عَمِلْتُ: work, do (past: I, you)
+تعمل	تَعْمَلُ	tamal|tamalu	4	verb	work, do (present: she, you)	seed	
+أعمل	أَعْمَلُ	amal|amalu	4	verb	work, do (present: I)	seed	
+نعمل	نَعْمَلُ	namal|namalu	4	verb	work, do (present: we)	seed	
+يعلم	يَعْلَمُ	yalam|yalamu|yualim|yuallim|yualimu	4	verb	know, learn (present: he)	seed	also يُعَلِّمُ: teach (present: he)
+علمت	عَلِمَتْ	alimat|alimt|alimtu|alamat|allamat	3	verb	know, learn (past: she)	seed	also عَلِمْتُ: know, learn (past: I, you); also عَلَّمَتْ: teach (past: she); also عَلَّمْتُ: teach (past: I, you)
+أعلم	أَعْلَمُ	alam|alamu|ualim|uallim|ualimu	3	verb	know, learn (present: I)	seed	also أُعَلِّمُ: teach (present: I)
+نعلم	نَعْلَمُ	nalam|nalamu|nualim|nuallim|nualimu	3	verb	know, learn (present: we)	seed	also نُعَلِّمُ: teach (present: we)
+عرف	عَرَفَ	araf|arafa	5	verb	know (past: he)	seed	
+يعرف	يَعْرِفُ	yarif|yarifu	5	verb	know (present: he)	seed	
+عرفت	عَرَفَتْ	arafat|araft|araftu	4	verb	know (past: she)	seed	also عَرَفْتُ: know (past: I, you)
+تعرف	تَعْرِفُ	tarif|tarifu	4	verb	know (present: she, you)	seed	
+أعرف	أَعْرِفُ	arif|arifu	4	verb	know (present: I)	seed	
+نعرف	نَعْرِفُ	narif|narifu	4	verb	know (present: we)	seed	
+يفعل	يَفْعَلُ	yafal|yafalu	4	verb	do (present: he)	seed	
+فعلت	فَعَلَتْ	faalat|faalt|faaltu	3	verb	do (past: she)	seed	also فَعَلْتُ: do (past: I, you)
+تفعل	تَفْعَلُ	tafal|tafalu	3	verb	do (present: she, you)	seed	
+أفعل	أَفْعَلُ	afal|afalu	3	verb	do (present: I)	seed	
+نفعل	نَفْعَلُ	nafal|nafalu	3	verb	do (present: we)	seed	
+جعل	جَعَلَ	jaal|jaala	4	verb	make (past: he)	seed	
+يجعل	يَجْعَلُ	yajal|yajalu	4	verb	make (present: he)	seed	
+جعلت	جَعَلَتْ	jaalat|jaalt|jaaltu	3	verb	make (past: she)	seed	also جَعَلْتُ: make (past: I, you)
+تجعل	تَجْعَلُ	tajal|tajalu	3	verb	make (present: she, you)	seed	
+أجعل	أَجْعَلُ	ajal|ajalu	3	verb	make (present: I)	seed	
+نجعل	نَجْعَلُ	najal|najalu	3	verb	make (present: we)	seed	
+أخذ	أَخَذَ	akhadh|akhaz|akhadha|akhaza	4	verb	take (past: he)	seed	
+يأخذ	يَأْخُذُ	yakhudh|yakhuz|yakhudhu|yakhuzu	4	verb	take (present: he)	seed	
+أخذت	أَخَذَتْ	akhadhat|akhazat|akhadht|akhazt|akhadhtu	3	verb	take (past: she)	seed	also أَخَذْتُ: take (past: I, you)
+تأخذ	تَأْخُذُ	takhudh|takhuz|takhudhu|takhuzu	3	verb	take (present: she, you)	seed	
+آخذ	آخُذُ	akhudh|aakhudh|aakhuz|akhudhu	3	verb	take (present: I)	seed	
+نأخذ	نَأْخُذُ	nakhudh|nakhuz|nakhudhu|nakhuzu	3	verb	take (present: we)	seed	
+ذهب	ذَهَبَ	dhahab|zahab|dhahaba|zahaba	3	verb	go (past: he)	seed	
+يذهب	يَذْهَبُ	yadhhab|yazhab|yadhhabu|yazhabu	3	verb	go (present: he)	seed	
+ذهبت	ذَهَبَتْ	dhahabat|zahabat|dhahabt|zahabt|dhahabtu	2	verb	go (past: she)	seed	also ذَهَبْتُ: go (past: I, you)
+تذهب	تَذْهَبُ	tadhhab|tazhab|tadhhabu|tazhabu	2	verb	go (present: she, you)	seed	
+أذهب	أَذْهَبُ	adhhab|azhab|adhhabu|azhabu	2	verb	go (present: I)	seed	
+نذهب	نَذْهَبُ	nadhhab|nazhab|nadhhabu|nazhabu	2	verb	go (present: we)	seed	
+دخل	دَخَلَ	dakhal|dakhala	3	verb	enter (past: he)	seed	
+يدخل	يَدْخُلُ	yadkhul|yadkhulu	3	verb	enter (present: he)	seed	
+دخلت	دَخَلَتْ	dakhalat|dakhalt|dakhaltu	2	verb	enter (past: she)	seed	also دَخَلْتُ: enter (past: I, you)
+تدخل	تَدْخُلُ	tadkhul|tadkhulu	2	verb	enter (present: she, you)	seed	
+أدخل	أَدْخُلُ	adkhul|adkhulu	2	verb	enter (present: I)	seed	
+ندخل	نَدْخُلُ	nadkhul|nadkhulu	2	verb	enter (present: we)	seed	
+سأل	سَأَلَ	saal|saala	4	verb	ask (past: he)	seed	
+يسأل	يَسْأَلُ	yasal|yasalu	4	verb	ask (present: he)	seed	
+سألت	سَأَلَتْ	saalat|saalt|saaltu	3	verb	ask (past: she)	seed	also سَأَلْتُ: ask (past: I, you)
+تسأل	تَسْأَلُ	tasal|tasalu	3	verb	ask (present: she, you)	seed	
+أسأل	أَسْأَلُ	asal|asalu	3	verb	ask (present: I)	seed	
+نسأل	نَسْأَلُ	nasal|nasalu	3	verb	ask (present: we)	seed	
+فهم	فَهِمَ	fahim|fahima|fahm	4	verb	understand (past: he)	seed	also فَهْم: understanding
+يفهم	يَفْهَمُ	yafham|yafhamu	4	verb	understand (present: he)	seed	
+فهمت	فَهِمَتْ	fahimat|fahimt|fahimtu	3	verb	understand (past: she)	seed	also فَهِمْتُ: understand (past: I, you)
+تفهم	تَفْهَمُ	tafham|tafhamu	3	verb	understand (present: she, you)	seed	
+أفهم	أَفْهَمُ	afham|afhamu	3	verb	understand (present: I)	seed	
+نفهم	نَفْهَمُ	nafham|nafhamu	3	verb	understand (present: we)	seed	
+يظهر	يُظْهِرُ	yuzhir|yuzhiru|yazhar|yazharu	4	verb	show (present: he)	seed	also يَظْهَرُ: appear (present: he)
+ظهرت	ظَهَرَتْ	zaharat|zahart|zahartu	2	verb	appear (past: she)	seed	also ظَهَرْتُ: appear (past: I, you)
+تظهر	تُظْهِرُ	tuzhir|tuzhiru|tazhar|tazharu	3	verb	show (present: she, you)	seed	also تَظْهَرُ: appear (present: she, you)
+أظهر	أَظْهَرَ	azhar|azhara|azharu|uzhir|uzhiru	4	verb	show (past: he)	seed	also أَظْهَرُ: appear (present: I); also أُظْهِرُ: show (present: I)
+نظهر	نُظْهِرُ	nuzhir|nuzhiru|nazhar|nazharu	3	verb	show (present: we)	seed	also نَظْهَرُ: appear (present: we)
+حدث	حَدَثَ	hadath|hadas|hadatha|hadasa	4	verb	happen (past: he)	seed	
+يحدث	يَحْدُثُ	yahduth|yahdus|yahduthu|yahdusu	4	verb	happen (present: he)	seed	
+حدثت	حَدَثَتْ	hadathat|hadasat|hadatht|hadast|hadathtu	3	verb	happen (past: she)	seed	also حَدَثْتُ: happen (past: I, you)
+تحدث	تَحْدُثُ	tahduth|tahdus|tahduthu|tahdusu|tahadath	3	verb	happen (present: she, you)	seed	also تَحَدَّثَ: talk (past: he); also تَحَدُّث: speaking
+أحدث	أَحْدَث	ahdath|ahdas	3	adj	newer, newest, most recent	seed	also أَحْدَثَ: cause, bring about (past: he); also أَحْدُثُ: happen (present: I)
+نحدث	نُحْدِثُ	nuhdith|nuhdis|nahduth	3	verb	cause, bring about (present: we)	seed	also نَحْدُثُ: happen (present: we); also نُحَدِّثُ: tell (present: we)
+حصل	حَصَلَ	hasal|hasala	4	verb	obtain, happen (past: he)	seed	
+يحصل	يَحْصُلُ	yahsul|yahsulu	4	verb	obtain, happen (present: he)	seed	
+حصلت	حَصَلَتْ	hasalat|hasalt|hasaltu	3	verb	obtain, happen (past: she)	seed	also حَصَلْتُ: obtain, happen (past: I, you)
+تحصل	تَحْصُلُ	tahsul|tahsulu	3	verb	obtain, happen (present: she, you)	seed	
+أحصل	أَحْصُلُ	ahsul|ahsulu	3	verb	obtain, happen (present: I)	seed	
+نحصل	نَحْصُلُ	nahsul|nahsulu	3	verb	obtain, happen (present: we)	seed	
+يهدف	يَهْدِفُ	yahdif|yahdifu	4	verb	aim (present: he)	seed	
+هدفت	هَدَفَتْ	hadafat|hadaft|hadaftu	3	verb	aim (past: she)	seed	also هَدَفْتُ: aim (past: I, you)
+تهدف	تَهْدِفُ	tahdif|tahdifu	3	verb	aim (present: she, you)	seed	
+أهدف	أَهْدِفُ	ahdif|ahdifu	3	verb	aim (present: I)	seed	
+نهدف	نَهْدِفُ	nahdif|nahdifu	3	verb	aim (present: we)	seed	
+يذكر	يَذْكُرُ	yadhkur|yazkur|yadhkuru|yazkuru	4	verb	mention (present: he)	seed	
+ذكرت	ذَكَرَتْ	dhakarat|zakarat|dhakart|zakart|dhakartu	3	verb	mention (past: she)	seed	also ذَكَرْتُ: mention (past: I, you)
+تذكر	تَذْكُرُ	tadhkur|tazkur|tadhkuru|tazkuru	3	verb	mention (present: she, you)	seed	
+أذكر	أَذْكُرُ	adhkur|azkur|adhkuru|azkuru	3	verb	mention (present: I)	seed	
+نذكر	نَذْكُرُ	nadhkur|nazkur|nadhkuru|nazkuru	3	verb	mention (present: we)	seed	
+نشر	نَشَرَ	nashar|nashara|nashr	4	verb	publish (past: he)	seed	also نَشْر: publication
+ينشر	يَنْشُرُ	yanshur|yanshuru	4	verb	publish (present: he)	seed	
+نشرت	نَشَرَتْ	nasharat|nashart|nashartu	3	verb	publish (past: she)	seed	also نَشَرْتُ: publish (past: I, you)
+تنشر	تَنْشُرُ	tanshur|tanshuru	3	verb	publish (present: she, you)	seed	
+أنشر	أَنْشُرُ	anshur|anshuru	3	verb	publish (present: I)	seed	
+ننشر	نَنْشُرُ	nanshur|nanshuru	3	verb	publish (present: we)	seed	
+جمع	جَمَعَ	jama|jamaa|jam	4	verb	collect (past: he)	seed	also جَمْع: collection, plural
+يجمع	يَجْمَعُ	yajma|yajmau	4	verb	collect (present: he)	seed	
+جمعت	جَمَعَتْ	jamaat|jamat|jamatu	3	verb	collect (past: she)	seed	also جَمَعْتُ: collect (past: I, you)
+تجمع	تَجْمَعُ	tajma|tajmau	3	verb	collect (present: she, you)	seed	
+أجمع	أَجْمَعُ	ajma|ajmau	3	verb	collect (present: I)	seed	
+نجمع	نَجْمَعُ	najma|najmau	3	verb	collect (present: we)	seed	
+يعرض	يَعْرِضُ	yarid|yariz|yaridu|yarizu	4	verb	present, show (present: he)	seed	
+عرضت	عَرَضَتْ	aradat|arazat|aradt|arazt|aradtu	3	verb	present, show (past: she)	seed	also عَرَضْتُ: present, show (past: I, you)
+تعرض	تَعْرِضُ	tarid|tariz|taridu|tarizu|taarad	3	verb	present, show (present: she, you)	seed	also تَعَرَّضَ: be exposed to (past: he)
+أعرض	أَعْرِضُ	arid|ariz|aridu|arizu	3	verb	present, show (present: I)	seed	
+نعرض	نَعْرِضُ	narid|nariz|naridu|narizu	3	verb	present, show (present: we)	seed	
+يبحث	يَبْحَثُ	yabhath|yabhas|yabhathu|yabhasu	4	verb	search, research (present: he)	seed	
+بحثت	بَحَثَتْ	bahathat|bahasat|bahatht|bahast|bahathtu	3	verb	search, research (past: she)	seed	also بَحَثْتُ: search, research (past: I, you)
+تبحث	تَبْحَثُ	tabhath|tabhas|tabhathu|tabhasu	3	verb	search, research (present: she, you)	seed	
+أبحث	أَبْحَثُ	abhath|abhas|abhathu|abhasu	3	verb	search, research (present: I)	seed	
+نبحث	نَبْحَثُ	nabhath|nabhas|nabhathu|nabhasu	3	verb	search, research (present: we)	seed	
+نظر	نَظَرَ	nazar|nazara	3	verb	look (past: he)	seed	
+ينظر	يَنْظُرُ	yanzur|yanzuru	3	verb	look (present: he)	seed	
+نظرت	نَظَرَتْ	nazarat|nazart|nazartu	2	verb	look (past: she)	seed	also نَظَرْتُ: look (past: I, you)
+تنظر	تَنْظُرُ	tanzur|tanzuru	2	verb	look (present: she, you)	seed	
+أنظر	أَنْظُرُ	anzur|anzuru	2	verb	look (present: I)	seed	
+ننظر	نَنْظُرُ	nanzur|nanzuru	2	verb	look (present: we)	seed	
+طلب	طَلَبَ	talab|talaba	3	verb	request (past: he)	seed	
+يطلب	يَطْلُبُ	yatlub|yatlubu	3	verb	request (present: he)	seed	
+طلبت	طَلَبَتْ	talabat|talabt|talabtu	2	verb	request (past: she)	seed	also طَلَبْتُ: request (past: I, you)
+تطلب	تَطْلُبُ	tatlub|tatlubu	2	verb	request (present: she, you)	seed	
+أطلب	أَطْلُبُ	atlub|atlubu	2	verb	request (present: I)	seed	
+نطلب	نَطْلُبُ	natlub|natlubu	2	verb	request (present: we)	seed	
+شرح	شَرْح	sharh|sharah|sharaha	4	noun-m	explanation	seed	also شَرَحَ: explain (past: he)
+يشرح	يَشْرَحُ	yashrah|yashrahu	3	verb	explain (present: he)	seed	
+شرحت	شَرَحَتْ	sharahat|sharaht|sharahtu	2	verb	explain (past: she)	seed	also شَرَحْتُ: explain (past: I, you)
+تشرح	تَشْرَحُ	tashrah|tashrahu	2	verb	explain (present: she, you)	seed	
+أشرح	أَشْرَحُ	ashrah|ashrahu	2	verb	explain (present: I)	seed	
+نشرح	نَشْرَحُ	nashrah|nashrahu	2	verb	explain (present: we)	seed	
+سمح	سَمَحَ	samah|samaha	3	verb	allow (past: he)	seed	
+يسمح	يَسْمَحُ	yasmah|yasmahu	3	verb	allow (present: he)	seed	
+سمحت	سَمَحَتْ	samahat|samaht|samahtu	2	verb	allow (past: she)	seed	also سَمَحْتُ: allow (past: I, you)
+تسمح	تَسْمَحُ	tasmah|tasmahu	2	verb	allow (present: she, you)	seed	
+أسمح	أَسْمَحُ	asmah|asmahu	2	verb	allow (present: I)	seed	
+نسمح	نَسْمَحُ	nasmah|nasmahu	2	verb	allow (present: we)	seed	
+بلغ	بَلَغَ	balagh|balagha	3	verb	reach, amount to (past: he)	seed	
+يبلغ	يَبْلُغُ	yablugh|yablughu	3	verb	reach, amount to (present: he)	seed	
+بلغت	بَلَغَتْ	balaghat|balaght|balaghtu	2	verb	reach, amount to (past: she)	seed	also بَلَغْتُ: reach, amount to (past: I, you)
+تبلغ	تَبْلُغُ	tablugh|tablughu	2	verb	reach, amount to (present: she, you)	seed	
+أبلغ	أَبْلُغُ	ablugh|ablughu	2	verb	reach, amount to (present: I)	seed	
+نبلغ	نَبْلُغُ	nablugh|nablughu	2	verb	reach, amount to (present: we)	seed	
+وجد	وَجَدَ	wajad|wajada	5	verb	find (past: he)	seed	
+يجد	يَجِدُ	yajid|yajidu	5	verb	find (present: he)	seed	
+وجدت	وَجَدَتْ	wajadat|wajadt|wajadtu	4	verb	find (past: she)	seed	also وَجَدْتُ: find (past: I, you)
+تجد	تَجِدُ	tajid|tajidu	4	verb	find (present: she, you)	seed	
+أجد	أَجِدُ	ajid|ajidu	4	verb	find (present: I)	seed	
+نجد	نَجِدُ	najid|najidu	4	verb	find (present: we)	seed	
+وصل	وَصَلَ	wasal|wasala	3	verb	arrive (past: he)	seed	
+يصل	يَصِلُ	yasil|yasilu	3	verb	arrive (present: he)	seed	
+وصلت	وَصَلَتْ	wasalat|wasalt|wasaltu	2	verb	arrive (past: she)	seed	also وَصَلْتُ: arrive (past: I, you)
+تصل	تَصِلُ	tasil|tasilu	2	verb	arrive (present: she, you)	seed	
+أصل	أَصِلُ	asil|asilu	2	verb	arrive (present: I)	seed	
+نصل	نَصِلُ	nasil|nasilu	2	verb	arrive (present: we)	seed	
+وضع	وَضَعَ	wada|waza|wadaa|wazaa	4	verb	put (past: he)	seed	
+يضع	يَضَعُ	yada|yaza|yadau|yazau	4	verb	put (present: he)	seed	
+وضعت	وَضَعَتْ	wadaat|wazaat|wadat|wazat|wadatu	3	verb	put (past: she)	seed	also وَضَعْتُ: put (past: I, you)
+تضع	تَضَعُ	tada|taza|tadau|tazau	3	verb	put (present: she, you)	seed	
+أضع	أَضَعُ	ada|aza|adau|azau	3	verb	put (present: I)	seed	
+نضع	نَضَعُ	nada|naza|nadau|nazau	3	verb	put (present: we)	seed	
+يصف	يَصِفُ	yasif|yasifu	4	verb	describe (present: he)	seed	
+وصفت	وَصَفَتْ	wasafat|wasaft|wasaftu	3	verb	describe (past: she)	seed	also وَصَفْتُ: describe (past: I, you)
+تصف	تَصِفُ	tasif|tasifu	3	verb	describe (present: she, you)	seed	
+أصف	أَصِفُ	asif|asifu	3	verb	describe (present: I)	seed	
+وقع	وَقَعَ	waqa|waqaa	3	verb	fall, be located (past: he)	seed	
+يقع	يَقَعُ	yaqa|yaqau	3	verb	fall, be located (present: he)	seed	
+وقعت	وَقَعَتْ	waqaat|waqat|waqatu	2	verb	fall, be located (past: she)	seed	also وَقَعْتُ: fall, be located (past: I, you)
+تقع	تَقَعُ	taqa|taqau	2	verb	fall, be located (present: she, you)	seed	
+أقع	أَقَعُ	aqa|aqau	2	verb	fall, be located (present: I)	seed	
+نقع	نَقَعُ	naqa|naqau	2	verb	fall, be located (present: we)	seed	
+قدم	قَدَّمَ	qadam|qaddam|qadama|qaddama	5	verb	present, offer (past: he)	seed	
+يقدم	يُقَدِّمُ	yuqadim|yuqaddim|yuqadimu|yuqaddimu	5	verb	present, offer (present: he)	seed	
+قدمت	قَدَّمَتْ	qadamat|qaddamat|qadamt|qaddamt|qadamtu	4	verb	present, offer (past: she)	seed	also قَدَّمْتُ: present, offer (past: I, you)
+تقدم	تُقَدِّمُ	tuqadim|tuqaddim|tuqadimu|tuqaddimu|taqadam	4	verb	present, offer (present: she, you)	seed	also تَقَدَّمَ: advance, apply (past: he)
+أقدم	أُقَدِّمُ	uqadim|uqaddim|uqadimu|uqaddimu	4	verb	present, offer (present: I)	seed	
+نقدم	نُقَدِّمُ	nuqadim|nuqaddim|nuqadimu|nuqaddimu	4	verb	present, offer (present: we)	seed	
+حلل	حَلَّلَ	halal|hallal|halala|hallala	4	verb	analyze (past: he)	seed	
+يحلل	يُحَلِّلُ	yuhalil|yuhallil|yuhalilu|yuhallilu	4	verb	analyze (present: he)	seed	
+حللت	حَلَّلَتْ	halalat|hallalat|halalt|hallalt|halaltu	3	verb	analyze (past: she)	seed	also حَلَّلْتُ: analyze (past: I, you)
+تحلل	تُحَلِّلُ	tuhalil|tuhallil|tuhalilu|tuhallilu	3	verb	analyze (present: she, you)	seed	
+أحلل	أُحَلِّلُ	uhalil|uhallil|uhalilu|uhallilu	3	verb	analyze (present: I)	seed	
+نحلل	نُحَلِّلُ	nuhalil|nuhallil|nuhalilu|nuhallilu	3	verb	analyze (present: we)	seed	
+يبين	يُبَيِّنُ	yubayin|yubayyin|yubayinu|yubayyinu	4	verb	show, make clear (present: he)	seed	
+بينت	بَيَّنَتْ	bayanat|bayyanat|bayant|bayyant|bayantu	3	verb	show, make clear (past: she)	seed	also بَيَّنْتُ: show, make clear (past: I, you)
+تبين	تُبَيِّنُ	tubayin|tubayyin|tubayinu|tubayyinu	3	verb	show, make clear (present: she, you)	seed	
+أبين	أُبَيِّنُ	ubayin|ubayyin|ubayinu|ubayyinu	3	verb	show, make clear (present: I)	seed	
+نبين	نُبَيِّنُ	nubayin|nubayyin|nubayinu|nubayyinu	3	verb	show, make clear (present: we)	seed	
+وضح	وَضَّحَ	wadah|waddah|wazah|wadaha	4	verb	clarify (past: he)	seed	
+يوضح	يُوَضِّحُ	yuwadih|yuwaddih|yuwazih|yuwadihu|yudih	4	verb	clarify (present: he)	seed	also يُوضِحُ: make clear (present: he)
+وضحت	وَضَّحَتْ	wadahat|waddahat|wazahat|wadaht|waddaht	3	verb	clarify (past: she)	seed	also وَضَّحْتُ: clarify (past: I, you)
+توضح	تُوَضِّحُ	tuwadih|tuwaddih|tuwazih|tuwadihu|tudih	3	verb	clarify (present: she, you)	seed	also تُوضِحُ: make clear (present: she, you)
+أوضح	أُوَضِّحُ	uwadih|uwaddih|uwazih|uwadihu|awdah	3	verb	clarify (present: I)	seed	also أَوْضَحَ: make clear (past: he); also أُوضِحُ: make clear (present: I)
+نوضح	نُوَضِّحُ	nuwadih|nuwaddih|nuwazih|nuwadihu|nudih	3	verb	clarify (present: we)	seed	also نُوضِحُ: make clear (present: we)
+طبق	طَبَّقَ	tabaq|tabbaq|tabaqa|tabbaqa	4	verb	apply (past: he)	seed	
+يطبق	يُطَبِّقُ	yutabiq|yutabbiq|yutabiqu|yutabbiqu	4	verb	apply (present: he)	seed	
+طبقت	طَبَّقَتْ	tabaqat|tabbaqat|tabaqt|tabbaqt|tabaqtu	3	verb	apply (past: she)	seed	also طَبَّقْتُ: apply (past: I, you)
+تطبق	تُطَبِّقُ	tutabiq|tutabbiq|tutabiqu|tutabbiqu	3	verb	apply (present: she, you)	seed	
+أطبق	أُطَبِّقُ	utabiq|utabbiq|utabiqu|utabbiqu	3	verb	apply (present: I)	seed	
+نطبق	نُطَبِّقُ	nutabiq|nutabbiq|nutabiqu|nutabbiqu	3	verb	apply (present: we)	seed	
+حدد	حَدَّدَ	hadad|haddad|hadada|haddada	4	verb	define, set (past: he)	seed	
+يحدد	يُحَدِّدُ	yuhadid|yuhaddid|yuhadidu|yuhaddidu	4	verb	define, set (present: he)	seed	
+حددت	حَدَّدَتْ	hadadat|haddadat|hadadt|haddadt|hadadtu	3	verb	define, set (past: she)	seed	also حَدَّدْتُ: define, set (past: I, you)
+تحدد	تُحَدِّدُ	tuhadid|tuhaddid|tuhadidu|tuhaddidu	3	verb	define, set (present: she, you)	seed	
+أحدد	أُحَدِّدُ	uhadid|uhaddid|uhadidu|uhaddidu	3	verb	define, set (present: I)	seed	
+نحدد	نُحَدِّدُ	nuhadid|nuhaddid|nuhadidu|nuhaddidu	3	verb	define, set (present: we)	seed	
+يؤثر	يُؤَثِّرُ	yuathir|yuaththir|yuasir|yuathiru	4	verb	affect (present: he)	seed	
+أثرت	أَثَّرَتْ	atharat|aththarat|asarat|athart|aththart	3	verb	affect (past: she)	seed	also أَثَّرْتُ: affect (past: I, you)
+تؤثر	تُؤَثِّرُ	tuathir|tuaththir|tuasir|tuathiru	3	verb	affect (present: she, you)	seed	
+أؤثر	أُؤَثِّرُ	uathir|uaththir|uasir|uathiru	3	verb	affect (present: I)	seed	
+نؤثر	نُؤَثِّرُ	nuathir|nuaththir|nuasir|nuathiru	3	verb	affect (present: we)	seed	
+أكد	أَكَّدَ	akad|akkad|akada|akkada	4	verb	confirm, stress (past: he)	seed	
+يؤكد	يُؤَكِّدُ	yuakid|yuakkid|yuakidu|yuakkidu	4	verb	confirm, stress (present: he)	seed	
+أكدت	أَكَّدَتْ	akadat|akkadat|akadt|akkadt|akadtu	3	verb	confirm, stress (past: she)	seed	also أَكَّدْتُ: confirm, stress (past: I, you)
+تؤكد	تُؤَكِّدُ	tuakid|tuakkid|tuakidu|tuakkidu	3	verb	confirm, stress (present: she, you)	seed	
+أؤكد	أُؤَكِّدُ	uakid|uakkid|uakidu|uakkidu	3	verb	confirm, stress (present: I)	seed	
+نؤكد	نُؤَكِّدُ	nuakid|nuakkid|nuakidu|nuakkidu	3	verb	confirm, stress (present: we)	seed	
+فسر	فَسَّرَ	fasar|fassar|fasara|fassara	4	verb	interpret (past: he)	seed	
+يفسر	يُفَسِّرُ	yufasir|yufassir|yufasiru|yufassiru	4	verb	interpret (present: he)	seed	
+فسرت	فَسَّرَتْ	fasarat|fassarat|fasart|fassart|fasartu	3	verb	interpret (past: she)	seed	also فَسَّرْتُ: interpret (past: I, you)
+تفسر	تُفَسِّرُ	tufasir|tufassir|tufasiru|tufassiru	3	verb	interpret (present: she, you)	seed	
+أفسر	أُفَسِّرُ	ufasir|ufassir|ufasiru|ufassiru	3	verb	interpret (present: I)	seed	
+نفسر	نُفَسِّرُ	nufasir|nufassir|nufasiru|nufassiru	3	verb	interpret (present: we)	seed	
+طور	طَوَّرَ	tawar|tawwar|tawara|tawwara	4	verb	develop (past: he)	seed	
+يطور	يُطَوِّرُ	yutawir|yutawwir|yutawiru|yutawwiru	4	verb	develop (present: he)	seed	
+طورت	طَوَّرَتْ	tawarat|tawwarat|tawart|tawwart|tawartu	3	verb	develop (past: she)	seed	also طَوَّرْتُ: develop (past: I, you)
+أطور	أُطَوِّرُ	utawir|utawwir|utawiru|utawwiru	3	verb	develop (present: I)	seed	
+نطور	نُطَوِّرُ	nutawir|nutawwir|nutawiru|nutawwiru	3	verb	develop (present: we)	seed	
+صمم	صَمَّمَ	samam|sammam|samama|sammama	3	verb	design (past: he)	seed	
+يصمم	يُصَمِّمُ	yusamim|yusammim|yusamimu|yusammimu	3	verb	design (present: he)	seed	
+صممت	صَمَّمَتْ	samamat|sammamat|samamt|sammamt|samamtu	2	verb	design (past: she)	seed	also صَمَّمْتُ: design (past: I, you)
+تصمم	تُصَمِّمُ	tusamim|tusammim|tusamimu|tusammimu	2	verb	design (present: she, you)	seed	
+أصمم	أُصَمِّمُ	usamim|usammim|usamimu|usammimu	2	verb	design (present: I)	seed	
+نصمم	نُصَمِّمُ	nusamim|nusammim|nusamimu|nusammimu	2	verb	design (present: we)	seed	
+يقيم	يُقَيِّمُ	yuqayim|yuqayyim|yuqayimu|yuqayyimu	3	verb	evaluate (present: he)	seed	
+قيمت	قَيَّمَتْ	qayamat|qayyamat|qayamt|qayyamt|qayamtu	2	verb	evaluate (past: she)	seed	also قَيَّمْتُ: evaluate (past: I, you)
+تقيم	تُقَيِّمُ	tuqayim|tuqayyim|tuqayimu|tuqayyimu	2	verb	evaluate (present: she, you)	seed	
+أقيم	أُقَيِّمُ	uqayim|uqayyim|uqayimu|uqayyimu	2	verb	evaluate (present: I)	seed	
+نقيم	نُقَيِّمُ	nuqayim|nuqayyim|nuqayimu|nuqayyimu	2	verb	evaluate (present: we)	seed	
+يغير	يُغَيِّرُ	yughayir|yughayyir|yughayiru|yughayyiru	4	verb	change (present: he)	seed	
+غيرت	غَيَّرَتْ	ghayarat|ghayyarat|ghayart|ghayyart|ghayartu	3	verb	change (past: she)	seed	also غَيَّرْتُ: change (past: I, you)
+أغير	أُغَيِّرُ	ughayir|ughayyir|ughayiru|ughayyiru	3	verb	change (present: I)	seed	
+نغير	نُغَيِّرُ	nughayir|nughayyir|nughayiru|nughayyiru	3	verb	change (present: we)	seed	
+سجل	سَجَّلَ	sajal|sajjal|sajala|sajjala	4	verb	record, register (past: he)	seed	
+يسجل	يُسَجِّلُ	yusajil|yusajjil|yusajilu|yusajjilu	4	verb	record, register (present: he)	seed	
+سجلت	سَجَّلَتْ	sajalat|sajjalat|sajalt|sajjalt|sajaltu	3	verb	record, register (past: she)	seed	also سَجَّلْتُ: record, register (past: I, you)
+تسجل	تُسَجِّلُ	tusajil|tusajjil|tusajilu|tusajjilu	3	verb	record, register (present: she, you)	seed	
+أسجل	أُسَجِّلُ	usajil|usajjil|usajilu|usajjilu	3	verb	record, register (present: I)	seed	
+نسجل	نُسَجِّلُ	nusajil|nusajjil|nusajilu|nusajjilu	3	verb	record, register (present: we)	seed	
+ينظم	يُنَظِّمُ	yunazim|yunazzim|yunazimu|yunazzimu	4	verb	organize (present: he)	seed	
+نظمت	نَظَّمَتْ	nazamat|nazzamat|nazamt|nazzamt|nazamtu	3	verb	organize (past: she)	seed	also نَظَّمْتُ: organize (past: I, you)
+تنظم	تُنَظِّمُ	tunazim|tunazzim|tunazimu|tunazzimu	3	verb	organize (present: she, you)	seed	
+أنظم	أُنَظِّمُ	unazim|unazzim|unazimu|unazzimu	3	verb	organize (present: I)	seed	
+ننظم	نُنَظِّمُ	nunazim|nunazzim|nunazimu|nunazzimu	3	verb	organize (present: we)	seed	
+يحسن	يُحَسِّنُ	yuhasin|yuhassin|yuhasinu|yuhassinu	3	verb	improve (present: he)	seed	
+حسنت	حَسَّنَتْ	hasanat|hassanat|hasant|hassant|hasantu	2	verb	improve (past: she)	seed	also حَسَّنْتُ: improve (past: I, you)
+تحسن	تُحَسِّنُ	tuhasin|tuhassin|tuhasinu|tuhassinu	2	verb	improve (present: she, you)	seed	
+نحسن	نُحَسِّنُ	nuhasin|nuhassin|nuhasinu|nuhassinu	2	verb	improve (present: we)	seed	
+يمثل	يُمَثِّلُ	yumathil|yumaththil|yumasil|yumathilu	4	verb	represent (present: he)	seed	
+مثلت	مَثَّلَتْ	mathalat|maththalat|masalat|mathalt|maththalt	3	verb	represent (past: she)	seed	also مَثَّلْتُ: represent (past: I, you)
+تمثل	تُمَثِّلُ	tumathil|tumaththil|tumasil|tumathilu|tamathal	3	verb	represent (present: she, you)	seed	also تَمَثَّلَ: consist in, be represented (past: he)
+أمثل	أُمَثِّلُ	umathil|umaththil|umasil|umathilu	3	verb	represent (present: I)	seed	
+نمثل	نُمَثِّلُ	numathil|numaththil|numasil|numathilu	3	verb	represent (present: we)	seed	
+وفر	وَفَّرَ	wafar|waffar|wafara|waffara	4	verb	provide, save (past: he)	seed	
+يوفر	يُوَفِّرُ	yuwafir|yuwaffir|yuwafiru|yuwaffiru	4	verb	provide, save (present: he)	seed	
+وفرت	وَفَّرَتْ	wafarat|waffarat|wafart|waffart|wafartu	3	verb	provide, save (past: she)	seed	also وَفَّرْتُ: provide, save (past: I, you)
+توفر	تُوَفِّرُ	tuwafir|tuwaffir|tuwafiru|tuwaffiru	3	verb	provide, save (present: she, you)	seed	
+أوفر	أُوَفِّرُ	uwafir|uwaffir|uwafiru|uwaffiru	3	verb	provide, save (present: I)	seed	
+نوفر	نُوَفِّرُ	nuwafir|nuwaffir|nuwafiru|nuwaffiru	3	verb	provide, save (present: we)	seed	
+ركز	رَكَّزَ	rakaz|rakkaz|rakaza|rakkaza	4	verb	focus (past: he)	seed	
+يركز	يُرَكِّزُ	yurakiz|yurakkiz|yurakizu|yurakkizu	4	verb	focus (present: he)	seed	
+ركزت	رَكَّزَتْ	rakazat|rakkazat|rakazt|rakkazt|rakaztu	3	verb	focus (past: she)	seed	also رَكَّزْتُ: focus (past: I, you)
+تركز	تُرَكِّزُ	turakiz|turakkiz|turakizu|turakkizu	3	verb	focus (present: she, you)	seed	
+أركز	أُرَكِّزُ	urakiz|urakkiz|urakizu|urakkizu	3	verb	focus (present: I)	seed	
+نركز	نُرَكِّزُ	nurakiz|nurakkiz|nurakizu|nurakkizu	3	verb	focus (present: we)	seed	
+فكر	فَكَّرَ	fakar|fakkar|fakara|fakkara	4	verb	think (past: he)	seed	
+يفكر	يُفَكِّرُ	yufakir|yufakkir|yufakiru|yufakkiru	4	verb	think (present: he)	seed	
+فكرت	فَكَّرَتْ	fakarat|fakkarat|fakart|fakkart|fakartu	3	verb	think (past: she)	seed	also فَكَّرْتُ: think (past: I, you)
+تفكر	تُفَكِّرُ	tufakir|tufakkir|tufakiru|tufakkiru	3	verb	think (present: she, you)	seed	
+أفكر	أُفَكِّرُ	ufakir|ufakkir|ufakiru|ufakkiru	3	verb	think (present: I)	seed	
+نفكر	نُفَكِّرُ	nufakir|nufakkir|nufakiru|nufakkiru	3	verb	think (present: we)	seed	
+حقق	حَقَّقَ	haqaq|haqqaq|haqaqa|haqqaqa	4	verb	achieve (past: he)	seed	
+يحقق	يُحَقِّقُ	yuhaqiq|yuhaqqiq|yuhaqiqu|yuhaqqiqu	4	verb	achieve (present: he)	seed	
+حققت	حَقَّقَتْ	haqaqat|haqqaqat|haqaqt|haqqaqt|haqaqtu	3	verb	achieve (past: she)	seed	also حَقَّقْتُ: achieve (past: I, you)
+تحقق	تَحَقَّقَ	tahaqaq|tahaqqaq|tahaqaqa|tahaqqaqa|tuhaqiq	4	verb	come true, verify (past: he)	seed	also تُحَقِّقُ: achieve (present: she, you)
+أحقق	أُحَقِّقُ	uhaqiq|uhaqqiq|uhaqiqu|uhaqqiqu	3	verb	achieve (present: I)	seed	
+نحقق	نُحَقِّقُ	nuhaqiq|nuhaqqiq|nuhaqiqu|nuhaqqiqu	3	verb	achieve (present: we)	seed	
+ساعد	سَاعَدَ	saad|saada	4	verb	help (past: he)	seed	
+يساعد	يُسَاعِدُ	yusaid|yusaaid|yusaidu|yusaaidu	4	verb	help (present: he)	seed	
+ساعدت	سَاعَدَتْ	saadat|saadt|saadtu	3	verb	help (past: she)	seed	also سَاعَدْتُ: help (past: I, you)
+تساعد	تُسَاعِدُ	tusaid|tusaaid|tusaidu|tusaaidu	3	verb	help (present: she, you)	seed	
+أساعد	أُسَاعِدُ	usaid|usaaid|usaidu|usaaidu	3	verb	help (present: I)	seed	
+نساعد	نُسَاعِدُ	nusaid|nusaaid|nusaidu|nusaaidu	3	verb	help (present: we)	seed	
+لاحظ	لَاحَظَ	lahaz|laahaz|lahaza|laahaza	4	verb	notice (past: he)	seed	
+يلاحظ	يُلَاحِظُ	yulahiz|yulaahiz|yulahizu|yulaahizu	4	verb	notice (present: he)	seed	
+لاحظت	لَاحَظَتْ	lahazat|laahazat|lahazt|laahazt|lahaztu	3	verb	notice (past: she)	seed	also لَاحَظْتُ: notice (past: I, you)
+تلاحظ	تُلَاحِظُ	tulahiz|tulaahiz|tulahizu|tulaahizu	3	verb	notice (present: she, you)	seed	
+ألاحظ	أُلَاحِظُ	ulahiz|ulaahiz|ulahizu|ulaahizu	3	verb	notice (present: I)	seed	
+نلاحظ	نُلَاحِظُ	nulahiz|nulaahiz|nulahizu|nulaahizu	3	verb	notice (present: we)	seed	
+ناقش	نَاقَشَ	naqash|naaqash|naqasha|naaqasha	4	verb	discuss (past: he)	seed	
+يناقش	يُنَاقِشُ	yunaqish|yunaaqish|yunaqishu|yunaaqishu	4	verb	discuss (present: he)	seed	
+ناقشت	نَاقَشَتْ	naqashat|naaqashat|naqasht|naaqasht|naqashtu	3	verb	discuss (past: she)	seed	also نَاقَشْتُ: discuss (past: I, you)
+تناقش	تُنَاقِشُ	tunaqish|tunaaqish|tunaqishu|tunaaqishu	3	verb	discuss (present: she, you)	seed	
+أناقش	أُنَاقِشُ	unaqish|unaaqish|unaqishu|unaaqishu	3	verb	discuss (present: I)	seed	
+نناقش	نُنَاقِشُ	nunaqish|nunaaqish|nunaqishu|nunaaqishu	3	verb	discuss (present: we)	seed	
+حاول	حَاوَلَ	hawal|haawal|hawala|haawala	4	verb	try (past: he)	seed	
+يحاول	يُحَاوِلُ	yuhawil|yuhaawil|yuhawilu|yuhaawilu	4	verb	try (present: he)	seed	
+حاولت	حَاوَلَتْ	hawalat|haawalat|hawalt|haawalt|hawaltu	3	verb	try (past: she)	seed	also حَاوَلْتُ: try (past: I, you)
+تحاول	تُحَاوِلُ	tuhawil|tuhaawil|tuhawilu|tuhaawilu	3	verb	try (present: she, you)	seed	
+أحاول	أُحَاوِلُ	uhawil|uhaawil|uhawilu|uhaawilu	3	verb	try (present: I)	seed	
+نحاول	نُحَاوِلُ	nuhawil|nuhaawil|nuhawilu|nuhaawilu	3	verb	try (present: we)	seed	
+شارك	شَارَكَ	sharak|shaarak|sharaka|shaaraka	4	verb	take part (past: he)	seed	
+يشارك	يُشَارِكُ	yusharik|yushaarik|yushariku|yushaariku	4	verb	take part (present: he)	seed	
+شاركت	شَارَكَتْ	sharakat|shaarakat|sharakt|shaarakt|sharaktu	3	verb	take part (past: she)	seed	also شَارَكْتُ: take part (past: I, you)
+تشارك	تُشَارِكُ	tusharik|tushaarik|tushariku|tushaariku	3	verb	take part (present: she, you)	seed	
+أشارك	أُشَارِكُ	usharik|ushaarik|ushariku|ushaariku	3	verb	take part (present: I)	seed	
+نشارك	نُشَارِكُ	nusharik|nushaarik|nushariku|nushaariku	3	verb	take part (present: we)	seed	
+وافق	وَافَقَ	wafaq|waafaq|wafaqa|waafaqa	4	verb	agree (past: he)	seed	
+يوافق	يُوَافِقُ	yuwafiq|yuwaafiq|yuwafiqu|yuwaafiqu	4	verb	agree (present: he)	seed	
+وافقت	وَافَقَتْ	wafaqat|waafaqat|wafaqt|waafaqt|wafaqtu	3	verb	agree (past: she)	seed	also وَافَقْتُ: agree (past: I, you)
+توافق	تُوَافِقُ	tuwafiq|tuwaafiq|tuwafiqu|tuwaafiqu	3	verb	agree (present: she, you)	seed	
+أوافق	أُوَافِقُ	uwafiq|uwaafiq|uwafiqu|uwaafiqu	3	verb	agree (present: I)	seed	
+نوافق	نُوَافِقُ	nuwafiq|nuwaafiq|nuwafiqu|nuwaafiqu	3	verb	agree (present: we)	seed	
+يتابع	يُتَابِعُ	yutabi|yutaabi|yutabiu|yutaabiu	4	verb	follow, continue (present: he)	seed	
+تابعت	تَابَعَتْ	tabaat|taabaat|tabat|taabat|tabatu	3	verb	follow, continue (past: she)	seed	also تَابَعْتُ: follow, continue (past: I, you)
+تتابع	تُتَابِعُ	tutabi|tutaabi|tutabiu|tutaabiu	3	verb	follow, continue (present: she, you)	seed	
+أتابع	أُتَابِعُ	utabi|utaabi|utabiu|utaabiu	3	verb	follow, continue (present: I)	seed	
+نتابع	نُتَابِعُ	nutabi|nutaabi|nutabiu|nutaabiu	3	verb	follow, continue (present: we)	seed	
+واجه	وَاجَهَ	wajah|waajah|wajaha|waajaha	4	verb	face (past: he)	seed	
+يواجه	يُوَاجِهُ	yuwajih|yuwaajih|yuwajihu|yuwaajihu	4	verb	face (present: he)	seed	
+واجهت	وَاجَهَتْ	wajahat|waajahat|wajaht|waajaht|wajahtu	3	verb	face (past: she)	seed	also وَاجَهْتُ: face (past: I, you)
+تواجه	تُوَاجِهُ	tuwajih|tuwaajih|tuwajihu|tuwaajihu	3	verb	face (present: she, you)	seed	
+أواجه	أُوَاجِهُ	uwajih|uwaajih|uwajihu|uwaajihu	3	verb	face (present: I)	seed	
+نواجه	نُوَاجِهُ	nuwajih|nuwaajih|nuwajihu|nuwaajihu	3	verb	face (present: we)	seed	
+عالج	عَالَجَ	alaj|aalaj|alaja|aalaja	4	verb	treat, deal with (past: he)	seed	
+يعالج	يُعَالِجُ	yualij|yuaalij|yualiju|yuaaliju	4	verb	treat, deal with (present: he)	seed	
+عالجت	عَالَجَتْ	alajat|aalajat|alajt|aalajt|alajtu	3	verb	treat, deal with (past: she)	seed	also عَالَجْتُ: treat, deal with (past: I, you)
+تعالج	تُعَالِجُ	tualij|tuaalij|tualiju|tuaaliju	3	verb	treat, deal with (present: she, you)	seed	
+أعالج	أُعَالِجُ	ualij|uaalij|ualiju|uaaliju	3	verb	treat, deal with (present: I)	seed	
+نعالج	نُعَالِجُ	nualij|nuaalij|nualiju|nuaaliju	3	verb	treat, deal with (present: we)	seed	
+راجع	رَاجَعَ	raja|raaja|rajaa|raajaa|raji	3	verb	review (past: he)	seed	also رَاجِع: returning, referring
+يراجع	يُرَاجِعُ	yuraji|yuraaji|yurajiu|yuraajiu	3	verb	review (present: he)	seed	
+راجعت	رَاجَعَتْ	rajaat|raajaat|rajat|raajat|rajatu	2	verb	review (past: she)	seed	also رَاجَعْتُ: review (past: I, you)
+تراجع	تُرَاجِعُ	turaji|turaaji|turajiu|turaajiu	2	verb	review (present: she, you)	seed	
+أراجع	أُرَاجِعُ	uraji|uraaji|urajiu|uraajiu	2	verb	review (present: I)	seed	
+نراجع	نُرَاجِعُ	nuraji|nuraaji|nurajiu|nuraajiu	2	verb	review (present: we)	seed	
+أرسل	أَرْسَلَ	arsal|arsala|ursil|ursilu	3	verb	send (past: he)	seed	also أُرْسِلُ: send (present: I)
+يرسل	يُرْسِلُ	yursil|yursilu	3	verb	send (present: he)	seed	
+أرسلت	أَرْسَلَتْ	arsalat|arsalt|arsaltu	2	verb	send (past: she)	seed	also أَرْسَلْتُ: send (past: I, you)
+ترسل	تُرْسِلُ	tursil|tursilu	2	verb	send (present: she, you)	seed	
+نرسل	نُرْسِلُ	nursil|nursilu	2	verb	send (present: we)	seed	
+أكمل	أَكْمَلَ	akmal|akmala|ukmil|ukmilu	3	verb	complete (past: he)	seed	also أُكْمِلُ: complete (present: I)
+يكمل	يُكْمِلُ	yukmil|yukmilu	3	verb	complete (present: he)	seed	
+أكملت	أَكْمَلَتْ	akmalat|akmalt|akmaltu	2	verb	complete (past: she)	seed	also أَكْمَلْتُ: complete (past: I, you)
+تكمل	تُكْمِلُ	tukmil|tukmilu	2	verb	complete (present: she, you)	seed	
+نكمل	نُكْمِلُ	nukmil|nukmilu	2	verb	complete (present: we)	seed	
+أثبت	أَثْبَتَ	athbat|asbat|athbata|asbata|uthbit	4	verb	prove (past: he)	seed	also أُثْبِتُ: prove (present: I)
+يثبت	يُثْبِتُ	yuthbit|yusbit|yuthbitu|yusbitu	4	verb	prove (present: he)	seed	
+أثبتت	أَثْبَتَتْ	athbatat|asbatat	3	verb	prove (past: she)	seed	
+تثبت	تُثْبِتُ	tuthbit|tusbit|tuthbitu|tusbitu	3	verb	prove (present: she, you)	seed	
+نثبت	نُثْبِتُ	nuthbit|nusbit|nuthbitu|nusbitu	3	verb	prove (present: we)	seed	
+أدرك	أَدْرَكَ	adrak|adraka|udrik|udriku	3	verb	realize (past: he)	seed	also أُدْرِكُ: realize (present: I)
+يدرك	يُدْرِكُ	yudrik|yudriku	3	verb	realize (present: he)	seed	
+أدركت	أَدْرَكَتْ	adrakat|adrakt|adraktu	2	verb	realize (past: she)	seed	also أَدْرَكْتُ: realize (past: I, you)
+تدرك	تُدْرِكُ	tudrik|tudriku	2	verb	realize (present: she, you)	seed	
+ندرك	نُدْرِكُ	nudrik|nudriku	2	verb	realize (present: we)	seed	
+أنتج	أَنْتَجَ	antaj|antaja|untij|untiju	4	verb	produce (past: he)	seed	also أُنْتِجُ: produce (present: I)
+ينتج	يُنْتِجُ	yuntij|yuntiju	4	verb	produce (present: he)	seed	
+أنتجت	أَنْتَجَتْ	antajat|antajt|antajtu	3	verb	produce (past: she)	seed	also أَنْتَجْتُ: produce (past: I, you)
+تنتج	تُنْتِجُ	tuntij|tuntiju	3	verb	produce (present: she, you)	seed	
+ننتج	نُنْتِجُ	nuntij|nuntiju	3	verb	produce (present: we)	seed	
+أسهم	أَسْهَمَ	asham|ashama|ushim|ushimu	4	verb	contribute (past: he)	seed	also أُسْهِمُ: contribute (present: I)
+يسهم	يُسْهِمُ	yushim|yushimu	4	verb	contribute (present: he)	seed	
+أسهمت	أَسْهَمَتْ	ashamat|ashamt|ashamtu	3	verb	contribute (past: she)	seed	also أَسْهَمْتُ: contribute (past: I, you)
+تسهم	تُسْهِمُ	tushim|tushimu	3	verb	contribute (present: she, you)	seed	
+نسهم	نُسْهِمُ	nushim|nushimu	3	verb	contribute (present: we)	seed	
+أصبح	أَصْبَحَ	asbah|asbaha|usbih|usbihu	5	verb	become (past: he)	seed	also أُصْبِحُ: become (present: I)
+يصبح	يُصْبِحُ	yusbih|yusbihu	5	verb	become (present: he)	seed	
+أصبحت	أَصْبَحَتْ	asbahat|asbaht|asbahtu	4	verb	become (past: she)	seed	also أَصْبَحْتُ: become (past: I, you)
+تصبح	تُصْبِحُ	tusbih|tusbihu	4	verb	become (present: she, you)	seed	
+نصبح	نُصْبِحُ	nusbih|nusbihu	4	verb	become (present: we)	seed	
+أظهرت	أَظْهَرَتْ	azharat|azhart|azhartu	3	verb	show (past: she)	seed	also أَظْهَرْتُ: show (past: I, you)
+تكلم	تَكَلَّمَ	takalam|takallam|takalama|takallama	3	verb	speak (past: he)	seed	
+يتكلم	يَتَكَلَّمُ	yatakalam|yatakallam|yatakalamu|yatakallamu	3	verb	speak (present: he)	seed	
+تكلمت	تَكَلَّمَتْ	takalamat|takallamat|takalamt|takallamt|takalamtu	2	verb	speak (past: she)	seed	also تَكَلَّمْتُ: speak (past: I, you)
+تتكلم	تَتَكَلَّمُ	tatakalam|tatakallam|tatakalamu|tatakallamu	2	verb	speak (present: she, you)	seed	
+أتكلم	أَتَكَلَّمُ	atakalam|atakallam|atakalamu|atakallamu	2	verb	speak (present: I)	seed	
+نتكلم	نَتَكَلَّمُ	natakalam|natakallam|natakalamu|natakallamu	2	verb	speak (present: we)	seed	
+يتعلم	يَتَعَلَّمُ	yataalam|yataallam|yataalamu|yataallamu	4	verb	learn (present: he)	seed	
+تعلمت	تَعَلَّمَتْ	taalamat|taallamat|taalamt|taallamt|taalamtu	3	verb	learn (past: she)	seed	also تَعَلَّمْتُ: learn (past: I, you)
+تتعلم	تَتَعَلَّمُ	tataalam|tataallam|tataalamu|tataallamu	3	verb	learn (present: she, you)	seed	
+أتعلم	أَتَعَلَّمُ	ataalam|ataallam|ataalamu|ataallamu	3	verb	learn (present: I)	seed	
+نتعلم	نَتَعَلَّمُ	nataalam|nataallam|nataalamu|nataallamu	3	verb	learn (present: we)	seed	
+يتغير	يَتَغَيَّرُ	yataghayar|yataghayyar|yataghayaru|yataghayyaru	4	verb	change (oneself) (present: he)	seed	
+تغيرت	تَغَيَّرَتْ	taghayarat|taghayyarat|taghayart|taghayyart|taghayartu	3	verb	change (oneself) (past: she)	seed	also تَغَيَّرْتُ: change (oneself) (past: I, you)
+تتغير	تَتَغَيَّرُ	tataghayar|tataghayyar|tataghayaru|tataghayyaru	3	verb	change (oneself) (present: she, you)	seed	
+أتغير	أَتَغَيَّرُ	ataghayar|ataghayyar|ataghayaru|ataghayyaru	3	verb	change (oneself) (present: I)	seed	
+نتغير	نَتَغَيَّرُ	nataghayar|nataghayyar|nataghayaru|nataghayyaru	3	verb	change (oneself) (present: we)	seed	
+يتطور	يَتَطَوَّرُ	yatatawar|yatatawwar|yatatawaru|yatatawwaru	4	verb	develop (oneself) (present: he)	seed	
+تطورت	تَطَوَّرَتْ	tatawarat|tatawwarat|tatawart|tatawwart|tatawartu	3	verb	develop (oneself) (past: she)	seed	also تَطَوَّرْتُ: develop (oneself) (past: I, you)
+تتطور	تَتَطَوَّرُ	tatatawar|tatatawwar|tatatawaru|tatatawwaru	3	verb	develop (oneself) (present: she, you)	seed	
+أتطور	أَتَطَوَّرُ	atatawar|atatawwar|atatawaru|atatawwaru	3	verb	develop (oneself) (present: I)	seed	
+نتطور	نَتَطَوَّرُ	natatawar|natatawwar|natatawaru|natatawwaru	3	verb	develop (oneself) (present: we)	seed	
+توصل	تَوَصَّلَ	tawasal|tawassal|tawasala|tawassala	4	verb	reach (a finding) (past: he)	seed	
+يتوصل	يَتَوَصَّلُ	yatawasal|yatawassal|yatawasalu|yatawassalu	4	verb	reach (a finding) (present: he)	seed	
+توصلت	تَوَصَّلَتْ	tawasalat|tawassalat|tawasalt|tawassalt|tawasaltu	3	verb	reach (a finding) (past: she)	seed	also تَوَصَّلْتُ: reach (a finding) (past: I, you)
+تتوصل	تَتَوَصَّلُ	tatawasal|tatawassal|tatawasalu|tatawassalu	3	verb	reach (a finding) (present: she, you)	seed	
+أتوصل	أَتَوَصَّلُ	atawasal|atawassal|atawasalu|atawassalu	3	verb	reach (a finding) (present: I)	seed	
+نتوصل	نَتَوَصَّلُ	natawasal|natawassal|natawasalu|natawassalu	3	verb	reach (a finding) (present: we)	seed	
+يتحدث	يَتَحَدَّثُ	yatahadath|yatahaddath|yatahadas|yatahadathu	3	verb	talk (present: he)	seed	
+تحدثت	تَحَدَّثَتْ	tahadathat|tahaddathat|tahadasat|tahadatht|tahaddatht	2	verb	talk (past: she)	seed	also تَحَدَّثْتُ: talk (past: I, you)
+تتحدث	تَتَحَدَّثُ	tatahadath|tatahaddath|tatahadas|tatahadathu	2	verb	talk (present: she, you)	seed	
+أتحدث	أَتَحَدَّثُ	atahadath|atahaddath|atahadas|atahadathu	2	verb	talk (present: I)	seed	
+نتحدث	نَتَحَدَّثُ	natahadath|natahaddath|natahadas|natahadathu	2	verb	talk (present: we)	seed	
+يتوقع	يَتَوَقَّعُ	yatawaqa|yatawaqqa|yatawaqau|yatawaqqau	4	verb	expect (present: he)	seed	
+توقعت	تَوَقَّعَتْ	tawaqaat|tawaqqaat|tawaqat|tawaqqat|tawaqatu	3	verb	expect (past: she)	seed	also تَوَقَّعْتُ: expect (past: I, you)
+تتوقع	تَتَوَقَّعُ	tatawaqa|tatawaqqa|tatawaqau|tatawaqqau	3	verb	expect (present: she, you)	seed	
+أتوقع	أَتَوَقَّعُ	atawaqa|atawaqqa|atawaqau|atawaqqau	3	verb	expect (present: I)	seed	
+نتوقع	نَتَوَقَّعُ	natawaqa|natawaqqa|natawaqau|natawaqqau	3	verb	expect (present: we)	seed	
+يتعرض	يَتَعَرَّضُ	yataarad|yataarrad|yataaraz|yataaradu	3	verb	be exposed to (present: he)	seed	
+تعرضت	تَعَرَّضَتْ	taaradat|taarradat|taarazat|taaradt|taarradt	2	verb	be exposed to (past: she)	seed	also تَعَرَّضْتُ: be exposed to (past: I, you)
+تتعرض	تَتَعَرَّضُ	tataarad|tataarrad|tataaraz|tataaradu	2	verb	be exposed to (present: she, you)	seed	
+أتعرض	أَتَعَرَّضُ	ataarad|ataarrad|ataaraz|ataaradu	2	verb	be exposed to (present: I)	seed	
+نتعرض	نَتَعَرَّضُ	nataarad|nataarrad|nataaraz|nataaradu	2	verb	be exposed to (present: we)	seed	
+تأثر	تَأَثَّرَ	taathar|taaththar|taasar|taathara	3	verb	be affected (past: he)	seed	
+يتأثر	يَتَأَثَّرُ	yataathar|yataaththar|yataasar|yataatharu	3	verb	be affected (present: he)	seed	
+تأثرت	تَأَثَّرَتْ	taatharat|taaththarat|taasarat|taathart|taaththart	2	verb	be affected (past: she)	seed	also تَأَثَّرْتُ: be affected (past: I, you)
+تتأثر	تَتَأَثَّرُ	tataathar|tataaththar|tataasar|tataatharu	2	verb	be affected (present: she, you)	seed	
+أتأثر	أَتَأَثَّرُ	ataathar|ataaththar|ataasar|ataatharu	2	verb	be affected (present: I)	seed	
+نتأثر	نَتَأَثَّرُ	nataathar|nataaththar|nataasar|nataatharu	2	verb	be affected (present: we)	seed	
+يتحقق	يَتَحَقَّقُ	yatahaqaq|yatahaqqaq|yatahaqaqu|yatahaqqaqu	4	verb	come true, verify (present: he)	seed	
+تحققت	تَحَقَّقَتْ	tahaqaqat|tahaqqaqat|tahaqaqt|tahaqqaqt|tahaqaqtu	3	verb	come true, verify (past: she)	seed	also تَحَقَّقْتُ: come true, verify (past: I, you)
+تتحقق	تَتَحَقَّقُ	tatahaqaq|tatahaqqaq|tatahaqaqu|tatahaqqaqu	3	verb	come true, verify (present: she, you)	seed	
+أتحقق	أَتَحَقَّقُ	atahaqaq|atahaqqaq|atahaqaqu|atahaqqaqu	3	verb	come true, verify (present: I)	seed	
+نتحقق	نَتَحَقَّقُ	natahaqaq|natahaqqaq|natahaqaqu|natahaqqaqu	3	verb	come true, verify (present: we)	seed	
+تميز	تَمَيَّزَ	tamayaz|tamayyaz|tamayaza|tamayyaza	3	verb	stand out (past: he)	seed	
+يتميز	يَتَمَيَّزُ	yatamayaz|yatamayyaz|yatamayazu|yatamayyazu	3	verb	stand out (present: he)	seed	
+تميزت	تَمَيَّزَتْ	tamayazat|tamayyazat|tamayazt|tamayyazt|tamayaztu	2	verb	stand out (past: she)	seed	also تَمَيَّزْتُ: stand out (past: I, you)
+تتميز	تَتَمَيَّزُ	tatamayaz|tatamayyaz|tatamayazu|tatamayyazu	2	verb	stand out (present: she, you)	seed	
+أتميز	أَتَمَيَّزُ	atamayaz|atamayyaz|atamayazu|atamayyazu	2	verb	stand out (present: I)	seed	
+نتميز	نَتَمَيَّزُ	natamayaz|natamayyaz|natamayazu|natamayyazu	2	verb	stand out (present: we)	seed	
+تناول	تَنَاوَلَ	tanawal|tanaawal|tanawala|tanaawala	4	verb	deal with, address (past: he)	seed	
+يتناول	يَتَنَاوَلُ	yatanawal|yatanaawal|yatanawalu|yatanaawalu	4	verb	deal with, address (present: he)	seed	
+تناولت	تَنَاوَلَتْ	tanawalat|tanaawalat|tanawalt|tanaawalt|tanawaltu	3	verb	deal with, address (past: she)	seed	also تَنَاوَلْتُ: deal with, address (past: I, you)
+تتناول	تَتَنَاوَلُ	tatanawal|tatanaawal|tatanawalu|tatanaawalu	3	verb	deal with, address (present: she, you)	seed	
+أتناول	أَتَنَاوَلُ	atanawal|atanaawal|atanawalu|atanaawalu	3	verb	deal with, address (present: I)	seed	
+نتناول	نَتَنَاوَلُ	natanawal|natanaawal|natanawalu|natanaawalu	3	verb	deal with, address (present: we)	seed	
+تعامل	تَعَامَلَ	taamal|taamala	4	verb	deal with (past: he)	seed	
+يتعامل	يَتَعَامَلُ	yataamal|yataamalu	4	verb	deal with (present: he)	seed	
+تعاملت	تَعَامَلَتْ	taamalat|taamalt|taamaltu	3	verb	deal with (past: she)	seed	also تَعَامَلْتُ: deal with (past: I, you)
+تتعامل	تَتَعَامَلُ	tataamal|tataamalu	3	verb	deal with (present: she, you)	seed	
+أتعامل	أَتَعَامَلُ	ataamal|ataamalu	3	verb	deal with (present: I)	seed	
+نتعامل	نَتَعَامَلُ	nataamal|nataamalu	3	verb	deal with (present: we)	seed	
+انخفض	انْخَفَضَ	inkhafad|inkhafaz|inkhafada|inkhafaza	4	verb	decrease (past: he)	seed	
+ينخفض	يَنْخَفِضُ	yankhafid|yankhafiz|yankhafidu|yankhafizu	4	verb	decrease (present: he)	seed	
+انخفضت	انْخَفَضَتْ	inkhafadat|inkhafazat|inkhafadt|inkhafazt|inkhafadtu	3	verb	decrease (past: she)	seed	also انْخَفَضْتُ: decrease (past: I, you)
+تنخفض	تَنْخَفِضُ	tankhafid|tankhafiz|tankhafidu|tankhafizu	3	verb	decrease (present: she, you)	seed	
+أنخفض	أَنْخَفِضُ	ankhafid|ankhafiz|ankhafidu|ankhafizu	3	verb	decrease (present: I)	seed	
+ننخفض	نَنْخَفِضُ	nankhafid|nankhafiz|nankhafidu|nankhafizu	3	verb	decrease (present: we)	seed	
+انتقل	انْتَقَلَ	intaqal|intaqala	3	verb	move (past: he)	seed	
+ينتقل	يَنْتَقِلُ	yantaqil|yantaqilu	3	verb	move (present: he)	seed	
+انتقلت	انْتَقَلَتْ	intaqalat|intaqalt|intaqaltu	2	verb	move (past: she)	seed	also انْتَقَلْتُ: move (past: I, you)
+تنتقل	تَنْتَقِلُ	tantaqil|tantaqilu	2	verb	move (present: she, you)	seed	
+أنتقل	أَنْتَقِلُ	antaqil|antaqilu	2	verb	move (present: I)	seed	
+ننتقل	نَنْتَقِلُ	nantaqil|nantaqilu	2	verb	move (present: we)	seed	
+انتشر	انْتَشَرَ	intashar|intashara	3	verb	spread (past: he)	seed	
+ينتشر	يَنْتَشِرُ	yantashir|yantashiru	3	verb	spread (present: he)	seed	
+انتشرت	انْتَشَرَتْ	intasharat|intashart|intashartu	2	verb	spread (past: she)	seed	also انْتَشَرْتُ: spread (past: I, you)
+تنتشر	تَنْتَشِرُ	tantashir|tantashiru	2	verb	spread (present: she, you)	seed	
+أنتشر	أَنْتَشِرُ	antashir|antashiru	2	verb	spread (present: I)	seed	
+ننتشر	نَنْتَشِرُ	nantashir|nantashiru	2	verb	spread (present: we)	seed	
+اعتمد	اعْتَمَدَ	itamad|itamada	4	verb	depend, adopt (past: he)	seed	
+يعتمد	يَعْتَمِدُ	yatamid|yatamidu	4	verb	depend, adopt (present: he)	seed	
+اعتمدت	اعْتَمَدَتْ	itamadat|itamadt|itamadtu	3	verb	depend, adopt (past: she)	seed	also اعْتَمَدْتُ: depend, adopt (past: I, you)
+تعتمد	تَعْتَمِدُ	tatamid|tatamidu	3	verb	depend, adopt (present: she, you)	seed	
+أعتمد	أَعْتَمِدُ	atamid|atamidu	3	verb	depend, adopt (present: I)	seed	
+نعتمد	نَعْتَمِدُ	natamid|natamidu	3	verb	depend, adopt (present: we)	seed	
+اعتبر	اعْتَبَرَ	itabar|itabara	4	verb	consider (past: he)	seed	
+يعتبر	يَعْتَبِرُ	yatabir|yatabiru|yutabar|yutabaru	4	verb	consider (present: he)	seed	also يُعْتَبَرُ: is considered; same spelling as يَعْتَبِرُ (he considers)
+اعتبرت	اعْتَبَرَتْ	itabarat|itabart|itabartu	3	verb	consider (past: she)	seed	also اعْتَبَرْتُ: consider (past: I, you)
+تعتبر	تَعْتَبِرُ	tatabir|tatabiru	3	verb	consider (present: she, you)	seed	
+أعتبر	أَعْتَبِرُ	atabir|atabiru	3	verb	consider (present: I)	seed	
+نعتبر	نَعْتَبِرُ	natabir|natabiru	3	verb	consider (present: we)	seed	
+اقترح	اقْتَرَحَ	iqtarah|iqtaraha	4	verb	suggest (past: he)	seed	
+يقترح	يَقْتَرِحُ	yaqtarih|yaqtarihu	4	verb	suggest (present: he)	seed	
+اقترحت	اقْتَرَحَتْ	iqtarahat|iqtaraht|iqtarahtu	3	verb	suggest (past: she)	seed	also اقْتَرَحْتُ: suggest (past: I, you)
+تقترح	تَقْتَرِحُ	taqtarih|taqtarihu	3	verb	suggest (present: she, you)	seed	
+أقترح	أَقْتَرِحُ	aqtarih|aqtarihu	3	verb	suggest (present: I)	seed	
+نقترح	نَقْتَرِحُ	naqtarih|naqtarihu	3	verb	suggest (present: we)	seed	
+اختلف	اخْتَلَفَ	ikhtalaf|ikhtalafa	4	verb	differ (past: he)	seed	
+يختلف	يَخْتَلِفُ	yakhtalif|yakhtalifu	4	verb	differ (present: he)	seed	
+اختلفت	اخْتَلَفَتْ	ikhtalafat|ikhtalaft|ikhtalaftu	3	verb	differ (past: she)	seed	also اخْتَلَفْتُ: differ (past: I, you)
+تختلف	تَخْتَلِفُ	takhtalif|takhtalifu	3	verb	differ (present: she, you)	seed	
+أختلف	أَخْتَلِفُ	akhtalif|akhtalifu	3	verb	differ (present: I)	seed	
+نختلف	نَخْتَلِفُ	nakhtalif|nakhtalifu	3	verb	differ (present: we)	seed	
+ارتفع	ارْتَفَعَ	irtafa|irtafaa	4	verb	rise (past: he)	seed	
+يرتفع	يَرْتَفِعُ	yartafi|yartafiu	4	verb	rise (present: he)	seed	
+ارتفعت	ارْتَفَعَتْ	irtafaat|irtafat|irtafatu	3	verb	rise (past: she)	seed	also ارْتَفَعْتُ: rise (past: I, you)
+ترتفع	تَرْتَفِعُ	tartafi|tartafiu	3	verb	rise (present: she, you)	seed	
+أرتفع	أَرْتَفِعُ	artafi|artafiu	3	verb	rise (present: I)	seed	
+نرتفع	نَرْتَفِعُ	nartafi|nartafiu	3	verb	rise (present: we)	seed	
+ارتبط	ارْتَبَطَ	irtabat|irtabata	4	verb	be linked (past: he)	seed	
+يرتبط	يَرْتَبِطُ	yartabit|yartabitu	4	verb	be linked (present: he)	seed	
+ارتبطت	ارْتَبَطَتْ	irtabatat|irtabatt|irtabattu	3	verb	be linked (past: she)	seed	also ارْتَبَطْتُ: be linked (past: I, you)
+ترتبط	تَرْتَبِطُ	tartabit|tartabitu	3	verb	be linked (present: she, you)	seed	
+أرتبط	أَرْتَبِطُ	artabit|artabitu	3	verb	be linked (present: I)	seed	
+نرتبط	نَرْتَبِطُ	nartabit|nartabitu	3	verb	be linked (present: we)	seed	
+اكتشف	اكْتَشَفَ	iktashaf|iktashafa	4	verb	discover (past: he)	seed	
+يكتشف	يَكْتَشِفُ	yaktashif|yaktashifu	4	verb	discover (present: he)	seed	
+اكتشفت	اكْتَشَفَتْ	iktashafat|iktashaft|iktashaftu	3	verb	discover (past: she)	seed	also اكْتَشَفْتُ: discover (past: I, you)
+تكتشف	تَكْتَشِفُ	taktashif|taktashifu	3	verb	discover (present: she, you)	seed	
+أكتشف	أَكْتَشِفُ	aktashif|aktashifu	3	verb	discover (present: I)	seed	
+نكتشف	نَكْتَشِفُ	naktashif|naktashifu	3	verb	discover (present: we)	seed	
+اعتقد	اعْتَقَدَ	itaqad|itaqada	3	verb	believe (past: he)	seed	
+يعتقد	يَعْتَقِدُ	yataqid|yataqidu	3	verb	believe (present: he)	seed	
+اعتقدت	اعْتَقَدَتْ	itaqadat|itaqadt|itaqadtu	2	verb	believe (past: she)	seed	also اعْتَقَدْتُ: believe (past: I, you)
+تعتقد	تَعْتَقِدُ	tataqid|tataqidu	2	verb	believe (present: she, you)	seed	
+أعتقد	أَعْتَقِدُ	ataqid|ataqidu	2	verb	believe (present: I)	seed	
+نعتقد	نَعْتَقِدُ	nataqid|nataqidu	2	verb	believe (present: we)	seed	
+اتفق	اتَّفَقَ	itafaq|ittafaq|itafaqa|ittafaqa	4	verb	agree (past: he)	seed	
+يتفق	يَتَّفِقُ	yatafiq|yattafiq|yatafiqu|yattafiqu	4	verb	agree (present: he)	seed	
+اتفقت	اتَّفَقَتْ	itafaqat|ittafaqat|itafaqt|ittafaqt|itafaqtu	3	verb	agree (past: she)	seed	also اتَّفَقْتُ: agree (past: I, you)
+تتفق	تَتَّفِقُ	tatafiq|tattafiq|tatafiqu|tattafiqu	3	verb	agree (present: she, you)	seed	
+أتفق	أَتَّفِقُ	atafiq|attafiq|atafiqu|attafiqu	3	verb	agree (present: I)	seed	
+نتفق	نَتَّفِقُ	natafiq|nattafiq|natafiqu|nattafiqu	3	verb	agree (present: we)	seed	
+اتخذ	اتَّخَذَ	itakhadh|ittakhadh|itakhaz|itakhadha	3	verb	take (a decision) (past: he)	seed	
+يتخذ	يَتَّخِذُ	yatakhidh|yattakhidh|yatakhiz|yatakhidhu	3	verb	take (a decision) (present: he)	seed	
+اتخذت	اتَّخَذَتْ	itakhadhat|ittakhadhat|itakhazat|itakhadht|ittakhadht	2	verb	take (a decision) (past: she)	seed	also اتَّخَذْتُ: take (a decision) (past: I, you)
+تتخذ	تَتَّخِذُ	tatakhidh|tattakhidh|tatakhiz|tatakhidhu	2	verb	take (a decision) (present: she, you)	seed	
+أتخذ	أَتَّخِذُ	atakhidh|attakhidh|atakhiz|atakhidhu	2	verb	take (a decision) (present: I)	seed	
+نتخذ	نَتَّخِذُ	natakhidh|nattakhidh|natakhiz|natakhidhu	2	verb	take (a decision) (present: we)	seed	
+اتصل	اتَّصَلَ	itasal|ittasal|itasala|ittasala	3	verb	contact, call (past: he)	seed	
+يتصل	يَتَّصِلُ	yatasil|yattasil|yatasilu|yattasilu	3	verb	contact, call (present: he)	seed	
+اتصلت	اتَّصَلَتْ	itasalat|ittasalat|itasalt|ittasalt|itasaltu	2	verb	contact, call (past: she)	seed	also اتَّصَلْتُ: contact, call (past: I, you)
+تتصل	تَتَّصِلُ	tatasil|tattasil|tatasilu|tattasilu	2	verb	contact, call (present: she, you)	seed	
+أتصل	أَتَّصِلُ	atasil|attasil|atasilu|attasilu	2	verb	contact, call (present: I)	seed	
+نتصل	نَتَّصِلُ	natasil|nattasil|natasilu|nattasilu	2	verb	contact, call (present: we)	seed	
+اجتمع	اجْتَمَعَ	ijtama|ijtamaa	3	verb	meet (past: he)	seed	
+يجتمع	يَجْتَمِعُ	yajtami|yajtamiu	3	verb	meet (present: he)	seed	
+اجتمعت	اجْتَمَعَتْ	ijtamaat|ijtamat|ijtamatu	2	verb	meet (past: she)	seed	also اجْتَمَعْتُ: meet (past: I, you)
+تجتمع	تَجْتَمِعُ	tajtami|tajtamiu	2	verb	meet (present: she, you)	seed	
+أجتمع	أَجْتَمِعُ	ajtami|ajtamiu	2	verb	meet (present: I)	seed	
+نجتمع	نَجْتَمِعُ	najtami|najtamiu	2	verb	meet (present: we)	seed	
+اشتمل	اشْتَمَلَ	ishtamal|ishtamala	3	verb	include (past: he)	seed	
+يشتمل	يَشْتَمِلُ	yashtamil|yashtamilu	3	verb	include (present: he)	seed	
+اشتملت	اشْتَمَلَتْ	ishtamalat|ishtamalt|ishtamaltu	2	verb	include (past: she)	seed	also اشْتَمَلْتُ: include (past: I, you)
+تشتمل	تَشْتَمِلُ	tashtamil|tashtamilu	2	verb	include (present: she, you)	seed	
+أشتمل	أَشْتَمِلُ	ashtamil|ashtamilu	2	verb	include (present: I)	seed	
+نشتمل	نَشْتَمِلُ	nashtamil|nashtamilu	2	verb	include (present: we)	seed	
+اختبر	اخْتَبَرَ	ikhtabar|ikhtabara	4	verb	test (past: he)	seed	
+يختبر	يَخْتَبِرُ	yakhtabir|yakhtabiru	4	verb	test (present: he)	seed	
+اختبرت	اخْتَبَرَتْ	ikhtabarat|ikhtabart|ikhtabartu	3	verb	test (past: she)	seed	also اخْتَبَرْتُ: test (past: I, you)
+تختبر	تَخْتَبِرُ	takhtabir|takhtabiru	3	verb	test (present: she, you)	seed	
+أختبر	أَخْتَبِرُ	akhtabir|akhtabiru	3	verb	test (present: I)	seed	
+نختبر	نَخْتَبِرُ	nakhtabir|nakhtabiru	3	verb	test (present: we)	seed	
+انتظر	انْتَظَرَ	intazar|intazara	3	verb	wait (past: he)	seed	
+ينتظر	يَنْتَظِرُ	yantazir|yantaziru	3	verb	wait (present: he)	seed	
+انتظرت	انْتَظَرَتْ	intazarat|intazart|intazartu	2	verb	wait (past: she)	seed	also انْتَظَرْتُ: wait (past: I, you)
+تنتظر	تَنْتَظِرُ	tantazir|tantaziru	2	verb	wait (present: she, you)	seed	
+أنتظر	أَنْتَظِرُ	antazir|antaziru	2	verb	wait (present: I)	seed	
+ننتظر	نَنْتَظِرُ	nantazir|nantaziru	2	verb	wait (present: we)	seed	
+استخدم	اسْتَخْدَمَ	istakhdam|istakhdama	5	verb	use (past: he)	seed	
+يستخدم	يَسْتَخْدِمُ	yastakhdim|yastakhdimu|yustakhdam|yustakhdamu	5	verb	use (present: he)	seed	also يُسْتَخْدَمُ: is used; same spelling as يَسْتَخْدِمُ (he uses)
+استخدمت	اسْتَخْدَمَتْ	istakhdamat|istakhdamt|istakhdamtu	4	verb	use (past: she)	seed	also اسْتَخْدَمْتُ: use (past: I, you)
+تستخدم	تَسْتَخْدِمُ	tastakhdim|tastakhdimu	4	verb	use (present: she, you)	seed	
+أستخدم	أَسْتَخْدِمُ	astakhdim|astakhdimu	4	verb	use (present: I)	seed	
+نستخدم	نَسْتَخْدِمُ	nastakhdim|nastakhdimu	4	verb	use (present: we)	seed	
+استعمل	اسْتَعْمَلَ	istamal|istamala	4	verb	use (past: he)	seed	
+يستعمل	يَسْتَعْمِلُ	yastamil|yastamilu	4	verb	use (present: he)	seed	
+استعملت	اسْتَعْمَلَتْ	istamalat|istamalt|istamaltu	3	verb	use (past: she)	seed	also اسْتَعْمَلْتُ: use (past: I, you)
+تستعمل	تَسْتَعْمِلُ	tastamil|tastamilu	3	verb	use (present: she, you)	seed	
+أستعمل	أَسْتَعْمِلُ	astamil|astamilu	3	verb	use (present: I)	seed	
+نستعمل	نَسْتَعْمِلُ	nastamil|nastamilu	3	verb	use (present: we)	seed	
+استنتج	اسْتَنْتَجَ	istantaj|istantaja	4	verb	conclude (past: he)	seed	
+يستنتج	يَسْتَنْتِجُ	yastantij|yastantiju	4	verb	conclude (present: he)	seed	
+استنتجت	اسْتَنْتَجَتْ	istantajat|istantajt|istantajtu	3	verb	conclude (past: she)	seed	also اسْتَنْتَجْتُ: conclude (past: I, you)
+تستنتج	تَسْتَنْتِجُ	tastantij|tastantiju	3	verb	conclude (present: she, you)	seed	
+أستنتج	أَسْتَنْتِجُ	astantij|astantiju	3	verb	conclude (present: I)	seed	
+نستنتج	نَسْتَنْتِجُ	nastantij|nastantiju	3	verb	conclude (present: we)	seed	
+استهدف	اسْتَهْدَفَ	istahdaf|istahdafa	4	verb	target (past: he)	seed	
+يستهدف	يَسْتَهْدِفُ	yastahdif|yastahdifu	4	verb	target (present: he)	seed	
+استهدفت	اسْتَهْدَفَتْ	istahdafat|istahdaft|istahdaftu	3	verb	target (past: she)	seed	also اسْتَهْدَفْتُ: target (past: I, you)
+تستهدف	تَسْتَهْدِفُ	tastahdif|tastahdifu	3	verb	target (present: she, you)	seed	
+أستهدف	أَسْتَهْدِفُ	astahdif|astahdifu	3	verb	target (present: I)	seed	
+نستهدف	نَسْتَهْدِفُ	nastahdif|nastahdifu	3	verb	target (present: we)	seed	
+قارن	قَارَنَ	qaran|qaaran|qarana|qaarana	4	verb	compare (past: he)	seed	
+يقارن	يُقَارِنُ	yuqarin|yuqaarin|yuqarinu|yuqaarinu	4	verb	compare (present: he)	seed	
+قارنت	قَارَنَتْ	qaranat|qaaranat|qarant|qaarant|qarantu	3	verb	compare (past: she)	seed	also قَارَنْتُ: compare (past: I, you)
+تقارن	تُقَارِنُ	tuqarin|tuqaarin|tuqarinu|tuqaarinu	3	verb	compare (present: she, you)	seed	
+أقارن	أُقَارِنُ	uqarin|uqaarin|uqarinu|uqaarinu	3	verb	compare (present: I)	seed	
+نقارن	نُقَارِنُ	nuqarin|nuqaarin|nuqarinu|nuqaarinu	3	verb	compare (present: we)	seed	
+أعلن	أَعْلَنَ	alan|alana|ulin|ulinu	4	verb	announce (past: he)	seed	also أُعْلِنُ: announce (present: I)
+يعلن	يُعْلِنُ	yulin|yulinu	4	verb	announce (present: he)	seed	
+أعلنت	أَعْلَنَتْ	alanat|alant|alantu	3	verb	announce (past: she)	seed	also أَعْلَنْتُ: announce (past: I, you)
+تعلن	تُعْلِنُ	tulin|tulinu	3	verb	announce (present: she, you)	seed	
+نعلن	نُعْلِنُ	nulin|nulinu	3	verb	announce (present: we)	seed	
+تضمن	تَضَمَّنَ	tadaman|tadamman|tazaman|tadamana	4	verb	include (past: he)	seed	
+يتضمن	يَتَضَمَّنُ	yatadaman|yatadamman|yatazaman|yatadamanu	4	verb	include (present: he)	seed	
+تضمنت	تَضَمَّنَتْ	tadamanat|tadammanat|tazamanat|tadamant|tadammant	3	verb	include (past: she)	seed	also تَضَمَّنْتُ: include (past: I, you)
+تتضمن	تَتَضَمَّنُ	tatadaman|tatadamman|tatazaman|tatadamanu	3	verb	include (present: she, you)	seed	
+أتضمن	أَتَضَمَّنُ	atadaman|atadamman|atazaman|atadamanu	3	verb	include (present: I)	seed	
+نتضمن	نَتَضَمَّنُ	natadaman|natadamman|natazaman|natadamanu	3	verb	include (present: we)	seed	
+تمكن	تَمَكَّنَ	tamakan|tamakkan|tamakana|tamakkana|tumkin	4	verb	be able (past: he)	seed	also تُمْكِنُ: can (f.)
+يتمكن	يَتَمَكَّنُ	yatamakan|yatamakkan|yatamakanu|yatamakkanu	4	verb	be able (present: he)	seed	
+تمكنت	تَمَكَّنَتْ	tamakanat|tamakkanat|tamakant|tamakkant|tamakantu	3	verb	be able (past: she)	seed	also تَمَكَّنْتُ: be able (past: I, you)
+تتمكن	تَتَمَكَّنُ	tatamakan|tatamakkan|tatamakanu|tatamakkanu	3	verb	be able (present: she, you)	seed	
+أتمكن	أَتَمَكَّنُ	atamakan|atamakkan|atamakanu|atamakkanu	3	verb	be able (present: I)	seed	
+نتمكن	نَتَمَكَّنُ	natamakan|natamakkan|natamakanu|natamakkanu	3	verb	be able (present: we)	seed	
+تكون	تَكُونُ	takun|takoon|takunu|takoonu|takawan	4	verb	be (present: she, you)	seed	also تَكَوَّنَ: consist of (past: he)
+يتكون	يَتَكَوَّنُ	yatakawan|yatakawwan|yatakawanu|yatakawwanu	3	verb	consist of (present: he)	seed	
+تكونت	تَكَوَّنَتْ	takawanat|takawwanat|takawant|takawwant|takawantu	2	verb	consist of (past: she)	seed	also تَكَوَّنْتُ: consist of (past: I, you)
+تتكون	تَتَكَوَّنُ	tatakawan|tatakawwan|tatakawanu|tatakawwanu	2	verb	consist of (present: she, you)	seed	
+أتكون	أَتَكَوَّنُ	atakawan|atakawwan|atakawanu|atakawwanu	2	verb	consist of (present: I)	seed	
+نتكون	نَتَكَوَّنُ	natakawan|natakawwan|natakawanu|natakawwanu	2	verb	consist of (present: we)	seed	
+تباين	تَبَايَنَ	tabayan|tabaayan|tabayana|tabaayana	3	verb	vary (past: he)	seed	
+يتباين	يَتَبَايَنُ	yatabayan|yatabaayan|yatabayanu|yatabaayanu	3	verb	vary (present: he)	seed	
+تباينت	تَبَايَنَتْ	tabayanat|tabaayanat|tabayant|tabaayant|tabayantu	2	verb	vary (past: she)	seed	also تَبَايَنْتُ: vary (past: I, you)
+تتباين	تَتَبَايَنُ	tatabayan|tatabaayan|tatabayanu|tatabaayanu	2	verb	vary (present: she, you)	seed	
+أتباين	أَتَبَايَنُ	atabayan|atabaayan|atabayanu|atabaayanu	2	verb	vary (present: I)	seed	
+نتباين	نَتَبَايَنُ	natabayan|natabaayan|natabayanu|natabaayanu	2	verb	vary (present: we)	seed	
+قال	قَالَ	qal|qaal|qala|qaala	5	verb	say (past: he)	seed	
+يقول	يَقُولُ	yaqul|yaqool|yaqulu|yaqoolu	5	verb	say (present: he)	seed	
+قالت	قَالَتْ	qalat|qaalat	4	verb	say (past: she)	seed	
+تقول	تَقُولُ	taqul|taqool|taqulu|taqoolu	4	verb	say (present: she, you)	seed	
+أقول	أَقُولُ	aqul|aqool|aqulu|aqoolu	4	verb	say (present: I)	seed	
+نقول	نَقُولُ	naqul|naqool|naqulu|naqoolu	4	verb	say (present: we)	seed	
+كان	كَانَ	kan|kaan|kana|kaana	5	verb	be (past: he)	seed	
+يكون	يَكُونُ	yakun|yakoon|yakunu|yakoonu	5	verb	be (present: he)	seed	
+كانت	كَانَتْ	kanat|kaanat	4	verb	be (past: she)	seed	
+أكون	أَكُونُ	akun|akoon|akunu|akoonu	4	verb	be (present: I)	seed	
+نكون	نَكُونُ	nakun|nakoon|nakunu|nakoonu	4	verb	be (present: we)	seed	
+قام	قَامَ	qam|qaam|qama|qaama	4	verb	stand, carry out (past: he)	seed	
+يقوم	يَقُومُ	yaqum|yaqoom|yaqumu|yaqoomu	4	verb	stand, carry out (present: he)	seed	
+قامت	قَامَتْ	qamat|qaamat	3	verb	stand, carry out (past: she)	seed	
+تقوم	تَقُومُ	taqum|taqoom|taqumu|taqoomu	3	verb	stand, carry out (present: she, you)	seed	
+أقوم	أَقُومُ	aqum|aqoom|aqumu|aqoomu	3	verb	stand, carry out (present: I)	seed	
+نقوم	نَقُومُ	naqum|naqoom|naqumu|naqoomu	3	verb	stand, carry out (present: we)	seed	
+عاد	عَادَ	ad|aad|ada|aada	3	verb	return (past: he)	seed	
+يعود	يَعُودُ	yaud|yaood|yaudu|yaoodu	3	verb	return (present: he)	seed	
+عادت	عَادَتْ	adat|aadat	2	verb	return (past: she)	seed	
+تعود	تَعُودُ	taud|taood|taudu|taoodu	2	verb	return (present: she, you)	seed	
+أعود	أَعُودُ	aud|aood|audu|aoodu	2	verb	return (present: I)	seed	
+نعود	نَعُودُ	naud|naood|naudu|naoodu	2	verb	return (present: we)	seed	
+زاد	زَادَ	zad|zaad|zada|zaada	4	verb	increase (past: he)	seed	
+يزيد	يَزِيدُ	yazid|yazeed|yazidu|yazeedu	4	verb	increase (present: he)	seed	
+زادت	زَادَتْ	zadat|zaadat	3	verb	increase (past: she)	seed	
+تزيد	تَزِيدُ	tazid|tazeed|tazidu|tazeedu	3	verb	increase (present: she, you)	seed	
+أزيد	أَزِيدُ	azid|azeed|azidu|azeedu	3	verb	increase (present: I)	seed	
+نزيد	نَزِيدُ	nazid|nazeed|nazidu|nazeedu	3	verb	increase (present: we)	seed	
+صار	صَارَ	sar|saar|sara|saara	3	verb	become (past: he)	seed	
+يصير	يَصِيرُ	yasir|yaseer|yasiru|yaseeru	3	verb	become (present: he)	seed	
+صارت	صَارَتْ	sarat|saarat	2	verb	become (past: she)	seed	
+تصير	تَصِيرُ	tasir|taseer|tasiru|taseeru	2	verb	become (present: she, you)	seed	
+أصير	أَصِيرُ	asir|aseer|asiru|aseeru	2	verb	become (present: I)	seed	
+نصير	نَصِيرُ	nasir|naseer|nasiru|naseeru	2	verb	become (present: we)	seed	
+قاس	قَاسَ	qas|qaas|qasa|qaasa	4	verb	measure (past: he)	seed	
+يقيس	يَقِيسُ	yaqis|yaqees|yaqisu|yaqeesu	4	verb	measure (present: he)	seed	
+قاست	قَاسَتْ	qasat|qaasat	3	verb	measure (past: she)	seed	
+تقيس	تَقِيسُ	taqis|taqees|taqisu|taqeesu	3	verb	measure (present: she, you)	seed	
+أقيس	أَقِيسُ	aqis|aqees|aqisu|aqeesu	3	verb	measure (present: I)	seed	
+نقيس	نَقِيسُ	naqis|naqees|naqisu|naqeesu	3	verb	measure (present: we)	seed	
+أراد	أَرَادَ	arad|araad|arada|araada	5	verb	want (past: he)	seed	
+يريد	يُرِيدُ	yurid|yureed|yuridu|yureedu	5	verb	want (present: he)	seed	
+أرادت	أَرَادَتْ	aradat|araadat	4	verb	want (past: she)	seed	
+تريد	تُرِيدُ	turid|tureed|turidu|tureedu	4	verb	want (present: she, you)	seed	
+أريد	أُرِيدُ	urid|ureed|uridu|ureedu	4	verb	want (present: I)	seed	
+نريد	نُرِيدُ	nurid|nureed|nuridu|nureedu	4	verb	want (present: we)	seed	
+أشار	أَشَارَ	ashar|ashaar|ashara|ashaara	4	verb	point out (past: he)	seed	
+يشير	يُشِيرُ	yushir|yusheer|yushiru|yusheeru	4	verb	point out (present: he)	seed	
+أشارت	أَشَارَتْ	asharat|ashaarat	3	verb	point out (past: she)	seed	
+تشير	تُشِيرُ	tushir|tusheer|tushiru|tusheeru	3	verb	point out (present: she, you)	seed	
+أشير	أُشِيرُ	ushir|usheer|ushiru|usheeru	3	verb	point out (present: I)	seed	
+نشير	نُشِيرُ	nushir|nusheer|nushiru|nusheeru	3	verb	point out (present: we)	seed	
+أجاب	أَجَابَ	ajab|ajaab|ajaba|ajaaba	3	verb	answer (past: he)	seed	
+يجيب	يُجِيبُ	yujib|yujeeb|yujibu|yujeebu	3	verb	answer (present: he)	seed	
+أجابت	أَجَابَتْ	ajabat|ajaabat	2	verb	answer (past: she)	seed	
+تجيب	تُجِيبُ	tujib|tujeeb|tujibu|tujeebu	2	verb	answer (present: she, you)	seed	
+أجيب	أُجِيبُ	ujib|ujeeb|ujibu|ujeebu	2	verb	answer (present: I)	seed	
+نجيب	نُجِيبُ	nujib|nujeeb|nujibu|nujeebu	2	verb	answer (present: we)	seed	
+أضاف	أَضَافَ	adaf|adaaf|azaaf|adafa	3	verb	add (past: he)	seed	
+يضيف	يُضِيفُ	yudif|yudeef|yuzeef|yudifu	3	verb	add (present: he)	seed	
+أضافت	أَضَافَتْ	adafat|adaafat|azaafat	2	verb	add (past: she)	seed	
+تضيف	تُضِيفُ	tudif|tudeef|tuzeef|tudifu	2	verb	add (present: she, you)	seed	
+أضيف	أُضِيفُ	udif|udeef|uzeef|udifu	2	verb	add (present: I)	seed	
+نضيف	نُضِيفُ	nudif|nudeef|nuzeef|nudifu	2	verb	add (present: we)	seed	
+اختار	اخْتَارَ	ikhtar|ikhtaar|ikhtara|ikhtaara	4	verb	choose (past: he)	seed	
+يختار	يَخْتَارُ	yakhtar|yakhtaar|yakhtaru|yakhtaaru	4	verb	choose (present: he)	seed	
+اختارت	اخْتَارَتْ	ikhtarat|ikhtaarat	3	verb	choose (past: she)	seed	
+تختار	تَخْتَارُ	takhtar|takhtaar|takhtaru|takhtaaru	3	verb	choose (present: she, you)	seed	
+أختار	أَخْتَارُ	akhtar|akhtaar|akhtaru|akhtaaru	3	verb	choose (present: I)	seed	
+نختار	نَخْتَارُ	nakhtar|nakhtaar|nakhtaru|nakhtaaru	3	verb	choose (present: we)	seed	
+احتاج	احْتَاجَ	ihtaj|ihtaaj|ihtaja|ihtaaja	4	verb	need (past: he)	seed	
+يحتاج	يَحْتَاجُ	yahtaj|yahtaaj|yahtaju|yahtaaju	4	verb	need (present: he)	seed	
+احتاجت	احْتَاجَتْ	ihtajat|ihtaajat	3	verb	need (past: she)	seed	
+تحتاج	تَحْتَاجُ	tahtaj|tahtaaj|tahtaju|tahtaaju	3	verb	need (present: she, you)	seed	
+أحتاج	أَحْتَاجُ	ahtaj|ahtaaj|ahtaju|ahtaaju	3	verb	need (present: I)	seed	
+نحتاج	نَحْتَاجُ	nahtaj|nahtaaj|nahtaju|nahtaaju	3	verb	need (present: we)	seed	
+استطاع	اسْتَطَاعَ	istata|istataa	4	verb	be able (past: he)	seed	
+يستطيع	يَسْتَطِيعُ	yastati|yastatee|yastatiu|yastateeu	4	verb	be able (present: he)	seed	
+استطاعت	اسْتَطَاعَتْ	istataat	3	verb	be able (past: she)	seed	
+تستطيع	تَسْتَطِيعُ	tastati|tastatee|tastatiu|tastateeu	3	verb	be able (present: she, you)	seed	
+أستطيع	أَسْتَطِيعُ	astati|astatee|astatiu|astateeu	3	verb	be able (present: I)	seed	
+نستطيع	نَسْتَطِيعُ	nastati|nastatee|nastatiu|nastateeu	4	verb	be able (present: we) / we can	seed	
+استفاد	اسْتَفَادَ	istafad|istafaad|istafada|istafaada	4	verb	benefit (past: he)	seed	
+يستفيد	يَسْتَفِيدُ	yastafid|yastafeed|yastafidu|yastafeedu	4	verb	benefit (present: he)	seed	
+استفادت	اسْتَفَادَتْ	istafadat|istafaadat	3	verb	benefit (past: she)	seed	
+تستفيد	تَسْتَفِيدُ	tastafid|tastafeed|tastafidu|tastafeedu	3	verb	benefit (present: she, you)	seed	
+أستفيد	أَسْتَفِيدُ	astafid|astafeed|astafidu|astafeedu	3	verb	benefit (present: I)	seed	
+نستفيد	نَسْتَفِيدُ	nastafid|nastafeed|nastafidu|nastafeedu	3	verb	benefit (present: we)	seed	
+أحب	أَحَبَّ	ahab|ahaba|ahabba|uhib|uhibu	3	verb	love, like (past: he)	seed	also أُحِبُّ: love, like (present: I)
+يحب	يُحِبُّ	yuhib|yuhibu|yuhibbu	3	verb	love, like (present: he)	seed	
+أحبت	أَحَبَّتْ	ahabat|ahabbat	2	verb	love, like (past: she)	seed	
+تحب	تُحِبُّ	tuhib|tuhibu|tuhibbu	2	verb	love, like (present: she, you)	seed	
+نحب	نُحِبُّ	nuhib|nuhibu|nuhibbu	2	verb	love, like (present: we)	seed	
+تم	تَمَّ	tam|tama|tamma	5	verb	be done, be completed (past: he)	seed	
+يتم	يَتِمُّ	yatim|yatimu|yatimmu	5	verb	be done, be completed (present: he)	seed	
+تمت	تَمَّتْ	tamat|tammat	4	verb	be done, be completed (past: she)	seed	
+تتم	تَتِمُّ	tatim|tatimu|tatimmu	4	verb	be done, be completed (present: she, you)	seed	
+أتم	أَتَمَّ	atamma|atam|utim|utimmu	4	verb	complete (past: he)	seed	also أُتِمُّ: complete (present: I)
+نتم	نُتِمُّ	nutim|nutimmu	4	verb	complete (present: we)	seed	
+استمر	اسْتَمَرَّ	istamar|istamara|istamarra	4	verb	continue (past: he)	seed	
+يستمر	يَسْتَمِرُّ	yastamir|yastamiru|yastamirru	4	verb	continue (present: he)	seed	
+استمرت	اسْتَمَرَّتْ	istamarat|istamarrat	3	verb	continue (past: she)	seed	
+تستمر	تَسْتَمِرُّ	tastamir|tastamiru|tastamirru	3	verb	continue (present: she, you)	seed	
+أستمر	أَسْتَمِرُّ	astamir|astamiru|astamirru	3	verb	continue (present: I)	seed	
+نستمر	نَسْتَمِرُّ	nastamir|nastamiru|nastamirru	3	verb	continue (present: we)	seed	
+اهتم	اهْتَمَّ	ihtam|ihtama|ihtamma	3	verb	care about (past: he)	seed	
+يهتم	يَهْتَمُّ	yahtam|yahtamu|yahtammu	3	verb	care about (present: he)	seed	
+اهتمت	اهْتَمَّتْ	ihtamat|ihtammat	2	verb	care about (past: she)	seed	
+تهتم	تَهْتَمُّ	tahtam|tahtamu|tahtammu	2	verb	care about (present: she, you)	seed	
+أهتم	أَهْتَمُّ	ahtam|ahtamu|ahtammu	2	verb	care about (present: I)	seed	
+نهتم	نَهْتَمُّ	nahtam|nahtamu|nahtammu	2	verb	care about (present: we)	seed	
+دل	دَلَّ	dal|dala|dalla	3	verb	indicate (past: he)	seed	
+يدل	يَدُلُّ	yadul|yadulu|yadullu	3	verb	indicate (present: he)	seed	
+دلت	دَلَّتْ	dalat|dallat	2	verb	indicate (past: she)	seed	
+تدل	تَدُلُّ	tadul|tadulu|tadullu	2	verb	indicate (present: she, you)	seed	
+أدل	أَدُلُّ	adul|adulu|adullu	2	verb	indicate (present: I)	seed	
+ندل	نَدُلُّ	nadul|nadulu|nadullu	2	verb	indicate (present: we)	seed	
+أعد	أَعَدَّ	aad|aada|aadda|uid|uidu	4	verb	prepare (past: he)	seed	also أُعِدُّ: prepare (present: I)
+يعد	يُعِدُّ	yuid|yuidu|yuiddu|yuad|yuadu	4	verb	prepare (present: he)	seed	also يُعَدُّ: is considered; also يَعِدُ (promises)
+أعدت	أَعَدَّتْ	aadat|aaddat	3	verb	prepare (past: she)	seed	
+تعد	تُعَدُّ	tuad|tuadu|tuaddu|tuid|tuidu	4	verb	is considered (f.)	seed	also تُعِدُّ: prepare (present: she, you)
+نعد	نُعِدُّ	nuid|nuidu|nuiddu	3	verb	prepare (present: we)	seed	
+بدأ	بَدَأَ	bada|badaa	4	verb	begin (past: he)	seed	
+يبدأ	يَبْدَأُ	yabda|yabdau	4	verb	begin (present: he)	seed	
+بدأت	بَدَأَتْ	badaat|badat|badatu	3	verb	begin (past: she)	seed	also بَدَأْتُ: begin (past: I, you)
+تبدأ	تَبْدَأُ	tabda|tabdau	3	verb	begin (present: she, you)	seed	
+أبدأ	أَبْدَأُ	abda|abdau	3	verb	begin (present: I)	seed	
+نبدأ	نَبْدَأُ	nabda|nabdau	3	verb	begin (present: we)	seed	
+أنشأ	أَنْشَأَ	ansha|anshaa|anshau	4	verb	establish (past: he)	seed	also أَنْشَأُ: arise, grow up (present: I)
+ينشئ	يُنْشِئُ	yunshi|yunshiu	4	verb	establish (present: he)	seed	
+أنشأت	أَنْشَأَتْ	anshaat|anshat|anshatu	3	verb	establish (past: she)	seed	also أَنْشَأْتُ: establish (past: I, you)
+تنشئ	تُنْشِئُ	tunshi|tunshiu	3	verb	establish (present: she, you)	seed	
+أنشئ	أُنْشِئُ	unshi|unshiu	3	verb	establish (present: I)	seed	
+ننشئ	نُنْشِئُ	nunshi|nunshiu	3	verb	establish (present: we)	seed	
+نشأ	نَشَأَ	nasha|nashaa	3	verb	arise, grow up (past: he)	seed	
+ينشأ	يَنْشَأُ	yansha|yanshau	3	verb	arise, grow up (present: he)	seed	
+نشأت	نَشَأَتْ	nashaat|nashat|nashatu	2	verb	arise, grow up (past: she)	seed	also نَشَأْتُ: arise, grow up (past: I, you)
+تنشأ	تَنْشَأُ	tansha|tanshau	2	verb	arise, grow up (present: she, you)	seed	
+ننشأ	نَنْشَأُ	nansha|nanshau	2	verb	arise, grow up (present: we)	seed	
+رأى	رَأَى	raa	5	verb	see (past: he)	seed	
+يرى	يَرَى	yara|yaraa	5	verb	see (present: he)	seed	
+ترى	تَرَى	tara|taraa	4	verb	see (present: she, you)	seed	
+أرى	أَرَى	ara|araa	4	verb	see (present: I)	seed	
+نرى	نَرَى	nara|naraa	4	verb	see (present: we)	seed	
+بقي	بَقِيَ	baqi|baqee|baqiya	3	verb	remain (past: he)	seed	
+يبقى	يَبْقَى	yabqa|yabqaa	3	verb	remain (present: he)	seed	
+تبقى	تَبْقَى	tabqa|tabqaa	2	verb	remain (present: she, you)	seed	
+أبقى	أَبْقَى	abqa|abqaa	2	verb	remain (present: I)	seed	
+نبقى	نَبْقَى	nabqa|nabqaa	2	verb	remain (present: we)	seed	
+أتى	أَتَى	ata|ataa	4	verb	come (past: he)	seed	
+يأتي	يَأْتِي	yati|yatee	4	verb	come (present: he)	seed	
+تأتي	تَأْتِي	tati|tatee	3	verb	come (present: she, you)	seed	
+آتي	آتِي	ati|aatee	3	verb	come (present: I)	seed	also آتِي: following (with ال); as in الآتي and الآتية
+نأتي	نَأْتِي	nati|natee	3	verb	come (present: we)	seed	
+بدا	بَدَا	bada|badaa	4	verb	seem (past: he)	seed	
+يبدو	يَبْدُو	yabdu|yabdoo	4	verb	seem (present: he)	seed	
+تبدو	تَبْدُو	tabdu|tabdoo	3	verb	seem (present: she, you)	seed	
+أبدو	أَبْدُو	abdu|abdoo	3	verb	seem (present: I)	seed	
+نبدو	نَبْدُو	nabdu|nabdoo	3	verb	seem (present: we)	seed	
+أعطى	أَعْطَى	ata|ataa	4	verb	give (past: he)	seed	
+يعطي	يُعْطِي	yuti|yutee	4	verb	give (present: he)	seed	
+تعطي	تُعْطِي	tuti|tutee	3	verb	give (present: she, you)	seed	
+أعطي	أُعْطِي	uti|utee	3	verb	give (present: I)	seed	
+نعطي	نُعْطِي	nuti|nutee	3	verb	give (present: we)	seed	
+أجرى	أَجْرَى	ajra|ajraa	4	verb	conduct (a study) (past: he)	seed	
+يجري	يُجْرِي	yujri|yujree	4	verb	conduct (a study) (present: he)	seed	
+تجري	تُجْرِي	tujri|tujree	3	verb	conduct (a study) (present: she, you)	seed	
+أجري	أُجْرِي	ujri|ujree	3	verb	conduct (a study) (present: I)	seed	
+نجري	نُجْرِي	nujri|nujree	3	verb	conduct (a study) (present: we)	seed	
+أدى	أَدَّى	ada|addaa|adaa	4	verb	lead to, perform (past: he)	seed	
+يؤدي	يُؤَدِّي	yuadi|yuaddee|yuadee	4	verb	lead to, perform (present: he)	seed	
+تؤدي	تُؤَدِّي	tuadi|tuaddee|tuadee	3	verb	lead to, perform (present: she, you)	seed	
+أؤدي	أُؤَدِّي	uadi|uaddee|uadee	3	verb	lead to, perform (present: I)	seed	
+نؤدي	نُؤَدِّي	nuadi|nuaddee|nuadee	3	verb	lead to, perform (present: we)	seed	
+أوصى	أَوْصَى	awsa|awsaa	4	verb	recommend (past: he)	seed	
+يوصي	يُوصِي	yusi|yoosee	4	verb	recommend (present: he)	seed	
+توصي	تُوصِي	tusi|toosee	3	verb	recommend (present: she, you)	seed	
+أوصي	أُوصِي	usi|oosee	3	verb	recommend (present: I)	seed	
+نوصي	نُوصِي	nusi|noosee	3	verb	recommend (present: we)	seed	
+انتهى	انْتَهَى	intaha|intahaa	4	verb	end (past: he)	seed	
+ينتهي	يَنْتَهِي	yantahi|yantahee	4	verb	end (present: he)	seed	
+تنتهي	تَنْتَهِي	tantahi|tantahee	3	verb	end (present: she, you)	seed	
+أنتهي	أَنْتَهِي	antahi|antahee	3	verb	end (present: I)	seed	
+ننتهي	نَنْتَهِي	nantahi|nantahee	3	verb	end (present: we)	seed	
+احتوى	احْتَوَى	ihtawa|ihtawaa	4	verb	contain (past: he)	seed	
+يحتوي	يَحْتَوِي	yahtawi|yahtawee	4	verb	contain (present: he)	seed	
+تحتوي	تَحْتَوِي	tahtawi|tahtawee	3	verb	contain (present: she, you)	seed	
+أحتوي	أَحْتَوِي	ahtawi|ahtawee	3	verb	contain (present: I)	seed	
+نحتوي	نَحْتَوِي	nahtawi|nahtawee	3	verb	contain (present: we)	seed	
+جاء	جَاءَ	ja|jaa	5	verb	come (past: he)	seed	
+يجيء	يَجِيءُ	yaji|yajee|yajiu|yajeeu	5	verb	come (present: he)	seed	
+وجب	وَجَبَ	wajab|wajaba	5	verb	be necessary (must) (past: he)	seed	
+يجب	يَجِبُ	yajib|yajibu	5	verb	be necessary (must) (present: he)	seed	
+أمكن	أَمْكَنَ	amkan|amkana	5	verb	be possible (can) (past: he)	seed	
+يمكن	يُمْكِنُ	yumkin|yumkinu	5	verb	be possible (can) (present: he)	seed	
+تجب	تَجِبُ	tajib|tajibu	3	verb	must (f.)	seed	
+قلت	قُلْتُ	qult|qultu	4	verb	I said, you said	seed	
+قلنا	قُلْنَا	qulna|qulnaa	4	verb	we said	seed	
+كنت	كُنْتُ	kunt|kuntu	4	verb	I was, you were	seed	
+كنا	كُنَّا	kuna|kunnaa|kunaa	4	verb	we were	seed	
+كنتم	كُنْتُمْ	kuntum	3	verb	you were (pl.)	seed	
+قمت	قُمْتُ	qumt|qumtu	3	verb	I did, I stood	seed	
+قمنا	قُمْنَا	qumna|qumnaa	3	verb	we did, we stood	seed	
+عدت	عُدْتُ	udt|udtu	3	verb	I returned	seed	
+زدت	زِدْتُ	zidt|zidtu	2	verb	I increased	seed	
+أردت	أَرَدْتُ	aradt|aradtu	3	verb	I wanted	seed	
+أردنا	أَرَدْنَا	aradna|aradnaa	3	verb	we wanted	seed	
+اخترت	اخْتَرْتُ	ikhtart|ikhtartu	3	verb	I chose	seed	
+استطعت	اسْتَطَعْتُ	istatat|istatatu	3	verb	I could	seed	
+استطعنا	اسْتَطَعْنَا	istatana|istatanaa	3	verb	we could	seed	
+أحببت	أَحْبَبْتُ	ahbabt|ahbabtu	2	verb	I loved	seed	
+جاءت	جَاءَتْ	jaat	4	verb	she came	seed	
+جاءوا	جَاءُوا	jau|jaaoo	4	verb	they came	seed	also written جاؤوا
+جئت	جِئْتُ	jit|jitu	3	verb	I came	seed	
+تجيء	تَجِيءُ	taji|tajee|tajiu|tajeeu	3	verb	she comes, you come	seed	
+رأت	رَأَتْ	raat	4	verb	she saw	seed	
+رأوا	رَأَوْا	raaw	3	verb	they saw	seed	
+رأيت	رَأَيْتُ	raayt|raaytu	4	verb	I saw	seed	
+رأينا	رَأَيْنَا	raayna|raaynaa	3	verb	we saw	seed	
+يرون	يَرَوْنَ	yarawn|yarawna	4	verb	they see, they think	seed	
+بقيت	بَقِيَتْ	baqiyat	3	verb	she remained	seed	
+يبقون	يَبْقَوْنَ	yabqawn|yabqawna	2	verb	they remain	seed	
+أتت	أَتَتْ	atat	3	verb	she came	seed	
+يأتون	يَأْتُونَ	yatun|yatoon|yatuna|yatoona	3	verb	they come	seed	
+بدت	بَدَتْ	badat	3	verb	she seemed	seed	
+أعطت	أَعْطَتْ	atat	3	verb	she gave	seed	
+أعطيت	أَعْطَيْتُ	atayt|ataytu	2	verb	I gave	seed	
+يعطون	يُعْطُونَ	yutun|yutoon|yutuna|yutoona	2	verb	they give	seed	
+أجرت	أَجْرَتْ	ajrat	3	verb	she conducted	seed	
+أجريت	أُجْرِيَتْ	ujriyat|ajrayt|ajraytu	4	verb	was conducted (f.)	seed	also أَجْرَيْتُ: I conducted
+أجرينا	أَجْرَيْنَا	ajrayna|ajraynaa	3	verb	we conducted	seed	
+أدت	أَدَّتْ	adat|addat	4	verb	she led to	seed	
+يؤدون	يُؤَدُّونَ	yuadun|yuaddoon|yuadoon|yuaduna	3	verb	they perform	seed	
+أوصت	أَوْصَتْ	awsat	4	verb	she recommended	seed	
+انتهت	انْتَهَتْ	intahat	4	verb	she ended	seed	
+احتوت	احْتَوَتْ	ihtawat	3	verb	she contained	seed	
+قرؤوا	قَرَؤُوا	qarau|qaraoo	3	verb	they read (past)	seed	also written قرأوا
+يقرؤون	يَقْرَؤُونَ	yaqraun|yaqraoon|yaqrauna|yaqraoona	3	verb	they read	seed	also written يقرأون
+بدؤوا	بَدَؤُوا	badau|badaoo	3	verb	they began	seed	also written بدأوا
+يبدؤون	يَبْدَؤُونَ	yabdaun|yabdaoon|yabdauna|yabdaoona	2	verb	they begin	seed	also written يبدأون
+ولدت	وُلِدَتْ	wulidat	3	verb	she was born	seed	
+توفي	تُوُفِّيَ	tuwufi|tuwuffee|tuwufee|tuwufiya	3	verb	died, passed away	seed	
+انظر	انْظُرْ	inzur	4	verb	look!, see	seed	
+كتابة	كِتَابَة	kitaba|kitaaba	4	noun-f	writing	seed	
+قراءة	قِرَاءَة	qiraa	4	noun-f	reading	seed	
+قارئ	قَارِئ	qari|qaari	4	noun-m	reader	seed	
+قارئة	قَارِئَة	qaria|qaaria	3	noun-f	reader (f.)	seed	
+قراء	قُرَّاء	qura|qurraa|quraa	3	noun-m	readers	seed	
+ذهاب	ذَهَاب	dhahab|dhahaab|zahaab	3	noun-m	going	seed	
+دخول	دُخُول	dukhul|dukhool	4	noun-m	entry	seed	
+خروج	خُرُوج	khuruj|khurooj	3	noun-m	exit	seed	
+رجوع	رُجُوع	ruju|rujoo	3	noun-m	return	seed	
+عودة	عَوْدَة	awda	4	noun-f	return	seed	
+بدء	بَدْء	bad	4	noun-m	start	seed	
+حصول	حُصُول	husul|husool	4	noun-m	obtaining	seed	
+ظهور	ظُهُور	zuhur|zuhoor	4	noun-m	appearance	seed	
+حدوث	حُدُوث	huduth|hudooth|hudoos	4	noun-m	occurrence	seed	
+تقديم	تَقْدِيم	taqdim|taqdeem	4	noun-m	presentation, submission	seed	
+تأكيد	تَأْكِيد	takid|takeed	4	noun-m	confirmation	seed	
+تحديد	تَحْدِيد	tahdid|tahdeed	4	noun-m	definition, setting	seed	
+مساعدة	مُسَاعَدَة	musaada	4	noun-f	help	seed	
+إرسال	إِرْسَال	irsal|irsaal	4	noun-m	sending	seed	
+إكمال	إِكْمَال	ikmal|ikmaal	3	noun-m	completion	seed	
+إثبات	إِثْبَات	ithbat|ithbaat|isbaat	3	noun-m	proof	seed	
+إسهام	إِسْهَام	isham|ishaam	4	noun-m	contribution	seed	
+إسهامات	إِسْهَامَات	ishamat|ishaamaat	3	noun-m	contributions	seed	
+تواصل	تَوَاصُل	tawasul|tawaasul	4	noun-m	communication	seed	
+اعتماد	اعْتِمَاد	itimad|itimaad	4	noun-m	reliance, adoption	seed	
+اعتبار	اعْتِبَار	itibar|itibaar	4	noun-m	consideration	seed	
+اختلاف	اخْتِلَاف	ikhtilaf|ikhtilaaf	4	noun-m	difference	seed	
+اختلافات	اخْتِلَافَات	ikhtilafat|ikhtilaafaat	3	noun-m	differences	seed	
+اكتشاف	اكْتِشَاف	iktishaf|iktishaaf	4	noun-m	discovery	seed	
+اعتقاد	اعْتِقَاد	itiqad|itiqaad	3	noun-m	belief	seed	
+اتفاق	اتِّفَاق	itifaq|ittifaaq|itifaaq	4	noun-m	agreement	seed	
+اتفاقية	اتِّفَاقِيَّة	itifaqiya|ittifaaqiyya|itifaaqiya	4	noun-f	treaty, agreement	seed	
+اتصال	اتِّصَال	itisal|ittisaal|itisaal	4	noun-m	contact, communication	seed	
+اتصالات	اتِّصَالَات	itisalat|ittisaalaat|itisaalaat	3	noun-m	communications	seed	
+اجتماعات	اجْتِمَاعَات	ijtimaat	3	noun-m	meetings	seed	
+انتقال	انْتِقَال	intiqal|intiqaal	4	noun-m	transition, moving	seed	
+انتشار	انْتِشَار	intishar|intishaar	4	noun-m	spread	seed	
+انتظار	انْتِظَار	intizar|intizaar	3	noun-m	waiting	seed	
+استفادة	اسْتِفَادَة	istifada|istifaada	4	noun-f	benefit	seed	
+استمرار	اسْتِمْرَار	istimrar|istimraar	4	noun-m	continuation	seed	
+اهتمام	اهْتِمَام	ihtimam|ihtimaam	4	noun-m	interest, attention	seed	
+اختيار	اخْتِيَار	ikhtiyar|ikhtiyaar	4	noun-m	choice	seed	
+احتياج	احْتِيَاج	ihtiyaj|ihtiyaaj	3	noun-m	need	seed	
+قول	قَوْل	qawl	4	noun-m	saying	seed	
+كون	كَوْن	kawn	4	noun-m	being, universe	seed	
+قيام	قِيَام	qiyam|qiyaam	4	noun-m	carrying out	seed	
+زيارة	زِيَارَة	ziyara|ziyaara	4	noun-f	visit	seed	
+إشارة	إِشَارَة	ishara|ishaara	4	noun-f	sign, reference	seed	
+إضافة	إِضَافَة	idafa|idaafa|izaafa	4	noun-f	addition	seed	
+رؤية	رُؤْيَة	ruya	4	noun-f	vision, view	seed	
+بناء	بِنَاء	bina|binaa	4	noun-m	building	seed	
+مبنى	مَبْنًى	mabna|mabnaa	3	noun-m	building	seed	
+دعوة	دَعْوَة	dawa	4	noun-f	invitation, call	seed	
+إعطاء	إِعْطَاء	ita|itaa	3	noun-m	giving	seed	
+انتهاء	انْتِهَاء	intiha|intihaa	4	noun-m	end, expiry	seed	
+إعداد	إِعْدَاد	idad|idaad	4	noun-m	preparation	seed	
+إنشاء	إِنْشَاء	insha|inshaa	4	noun-m	establishment	seed	
+نشأة	نَشْأَة	nasha	3	noun-f	origin	seed	
+ولادة	وِلَادَة	wilada|wilaada	3	noun-f	birth	seed	
+مستخدمة	مُسْتَخْدَمَة	mustakhdama	2	adj	used (f.)	seed	
+مكتوب	مَكْتُوب	maktub|maktoob	4	adj	written	seed	
+مكتوبة	مَكْتُوبَة	maktuba|maktooba	3	adj	written (f.)	seed	
+مقروء	مَقْرُوء	maqru|maqroo	2	adj	readable	seed	
+مدروس	مَدْرُوس	madrus|madroos	3	adj	studied, well-planned	seed	
+مدروسة	مَدْرُوسَة	madrusa|madroosa	2	adj	studied, well-planned (f.)	seed	
+معمول	مَعْمُول	mamul|mamool	2	adj	done, in force	seed	
+مقدم	مُقَدَّم	muqadam|muqaddam	3	adj	presented	seed	
+دلالة	دَلَالَة	dalala|dalaala	4	noun-f	significance, indication	seed	
+دلالات	دَلَالَات	dalalat|dalaalaat	3	noun-f	significance, indication (pl.)	seed	
+معظم	مُعْظَم	muzam	4	noun-m	most (of)	seed	
+قلة	قِلَّة	qila|qilla	3	noun-f	scarcity, lack	seed	
+كثرة	كَثْرَة	kathra|kasra	2	noun-f	abundance	seed	
+شبه	شِبْه	shibh	3	noun-m	semi-, quasi-, likeness	seed	
+ضوء	ضَوْء	daw|zaw	4	noun-m	light (في ضوء: in light of)	seed	
+مدى	مَدَى	mada|madaa	4	noun-m	extent, range	seed	
+سبيل	سَبِيل	sabil|sabeel	4	noun-m	way (as in على سبيل المثال)	seed	
+غالبية	غَالِبِيَّة	ghalibiya|ghaalibiyya|ghaalibiya	3	noun-f	majority	seed	
+صعيد	صَعِيد	said|saeed	3	noun-m	level (as in على صعيد)	seed	
+ضرورة	ضَرُورَة	darura|daroora|zaroora	4	noun-f	necessity	seed	
+توظيف	تَوْظِيف	tawzif|tawzeef	3	noun-m	employment, use	seed	
+تنمية	تَنْمِيَة	tanmiya	4	noun-f	development	seed	
+تحصيل	تَحْصِيل	tahsil|tahseel	3	noun-m	attainment	seed	
+دافعية	دَافِعِيَّة	dafiiya|daafiiyya|daafiiya	3	noun-f	motivation	seed	
+دافع	دَافِع	dafi|daafi	3	noun-m	motive	seed	
+اتجاه	اتِّجَاه	itijah|ittijaah|itijaah	4	noun-m	direction, attitude	seed	
+اتجاهات	اتِّجَاهَات	itijahat|ittijaahaat|itijaahaat	3	noun-m	directions, attitudes	seed	
+تغذية	تَغْذِيَة	taghdhiya|taghziya	3	noun-f	feeding (تغذية راجعة: feedback)	seed	
+ختام	خِتَام	khitam|khitaam	3	noun-m	close, end	seed	
+شكر	شُكْر	shukr	4	noun-m	thanks	seed	
+دعم	دَعْم	dam	4	noun-m	support	seed	
+توجيه	تَوْجِيه	tawjih|tawjeeh	3	noun-m	guidance	seed	
+إنجاز	إِنْجَاز	injaz|injaaz	4	noun-m	achievement	seed	
+حمد	حَمْد	hamd	3	noun-m	praise	seed	
+العالمين	الْعَالَمِينَ	alalamin|alaalameen	3	noun-m	the worlds (as in رب العالمين)	seed	
+جو	جَوّ	jaw|jaww	3	noun-m	weather, atmosphere	seed	
+ملف	مَلَفّ	malaf|malaff	4	noun-m	file	seed	
+ملفات	مَلَفَّات	malafat|malaffaat|malafaat	3	noun-m	files	seed	
+حاجات	حَاجَات	hajat|haajaat	3	noun-f	needs	seed	
+فضل	فَضْل	fadl|fazl	3	noun-m	favor, merit	seed	
+علاوة	عِلَاوَة	ilawa|ilaawa	3	noun-f	addition (علاوة على: besides)	seed	
+تقويم	تَقْوِيم	taqwim|taqweem	4	noun-m	evaluation, calendar	seed	
+متطلبات	مُتَطَلَّبَات	mutatalabat|mutatallabaat|mutatalabaat	3	noun-f	requirements	seed	
+ركيزة	رَكِيزَة	rakiza|rakeeza	2	noun-f	pillar	seed	
+ركائز	رَكَائِز	rakaiz|rakaaiz	2	noun-f	pillars	seed	
+عقد	عَقْد	aqd	3	noun-m	decade, contract	seed	
+عقود	عُقُود	uqud|uqood	2	noun-m	decades, contracts	seed	
+تمثيل	تَمْثِيل	tamthil|tamtheel|tamseel	3	noun-m	representation	seed	
+أهل	أَهْل	ahl	4	noun-m	family, people	seed	
+عفو	عَفْو	afw	3	noun-m	pardon	seed	
+صالح	صَالِح	salih|saalih	3	adj	good, benefit (لصالح: in favor of)	seed	
+صالحة	صَالِحَة	saliha|saaliha	2	adj	good, benefit (لصالح: in favor of) (f.)	seed	
+قائم	قَائِم	qaim|qaaim	4	adj	existing, based on	seed	
+قائمة	قَائِمَة	qaima|qaaima	3	adj	existing, based on (f.)	seed	
+آت	آتٍ	atin|aatin	2	adj	coming	seed	
+آتية	آتِيَة	atiya|aatiya	3	adj	following (f., with ال)	seed	
+أغلب	أَغْلَب	aghlab	3	adj	most	seed	
+مقترح	مُقْتَرَح	muqtarah	4	adj	proposed, proposal	seed	
+مقترحة	مُقْتَرَحَة	muqtaraha	3	adj	proposed, proposal (f.)	seed	
+تدريبي	تَدْرِيبِيّ	tadribi|tadreebi	4	adj	training (adj.)	seed	
+تدريبية	تَدْرِيبِيَّة	tadribiya|tadreebiyya|tadreebiya	3	adj	training (adj.) (f.)	seed	
+جزيل	جَزِيل	jazil|jazeel	2	adj	abundant (as in الشكر الجزيل)	seed	
+حار	حَارّ	har|haarr|haar	3	adj	hot	seed	
+حارة	حَارَّة	hara|haarra|haara	2	adj	hot (f.)	seed	
+بارد	بَارِد	barid|baarid	3	adj	cold	seed	
+باردة	بَارِدَة	barida|baarida	2	adj	cold (f.)	seed	
+راجعة	رَاجِعَة	rajia|raajia	2	adj	returning, referring (f.)	seed	
+عشوائي	عَشْوَائِيّ	ashwai|ashwaai	3	adj	random	seed	
+عشوائية	عَشْوَائِيَّة	ashwaiya|ashwaaiyya|ashwaaiya	2	adj	random (f.)	seed	
+فرعي	فَرْعِيّ	fari	3	adj	sub-, secondary	seed	
+فرعية	فَرْعِيَّة	fariya|fariyya	2	adj	sub-, secondary (f.)	seed	
+ضابط	ضَابِط	dabit|daabit|zaabit	3	adj	controlling, officer	seed	
+ضابطة	ضَابِطَة	dabita|daabita|zaabita	2	adj	controlling, officer (f.)	seed	
+قبلي	قَبْلِيّ	qabli	3	adj	pre- (as in pre-test)	seed	also قَبَلِيّ (tribal)
+قبلية	قَبْلِيَّة	qabliya|qabliyya	2	adj	pre- (as in pre-test) (f.)	seed	
+بعدي	بَعْدِيّ	badi	3	adj	post- (as in post-test)	seed	
+بعدية	بَعْدِيَّة	badiya|badiyya	2	adj	post- (as in post-test) (f.)	seed	
+مماثل	مُمَاثِل	mumathil|mumaathil|mumaasil	3	adj	similar	seed	
+مماثلة	مُمَاثِلَة	mumathila|mumaathila|mumaasila	2	adj	similar (f.)	seed	
+مستقبلي	مُسْتَقْبَلِيّ	mustaqbali	3	adj	future (adj.)	seed	
+مستقبلية	مُسْتَقْبَلِيَّة	mustaqbaliya|mustaqbaliyya	2	adj	future (adj.) (f.)	seed	
+أجنبي	أَجْنَبِيّ	ajnabi	4	adj	foreign	seed	
+أجنبية	أَجْنَبِيَّة	ajnabiya|ajnabiyya	3	adj	foreign (f.)	seed	
+ذكي	ذَكِيّ	dhaki|zaki	3	adj	smart, intelligent	seed	
+ذكية	ذَكِيَّة	dhakiya|dhakiyya|zakiya	2	adj	smart, intelligent (f.)	seed	
+يومي	يَوْمِيّ	yawmi	3	adj	daily	seed	
+يومية	يَوْمِيَّة	yawmiya|yawmiyya	2	adj	daily (f.)	seed	
+مكون	مُكَوَّن	mukawan|mukawwan	3	adj	made up of	seed	also مُكَوِّن (component)
+مكونة	مُكَوَّنَة	mukawana|mukawwana	2	adj	made up of (f.)	seed	
+آسف	آسِف	asif|aasif	3	adj	sorry	seed	
+آسفة	آسِفَة	asifa|aasifa	2	adj	sorry (f.)	seed	
+سواء	سَوَاء	sawa|sawaa	4	part	whether, equal	seed	
+ضمن	ضِمْنَ	dimna|zimna	4	prep	within	seed	
+مرحبا	مَرْحَبًا	marhaban|marhaba	3	intj	hello	seed	
+أهلا	أَهْلًا	ahlan|ahla	3	intj	welcome	seed	
+تفضل	تَفَضَّلْ	tafaddal|tfaddal	2	intj	please, go ahead	seed	
+أرجو	أَرْجُو	arju|arjoo	4	verb	I hope, please	seed	
+يتمثل	يَتَمَثَّلُ	yatamathal|yatamaththal|yatamasal|yatamathalu	3	verb	consist in, be represented (present: he)	seed	
+تمثلت	تَمَثَّلَتْ	tamathalat|tamaththalat|tamasalat|tamathalt|tamaththalt	2	verb	consist in, be represented (past: she)	seed	also تَمَثَّلْتُ: consist in, be represented (past: I, you)
+تتمثل	تَتَمَثَّلُ	tatamathal|tatamaththal|tatamasal|tatamathalu	2	verb	consist in, be represented (present: she, you)	seed	
+أتمثل	أَتَمَثَّلُ	atamathal|atamaththal|atamasal|atamathalu	2	verb	consist in, be represented (present: I)	seed	
+نتمثل	نَتَمَثَّلُ	natamathal|natamaththal|natamasal|natamathalu	2	verb	consist in, be represented (present: we)	seed	
+سعى	سَعَى	saa	3	verb	strive (past: he)	seed	
+يسعى	يَسْعَى	yasa|yasaa	3	verb	strive (present: he)	seed	
+تسعى	تَسْعَى	tasa|tasaa	2	verb	strive (present: she, you)	seed	
+أسعى	أَسْعَى	asa|asaa	2	verb	strive (present: I)	seed	
+نسعى	نَسْعَى	nasa|nasaa	2	verb	strive (present: we)	seed	
+ولي	وَلِيَ	wali|walee|waliya	4	verb	follow (كما يلي: as follows) (past: he)	seed	
+يلي	يَلِي	yali|yalee	4	verb	follow (كما يلي: as follows) (present: he)	seed	
+يتقدم	يَتَقَدَّمُ	yataqadam|yataqaddam|yataqadamu|yataqaddamu	3	verb	advance, apply (present: he)	seed	
+تقدمت	تَقَدَّمَتْ	taqadamat|taqaddamat|taqadamt|taqaddamt|taqadamtu	2	verb	advance, apply (past: she)	seed	also تَقَدَّمْتُ: advance, apply (past: I, you)
+تتقدم	تَتَقَدَّمُ	tataqadam|tataqaddam|tataqadamu|tataqaddamu	2	verb	advance, apply (present: she, you)	seed	
+أتقدم	أَتَقَدَّمُ	ataqadam|ataqaddam|ataqadamu|ataqaddamu	2	verb	advance, apply (present: I)	seed	
+نتقدم	نَتَقَدَّمُ	nataqadam|nataqaddam|nataqadamu|nataqaddamu	2	verb	advance, apply (present: we)	seed	
+أوضحت	أَوْضَحَتْ	awdahat|awzahat|awdaht|awzaht|awdahtu	2	verb	make clear (past: she)	seed	also أَوْضَحْتُ: make clear (past: I, you)
+وظف	وَظَّفَ	wazaf|wazzaf|wazafa|wazzafa	3	verb	employ, use (past: he)	seed	
+يوظف	يُوَظِّفُ	yuwazif|yuwazzif|yuwazifu|yuwazzifu	3	verb	employ, use (present: he)	seed	
+وظفت	وَظَّفَتْ	wazafat|wazzafat|wazaft|wazzaft|wazaftu	2	verb	employ, use (past: she)	seed	also وَظَّفْتُ: employ, use (past: I, you)
+توظف	تُوَظِّفُ	tuwazif|tuwazzif|tuwazifu|tuwazzifu	2	verb	employ, use (present: she, you)	seed	
+أوظف	أُوَظِّفُ	uwazif|uwazzif|uwazifu|uwazzifu	2	verb	employ, use (present: I)	seed	
+نوظف	نُوَظِّفُ	nuwazif|nuwazzif|nuwazifu|nuwazzifu	2	verb	employ, use (present: we)	seed	
+سعت	سَعَتْ	saat	3	verb	she strove	seed	
+تلي	تَلِي	tali|talee	3	verb	follows (f.)	seed	
+مرتين	مَرَّتَيْنِ	maratayni|marratayni	4	noun-f	twice	seed	
+سنتين	سَنَتَيْنِ	sanatayni	3	noun-f	two years (after a verb or preposition)	seed	
+ساعتين	سَاعَتَيْنِ	saatayni	3	noun-f	two hours (after a verb or preposition)	seed	
+عزيز	عَزِيز	aziz|azeez	2	adj	dear, Aziz (as in عبد العزيز)	seed	
+مرتان	مَرَّتَانِ	maratani|marrataani|marataani	3	noun-f	twice (as subject)	seed	
+سنتان	سَنَتَانِ	sanatani|sanataani	3	noun-f	two years	seed	
+ساعتان	سَاعَتَانِ	saatani|saataani	3	noun-f	two hours	seed	

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Markooj itself (the editor)
+    url: https://github.com/datakeen/markooj/issues
+    about: Problems or ideas about the Markooj app go to its own repository.
+  - name: Support the language work, or send a message
+    url: https://tally.so/r/7XbpbP
+    about: A short form to get in touch, offer help as a reviewer, or support the work.

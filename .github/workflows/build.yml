@@ -1,0 +1,55 @@
+# Checks every language pack and builds the zips on each pull request and push.
+# The zips are attached to the run as an artifact named "language-packs" (they are not published from here).
+name: Check and build
+
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Keep downloaded word lists between runs
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: sources-${{ hashFiles('packs/*/pack.json') }}
+          restore-keys: sources-
+
+      - name: Check the packs (words, rules, examples)
+        run: npm run check
+
+      - name: Test the build tools
+        run: npm test
+
+      - name: Build the packs
+        run: npm run build
+
+      - name: Attach the built packs to this run
+        uses: actions/upload-artifact@v4
+        with:
+          name: language-packs
+          path: dist/
+          if-no-files-found: error
+          retention-days: 30

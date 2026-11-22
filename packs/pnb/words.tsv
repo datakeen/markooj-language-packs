@@ -1,0 +1,1625 @@
+word	aarab	roman	freq	pos	meaning	status	note
+میں	مَیں	main|mein|mai	5	pron	I	seed	same spelling as Urdu میں "in"; Punjabi says وچ for "in"
+توں	تُوں	tu|toon|ton	5	pron	you (singular, informal) | from	seed	two readings: tūṃ "you" (تُوں) and toṃ "from" (توں, a postposition)
+تسیں	تُسیں	tusi|tussi|tusin	5	pron	you (plural or polite)	seed	literary spelling; تسی is also common
+تسی	تُسی	tusi|tussi	4	pron	you (plural or polite)	seed	common spelling of تسیں
+اسیں	اَسیں	asi|assi|asin	5	pron	we	seed	literary spelling; اسی is also common
+اسی	اَسی	asi|assi	4	pron	we | eighty	seed	two readings: spoken spelling of اسیں "we", and the number 80
+اوہ		oh|o|uh	5	pron	he, she, it, that, they	seed	also written او
+او		o|oh	4	pron	he, she, that | O (when calling someone) | are (spoken, "you are")	seed	short spelling of اوہ; also the spoken form of ہو "(you) are"
+ایہ		eh|ih|ae	5	pron	this, he, she, it	seed	also written ایہہ
+ایہہ		eh|ih	4	pron	this, he, she, it	seed	variant spelling of ایہ
+ایس		es|is|ais	4	pron	this (before a postposition or noun)	seed	oblique of ایہ, as in ایس گل
+اوس		os|us	4	pron	that (before a postposition or noun)	seed	oblique of اوہ, as in اوس ویلے
+مینوں		mainu|menu|mainoon	5	pron	to me, me	seed	
+تینوں		tainu|tenu	4	pron	to you (singular), you	seed	
+سانوں		sanu|saanu	4	pron	to us, us	seed	
+تہانوں	تُہانوں	tuhanu|tuhaanu|tanu	4	pron	to you (plural or polite), you	seed	
+اوہنوں		ohnu|onu|ohnoon	4	pron	to him, to her, him, her	seed	
+ایہنوں		ehnu|inu	3	pron	to him, to her, to this one	seed	
+اوہناں		ohnan|ohna|unhan	4	pron	they, them (before a postposition)	seed	also written انہاں or اونہاں
+ایہناں		ehnan|ehna|inhan	3	pron	these, them (before a postposition)	seed	
+انہاں	اِنہاں	inhan|unhan	3	pron	these | those, them (before a postposition)	seed	common spelling for both ایہناں and اوہناں; other reading: اُنہاں
+میرا		mera	5	pron	my (m)	seed	shared with Urdu
+میری		meri	5	pron	my (f)	seed	shared with Urdu
+میرے		mere|meray	5	pron	my (m pl, or before a postposition)	seed	shared with Urdu
+میریاں		merian|meriyan	3	pron	my (f pl)	seed	
+تیرا		tera	4	pron	your (singular, m)	seed	shared with Urdu
+تیری		teri	4	pron	your (singular, f)	seed	shared with Urdu
+تیرے		tere|teray	4	pron	your (singular, m pl)	seed	shared with Urdu
+تیریاں		terian|teriyan	2	pron	your (singular, f pl)	seed	
+ساڈا		sada|saada	5	pron	our (m)	seed	
+ساڈی		sadi|saadi	5	pron	our (f)	seed	
+ساڈے		sade|saade|saday	5	pron	our (m pl)	seed	
+ساڈیاں		sadian|saadiyan	3	pron	our (f pl)	seed	
+تہاڈا	تُہاڈا	tuhada|tuhaada	4	pron	your (plural or polite, m)	seed	
+تہاڈی	تُہاڈی	tuhadi|tuhaadi	4	pron	your (plural or polite, f)	seed	
+تہاڈے	تُہاڈے	tuhade|tuhaday	4	pron	your (plural or polite, m pl)	seed	
+تہاڈیاں	تُہاڈیاں	tuhadian|tuhadiyan	2	pron	your (plural or polite, f pl)	seed	
+اوہدا		ohda|odda	4	pron	his, her, its (m)	seed	
+اوہدی		ohdi|oddi	4	pron	his, her, its (f)	seed	
+اوہدے		ohde|ohday	4	pron	his, her, its (m pl)	seed	
+ایہدا		ehda|ihda	3	pron	his, her, of this (m)	seed	
+ایہدی		ehdi|ihdi	3	pron	his, her, of this (f)	seed	
+ایہدے		ehde|ihde	3	pron	his, her, of this (m pl)	seed	
+اپݨا		apna|aapna	5	pron	own, one's own (m)	seed	also written اپنا (as in Urdu) and آپݨا
+اپݨی		apni|aapni	5	pron	own, one's own (f)	seed	also written اپنی
+اپݨے		apne|apnay	5	pron	own, one's own (m pl)	seed	also written اپنے
+اپݨیاں		apnian|apniyan	3	pron	own, one's own (f pl)	seed	also written اپنیاں
+آپ		aap|ap	4	pron	self, oneself | you (respectful)	seed	Punjabi uses آپ mostly for "self"; "you (respectful)" is from Urdu
+کوئی		koi	5	pron	someone, anyone, some	seed	shared with Urdu
+کسے	کِسے	kise|kisay	4	pron	someone, anyone (before a postposition)	seed	
+کجھ	کُجھ	kujh|kuj|kuch	5	pron	some, something, a little	seed	
+سب		sab	5	pron	all, everyone	seed	shared with Urdu
+سبھ		sabh	3	pron	all, everyone	seed	older and literary form of سب
+جو		jo	5	pron	who, which, that (relative)	seed	shared with Urdu
+جس	جِس	jis	4	pron	whom, which (relative, before a postposition)	seed	shared with Urdu
+جنہاں	جِنہاں	jinhan|jinha	3	pron	whom, which (relative plural)	seed	
+جیہڑا		jehra|jihra	4	pron	who, which (relative, m)	seed	
+جیہڑی		jehri|jihri	4	pron	who, which (relative, f)	seed	
+جیہڑے		jehre|jehray|jihre	4	pron	who, which (relative, m pl)	seed	
+کیہڑا		kehra|kihra	4	pron	which? (m)	seed	
+کیہڑی		kehri|kihri	4	pron	which? (f)	seed	
+کیہڑے		kehre|kehray|kihre	4	pron	which? (m pl)	seed	
+کون		kaun|kon|kaon	5	pron	who?	seed	shared with Urdu; some writers use کوݨ
+کس	کِس	kis	3	pron	whom? which? (before a postposition)	seed	shared with Urdu
+خود		khud	4	pron	self, oneself	seed	shared with Urdu
+اے		ae|ay|e|hai	5	verb	is	seed	spoken form of ہے; both are written in Punjabi
+ہے		hai|hay|ae	5	verb	is	seed	shared with Urdu; common in formal Punjabi prose
+ہاں		han|haan	5	verb	am (I am), are (we are) | yes	seed	shared with Urdu
+آں		aan|an	4	verb	am, are (we are)	seed	spoken form of ہاں, written after a verb: میں جاندا آں
+ایں		ain|en	4	verb	are (you are, singular)	seed	spoken form of ہیں: توں کتھے ایں
+ہیں		hain|hen	4	verb	are (you are, singular) | are (in Urdu, plural)	seed	same spelling as the Urdu plural ہیں
+ہو		ho	5	verb	are (you are, plural or polite) | be, become (stem of ہوݨا)	seed	
+ہن		han	4	verb	are (they are) | now	seed	formal Punjabi for "they are" (اوہ آئے ہن); also a common spelling of ہُݨ "now"
+نیں		nen|nain	4	verb	are (they are, spoken)	seed	as in اوہ آئے نیں; formal writing often uses ہن
+سی		si|see	5	verb	was, were	seed	
+سن		san	4	verb	were (they were)	seed	same spelling as Urdu سن "year"
+ساں		san|saan	3	verb	was (I was), were (we were)	seed	
+ہووے		hove|hovay|howe	4	verb	may be, should be (subjunctive)	seed	
+ہوون		hovan|howan	3	verb	may be (they)	seed	
+ہوواں		hovan|howan	2	verb	may I be	seed	
+گا		ga	5	part	will (m sg, future marker)	seed	written apart in Shahmukhi: کراں گا
+گی		gi	5	part	will (f, future marker)	seed	shared with Urdu
+گے		ge|gay	5	part	will (m pl, future marker)	seed	shared with Urdu
+گیاں		gian|giyan	3	part	will (f pl, future marker)	seed	
+دا		da	5	postp	of (m sg)	seed	
+دی		di|dee	5	postp	of (f)	seed	
+دے		de|day	5	postp	of (m pl, or before a postposition) | give (stem of دیݨا)	seed	shared with Urdu
+دیاں		dian|diyan	4	postp	of (f pl)	seed	
+نوں		nu|noon|nun	5	postp	to (marks the object) | nine	seed	nūṃ "to" and nauṃ "nine" share this spelling
+نے		ne|nay	5	postp	(marks the doer in the past tense)	seed	shared with Urdu
+وچ	وِچ	vich|wich	5	postp	in, inside	seed	
+وچوں	وِچوں	vichon|wichon|vicho	4	postp	from inside, out of, among	seed	
+اتے	اَتے	ate|atay|utte|utay	4	conj	and (formal) | on, upon	seed	two readings: ate "and" and utte "on"; other reading: اُتے
+تے		te|tay|tey	5	conj	and | on	seed	both readings are very common
+اتوں	اُتوں	utton|uton	3	postp	from above, from on top of	seed	
+نال		naal|nal	5	postp	with, along with	seed	
+نالوں		nalon|naalon	4	postp	than, compared with	seed	
+لئی		lai|layi	5	postp	for | took (f)	seed	lai "for" and laī "took (f)" share this spelling
+واسطے		waste|wastay|vaste	4	postp	for, for the sake of	seed	
+کول		kol	4	postp	near, with (in possession)	seed	
+کولوں		kolon	3	postp	from (a person)	seed	
+تک		tak	4	postp	until, up to	seed	shared with Urdu
+بارے		bare|baray	4	postp	about	seed	shared with Urdu
+اندر	اَندر	andar	4	postp	inside	seed	shared with Urdu
+اندروں	اَندروں	andron	2	postp	from inside	seed	
+باہر		bahar|baahar	4	postp	outside	seed	shared with Urdu
+باہروں		bahron	2	postp	from outside	seed	
+اگے	اَگے	agge|aage|agay	4	postp	ahead, in front, further	seed	
+اگوں	اَگوں	aggon|agon	3	adv	in reply, from the front, from now on	seed	
+پچھے	پِچھے	pichhe|pichhay	4	postp	behind, after	seed	
+پچھوں	پِچھوں	pichhon	3	adv	afterwards, from behind	seed	
+مگروں	مَگروں	magron	3	postp	after, afterwards	seed	
+بعد		baad|bad	4	postp	after	seed	shared with Urdu
+پہلاں		pehlan|pehlaan	5	adv	before, first, earlier	seed	
+تھلے	تھَلّے	thalle|thallay	4	postp	under, below	seed	
+ول	وَل	val|wal	4	postp	towards	seed	
+ولوں	وَلوں	valon|walon	4	postp	by, on behalf of, from the side of	seed	as in حکومت ولوں
+بناں	بِناں	bina|binan	3	postp	without	seed	
+بغیر		baghair|bagair	3	postp	without	seed	shared with Urdu
+ورگا	وَرگا	varga|warga	4	postp	like, similar to (m)	seed	
+ورگی	وَرگی	vargi|wargi	4	postp	like, similar to (f)	seed	
+ورگے	وَرگے	varge|warge|wargay	4	postp	like, similar to (m pl)	seed	
+وانگ		vang|wang	3	postp	like, in the manner of	seed	
+وانگوں		vangon|wangon	3	postp	like, in the manner of	seed	
+جیہا		jeha|jiha	3	postp	like, such (m)	seed	
+جیہی		jehi|jihi	3	postp	like, such (f)	seed	
+جیہے		jehe|jihe	3	postp	like, such (m pl)	seed	
+راہیں		raheen|rahin	3	postp	through, by means of	seed	
+کارن		karan|kaaran	3	postp	because of | reason	seed	
+مطابق		mutabiq	4	postp	according to	seed	shared with Urdu
+خلاف		khilaf	3	postp	against	seed	shared with Urdu
+دوالے		duale|dwale	2	postp	around	seed	
+نیڑے		nere|neray	3	postp	near	seed	
+ساہمݨے		samne|saahmne	3	postp	in front of, opposite	seed	also written سامنے
+وچکار	وِچکار	vichkar|wichkar	3	postp	between, in the middle	seed	
+وچالے	وِچالے	vichale|wichale	2	postp	between, among	seed	
+ذریعے		zariye|zariay	4	postp	by means of, through	seed	shared with Urdu
+علاوہ		ilawa|alawa	4	postp	besides, apart from	seed	shared with Urdu
+بجائے		bajaye|bajae	3	postp	instead of	seed	shared with Urdu
+باوجود		bawajood	3	postp	despite	seed	shared with Urdu
+متعلق		mutaliq|mutalliq	3	postp	about, concerning	seed	shared with Urdu
+مقابلے		muqable|muqablay	3	postp	compared with | competitions	seed	shared with Urdu
+پر		par	5	conj	but | on (in Urdu)	seed	shared with Urdu
+یا		ya	5	conj	or	seed	
+کہ		ke|keh|ki	5	conj	that	seed	
+پئی		pai	3	conj	that (introducing speech) | lay, fell (f)	seed	spoken: اوہنے آکھیا پئی
+جے		je|jay	5	conj	if	seed	
+جیکر		jekar	3	conj	if	seed	
+تاں		tan|taan	5	conj	then, so (also adds emphasis)	seed	
+جد	جَد	jad	3	conj	when (relative)	seed	
+جدوں	جَدوں	jadon	4	conj	when (relative)	seed	
+تدوں	تَدوں	tadon	2	adv	then, at that time	seed	
+اودوں		odon|udon	3	adv	then, at that time	seed	
+بھاویں		bhaven|bhawain	3	conj	although, whether	seed	
+نالے		nale|naale|nalay	3	conj	and also, besides	seed	
+سگوں	سَگوں	sagon	2	conj	rather, on the contrary	seed	
+بلکہ		balke|balkay	4	conj	but rather	seed	shared with Urdu
+فیر		fer|pher|phir	5	adv	then, again	seed	spoken spelling; پھر is also common
+پھر		phir|fir	4	adv	then, again	seed	shared with Urdu
+ورنہ		warna|varna	3	conj	otherwise	seed	shared with Urdu
+تاکہ		taake|takay	3	conj	so that	seed	shared with Urdu
+یعنی		yani|yaani	4	conj	that is, namely	seed	
+کیونکہ		kyunke|kiyunke	4	conj	because	seed	shared with Urdu; Punjabi also says کیوں جے
+جبکہ		jabke	3	conj	while, whereas	seed	shared with Urdu
+حالانکہ		halanke|halaanke	3	conj	although	seed	shared with Urdu
+چنانچہ		chunanche	2	conj	therefore, so	seed	shared with Urdu
+لہذا	لہٰذا	lihaza	3	conj	therefore	seed	also written لہٰذا, with the small alef
+البتہ		albatta	3	conj	however	seed	shared with Urdu
+بہرحال		beharhaal|baharhal	3	adv	anyway, in any case	seed	shared with Urdu
+نہ		na	5	part	not, nor	seed	shared with Urdu
+ناں		naan|nan|na	5	noun-m	name | no, not	seed	nāṃ "name" and nā "not" share this spelling
+نہیں	نَہیں	nahi|nahin	5	part	no, not	seed	shared with Urdu
+نئیں		nai|naeen|nahin	4	part	no, not	seed	spoken spelling of نہیں
+وی		vi|wi|bhi	5	part	also, too, even	seed	
+ای		ee|i	5	part	only, just, very (adds emphasis)	seed	written ای in Pakistani Punjabi; ہی is also used
+ہی		hi|hee	4	part	only, just (adds emphasis)	seed	shared with Urdu
+جی		ji|jee	5	part	yes, sir/madam (respect) | heart, mind	seed	shared with Urdu
+آہو		aaho|aho	3	part	yes (spoken)	seed	
+بس		bas	4	part	enough, just, only | bus	seed	shared with Urdu
+ویسے		waise|vaise|waisay	3	adv	by the way, anyway	seed	shared with Urdu
+شاید		shayad	3	adv	perhaps	seed	shared with Urdu
+ضرور		zaroor|zarur	4	adv	surely, certainly	seed	shared with Urdu
+بالکل		bilkul	4	adv	completely, exactly	seed	shared with Urdu
+صرف		sirf	5	adv	only	seed	shared with Urdu
+کاش		kaash|kash	2	part	if only	seed	shared with Urdu
+کی		ki|kee	5	pron	what? | (marks a yes/no question)	seed	same spelling as Urdu کی "of (f)"
+کیہ		ki|keh	4	pron	what?	seed	also written کیہہ
+کیوں		kyon|kiyun|kiun	5	adv	why?	seed	shared with Urdu
+کیویں		kiwen|kiven|kive	4	adv	how?	seed	
+کتھے	کِتھے	kithe|kithay	5	adv	where?	seed	
+کتھوں	کِتھوں	kithon	3	adv	from where?	seed	
+کدھر	کِدھر	kidhar	3	adv	which way? where to?	seed	shared with Urdu
+کدوں	کَدوں	kadon|kado	4	adv	when?	seed	
+کنا	کِنّا	kinna|kina	4	adv	how much? how many? (m)	seed	
+کنی	کِنّی	kinni|kini	4	adv	how much? how many? (f)	seed	
+کنے	کِنّے	kinne|kinnay	4	adv	how many? (m pl)	seed	
+ایتھے		ithe|aithe|ethe|aithay	5	adv	here	seed	
+اوتھے		othe|uthe|othay	5	adv	there	seed	
+جتھے	جِتھے	jithe|jithay	4	adv	where (relative)	seed	
+ایتھوں		ithon|aithon	3	adv	from here	seed	
+اوتھوں		othon|uthon	3	adv	from there	seed	
+جتھوں	جِتھوں	jithon	2	adv	from where (relative)	seed	
+ایدھر		idhar|edhar	4	adv	this way, over here	seed	
+اودھر		udhar|odhar	4	adv	that way, over there	seed	
+ہݨ	ہُݨ	hun|hunn	5	adv	now	seed	also written ہن
+ہݨے	ہُݨے	hune|hunay	3	adv	just now, right now	seed	also written ہنے
+اج	اَج	aj|ajj	5	adv	today	seed	
+کل	کَل	kal	5	adv	yesterday, tomorrow	seed	shared with Urdu
+پرسوں		parson|parsun	3	adv	the day after tomorrow, the day before yesterday	seed	shared with Urdu
+اجے	اَجے	aje|ajay	4	adv	yet, still	seed	
+ہمیشہ		hamesha	4	adv	always	seed	shared with Urdu
+سدا		sada|sadaa	3	adv	always, forever	seed	
+کدی	کَدی	kadi	4	adv	ever, sometimes	seed	
+کدے	کَدے	kade|kaday	4	adv	ever, sometimes	seed	
+اکثر		aksar	3	adv	often	seed	shared with Urdu
+روز		roz	4	adv	daily, every day	seed	
+چھیتی		chheti|cheti	3	adv	quickly, soon	seed	
+جلدی		jaldi	4	adv	quickly, hurry	seed	shared with Urdu
+ہولی		holi|hauli	3	adv	slowly, softly	seed	same spelling as the festival Holi
+بہت		bahut|bohat|bohot	5	adv	very, many, a lot	seed	shared with Urdu
+ڈاہڈا		dahda|daadha	3	adj	strong, severe, very (m)	seed	
+ذرا		zara	4	adv	a little, just	seed	shared with Urdu
+ہور		hor	5	adj	more, other, else	seed	
+ودھ	وَدھ	vadh|wadh	4	adv	more, greater	seed	
+گھٹ	گھَٹ	ghatt|ghat	4	adv	less, fewer	seed	
+انج	اِنج	inj	4	adv	like this, in this way	seed	
+اینویں		aiven|aiwen|enven	3	adv	for no reason, just like that	seed	
+ٹھیک		theek|thik	5	adj	right, fine, correct	seed	
+فورا	فوراً	foran	3	adv	immediately	seed	shared with Urdu
+آخر		akhir|aakhir	4	adv	finally, in the end | end	seed	
+آخرکار		akhirkar	2	adv	at last, finally	seed	shared with Urdu
+واپس		wapas|vapas	4	adv	back	seed	
+اکٹھے		ikatthe|akatthe|ikathay	3	adv	together	seed	shared with Urdu
+رل	رَل	ral	3	adv	together (in رل کے, رل مل)	seed	
+وکھ	وَکھ	vakh|wakh	3	adv	apart, separate	seed	
+سویرے		savere|sawere|saweray	3	adv	in the morning, early	seed	
+راتیں		raatin|ratin	2	adv	at night, last night	seed	
+قریب		qareeb|kareeb	3	adv	near, about	seed	shared with Urdu
+تقریبا	تقریباً	taqreeban	4	adv	about, approximately	seed	shared with Urdu
+کافی		kaafi|kafi	4	adv	quite, enough	seed	shared with Urdu
+کلا	کَلّا	kalla	3	adj	alone (m)	seed	
+کلی	کَلّی	kalli	2	adj	alone (f) | bud (کلی)	seed	
+ایڈا		eda|aida	3	adj	so big, so much (m)	seed	
+اینا		ena|aina	4	adj	this much, so much (m)	seed	
+اینی		eni|aini	3	adj	this much, so much (f)	seed	
+اینے		ene|ainay	3	adj	this many, so many (m pl)	seed	
+اونا		ona|una	3	adj	that much (m)	seed	
+جنا	جِنّا	jinna	3	adj	as much as (m)	seed	
+مثلا	مثلاً	maslan	3	adv	for example	seed	shared with Urdu
+یقینا	یقیناً	yaqeenan	3	adv	certainly	seed	shared with Urdu
+خاص		khaas|khas	4	adj	special, particular	seed	shared with Urdu
+عام		aam	4	adj	common, general, ordinary	seed	shared with Urdu
+اک	اِک	ik|ikk|aik	5	num	one	seed	Urdu writes ایک
+دو		do	5	num	two	seed	shared with Urdu
+تن	تِنّ	tinn|tin	4	num	three	seed	
+چار		char|chaar	4	num	four	seed	shared with Urdu
+پنج	پَنج	panj	4	num	five	seed	
+چھے		chhe|che|chay	4	num	six	seed	
+ست	سَتّ	satt|sat	4	num	seven	seed	
+اٹھ	اَٹھّ	atth|ath|uth	4	num	eight | rise, get up (اُٹھ)	seed	other reading: اُٹھ
+دس	دَس	das|dass	4	num	ten | tell (stem of دسݨا) | appear (دِس)	seed	other reading: دِس
+یاراں		yaran|yaaraan	3	num	eleven	seed	Pakistani usage; Indian Punjabi says گیاراں
+باراں		baran|baaraan	3	num	twelve	seed	
+تیراں		teran|tairan	3	num	thirteen	seed	
+چوداں		chodan|chaudan	3	num	fourteen	seed	
+پندراں		pandran	3	num	fifteen	seed	
+سولاں		solan	3	num	sixteen	seed	
+ستاراں		sataran	3	num	seventeen	seed	
+اٹھاراں		attharan|atharan	3	num	eighteen	seed	
+ویہہ		veeh|vih|wih	3	num	twenty	seed	
+تیہہ		teeh|tih	3	num	thirty	seed	
+چالی		chali|chaali	3	num	forty	seed	
+پنجاہ		panjah|panjaah	3	num	fifty	seed	
+سٹھ	سَٹھ	satth|sath	3	num	sixty	seed	
+ستر	سَتّر	sattar	3	num	seventy	seed	shared with Urdu
+سو		sau|so	4	num	hundred | so, therefore	seed	shared with Urdu
+ہزار		hazar|hazaar	4	num	thousand	seed	shared with Urdu
+لکھ	لَکھ	lakh|likh	4	num	one hundred thousand (lakh) | write (stem of لکھݨا)	seed	two readings: lakh and likh; other reading: لِکھ
+کروڑ		karor|crore	3	num	ten million (crore)	seed	shared with Urdu
+ارب		arab	3	num	one billion (arab)	seed	shared with Urdu
+صفر		sifar|sifr	3	num	zero | Safar (second Islamic month)	seed	shared with Urdu
+ادھا	اَدّھا	addha|adha	3	num	half (m)	seed	
+ادھی	اَدّھی	addhi|adhi	3	num	half (f)	seed	
+پہلا		pehla	5	num	first (m)	seed	shared with Urdu
+پہلی		pehli	5	num	first (f)	seed	shared with Urdu
+پہلے		pehle|pehlay	5	num	first (m pl) | before, earlier	seed	shared with Urdu
+دوجا		dooja|duja	4	num	second, other (m)	seed	
+دوجی		dooji|duji	4	num	second, other (f)	seed	
+دوجے		dooje|duje|doojay	4	num	second, other (m pl)	seed	
+تیجا		teeja|tija	3	num	third (m)	seed	
+تیجی		teeji|tiji	3	num	third (f)	seed	
+تیجے		teeje|tije	3	num	third (m pl)	seed	
+چوتھا		chautha|chotha	3	num	fourth (m)	seed	shared with Urdu
+چوتھی		chauthi|chothi	3	num	fourth (f)	seed	shared with Urdu
+پنجواں		panjwan|panjvan	2	num	fifth (m)	seed	
+دسواں		daswan|dasvan	2	num	tenth (m)	seed	shared with Urdu
+فیصد		fisad|feesad	4	num	percent	seed	shared with Urdu
+کئی		kai|kayi	4	adj	several, many	seed	shared with Urdu
+دن		din	5	noun-m	day	seed	shared with Urdu
+سوموار		somwar|somvaar	3	noun-m	Monday	seed	Pakistani usage; پیر is also said
+منگل		mangal	3	noun-m	Tuesday	seed	shared with Urdu
+بدھ	بُدھ	budh|buddh	3	noun-m	Wednesday	seed	shared with Urdu
+جمعرات		jumerat|jumeraat	3	noun-f	Thursday	seed	Indian Punjabi says ویروار
+جمعہ		juma|jumma	3	noun-m	Friday	seed	shared with Urdu
+ہفتہ		hafta	4	noun-m	Saturday | week	seed	shared with Urdu
+اتوار		itwar|atwar	3	noun-m	Sunday	seed	shared with Urdu
+جنوری		january|janvari	3	name	January	seed	
+فروری		february|farvari	3	name	February	seed	
+مارچ		march	3	name	March	seed	
+اپریل		april	3	name	April	seed	
+مئی		may|mai	3	name	May	seed	
+جون		june|joon	3	name	June	seed	
+جولائی		july|julai	3	name	July	seed	
+اگست		august|agast	3	name	August	seed	
+ستمبر		september|sitambar	3	name	September	seed	
+اکتوبر		october|aktubar	3	name	October	seed	
+نومبر		november|navambar	3	name	November	seed	
+دسمبر		december|disambar	3	name	December	seed	
+چیت		chet|chait	2	name	Chet (1st Punjabi month, mid-March to mid-April)	seed	
+وساکھ		visakh|wasakh|vaisakh	2	name	Visakh (2nd Punjabi month, mid-April to mid-May)	seed	
+جیٹھ		jeth	2	name	Jeth (3rd Punjabi month)	seed	
+ہاڑ		harh|haar	2	name	Harh (4th Punjabi month)	seed	
+ساون		sawan|saavan	2	name	Sawan (5th Punjabi month, rainy season)	seed	
+بھادوں		bhadon	2	name	Bhadon (6th Punjabi month)	seed	
+اسو	اَسُّو	assu|asu	2	name	Assu (7th Punjabi month)	seed	also written اسوں
+کتک	کَتَک	katak	2	name	Katak (8th Punjabi month)	seed	
+مگھر	مَگھَر	maghar	2	name	Maghar (9th Punjabi month)	seed	
+پوہ		poh	2	name	Poh (10th Punjabi month)	seed	
+ماگھ		magh	2	name	Magh (11th Punjabi month)	seed	
+پھگن	پھَگَن	phagan|phaggan	2	name	Phagan (12th Punjabi month)	seed	
+بکرمی		bikrami	2	adj	Bikrami (the Punjabi calendar)	seed	
+محرم		muharram	3	name	Muharram (1st Islamic month)	seed	
+ربیع		rabi|rabee	3	name	Rabi (3rd and 4th Islamic months, with الاول / الثانی)	seed	
+الاول		ulawwal|alawwal	2	other	the first (in ربیع الاول, جمادی الاول)	seed	shared with Urdu
+الثانی		ussani|alsani	2	other	the second (in ربیع الثانی, جمادی الثانی)	seed	shared with Urdu
+جمادی		jamadi|jumada	2	name	Jumada (5th and 6th Islamic months)	seed	
+رجب		rajab	2	name	Rajab (7th Islamic month)	seed	
+شعبان		shaban|shaaban	2	name	Shaban (8th Islamic month)	seed	
+رمضان		ramzan|ramadan	3	name	Ramadan (9th Islamic month)	seed	
+شوال		shawwal	2	name	Shawwal (10th Islamic month)	seed	
+ذوالقعدہ		zulqada|zulqadah	2	name	Dhu al-Qadah (11th Islamic month)	seed	
+ذوالحجہ		zulhajj|zulhaj	2	name	Dhu al-Hijjah (12th Islamic month)	seed	
+ہجری		hijri	3	adj	Hijri (Islamic calendar year)	seed	shared with Urdu
+عیسوی		eesvi|isvi	3	adj	AD, of the Common Era	seed	shared with Urdu
+ہوݨا		hona|hovna	5	verb	to be, to become, to happen	seed	also written ہونا
+ہوندا		hunda|honda	5	verb	is (usually), happens (m)	seed	also written ہُندا
+ہوندی		hundi|hondi	5	verb	is (usually), happens (f)	seed	also written ہُندی
+ہوندے		hunde|honde|honday	5	verb	are (usually), happen (m pl)	seed	also written ہُندے
+ہوندیاں		hundian|hondian	3	verb	are (usually), happen (f pl)	seed	
+ہویا		hoya|hoeya	5	verb	happened, became (m)	seed	
+ہوئی		hoi|hoee	5	verb	happened, became (f)	seed	shared with Urdu
+ہوئے		hoe|hoye|hoay	5	verb	happened, became (m pl)	seed	shared with Urdu
+ہوئیاں		hoian|hoiyan	3	verb	happened, became (f pl)	seed	
+کرنا	کَرنا	karna	5	verb	to do	seed	
+کر	کَر	kar	5	verb	do (stem)	seed	
+کردا	کَردا	karda	5	verb	does, doing (m)	seed	
+کردی	کَردی	kardi	5	verb	does, doing (f)	seed	
+کردے	کَردے	karde|karday	5	verb	do, doing (m pl)	seed	
+کردیاں	کَردیاں	kardian|kardiyan	3	verb	do, doing (f pl) | while doing	seed	
+کیتا		keeta|kita	5	verb	did, done (m)	seed	
+کیتی		keeti|kiti	5	verb	did, done (f)	seed	
+کیتے		keete|keetay|kite	4	verb	did, done (m pl)	seed	
+کیتیاں		keetian|kitiyan	3	verb	did, done (f pl)	seed	
+کراں	کَراں	karan|karaan	4	verb	(that) I do, I may do	seed	
+کرے	کَرے	kare|karay	4	verb	(that) he or she do, may do	seed	
+کرن	کَرن	karan	4	verb	(that) they do | doing (verbal noun)	seed	
+کرو	کَرو	karo	4	verb	do (polite or plural)	seed	
+کریں	کَریں	karen|karin	3	verb	(that) you do (singular)	seed	shared spelling with Urdu کریں
+جاݨا		jana|jaana	5	verb	to go	seed	also written جانا
+جا		ja|jaa	5	verb	go (stem)	seed	
+جاندا		janda|jaanda	5	verb	goes, going (m)	seed	not to be confused with جاݨدا "knows"
+جاندی		jandi|jaandi	5	verb	goes, going (f)	seed	
+جاندے		jande|jaande|janday	5	verb	go, going (m pl)	seed	
+گیا		gaya|gia	5	verb	went, gone (m)	seed	shared with Urdu
+گئی		gai|gayi	5	verb	went, gone (f)	seed	shared with Urdu
+گئے		gaye|gae|gay	5	verb	went, gone (m pl)	seed	shared with Urdu
+گئیاں		gaian|gaiyan	3	verb	went, gone (f pl)	seed	
+جاوے		jave|jaway|jawe	3	verb	(that) he or she go	seed	
+جاواں		javan|jawan	3	verb	(that) I go	seed	
+آوݨا		aona|auna|aavna	5	verb	to come	seed	spelling varies: also written آؤݨا، آونا، آؤنا
+آ		aa|a	5	verb	come (stem)	seed	shared with Urdu
+آؤندا		aunda|aonda	5	verb	comes, coming (m)	seed	also written آوندا
+آؤندی		aundi|aondi	4	verb	comes, coming (f)	seed	also written آوندی
+آؤندے		aunde|aonde	4	verb	come, coming (m pl)	seed	also written آوندے
+آیا		aaya|aya	5	verb	came (m)	seed	
+آئی		aai|aayi|ai	5	verb	came (f)	seed	
+آئے		aaye|aae	5	verb	came (m pl)	seed	
+آئیاں		aaian|aaiyan	3	verb	came (f pl)	seed	
+آوے		aave|aaway|aawe	3	verb	(that) he or she come	seed	
+آواں		aavan|aawan	3	verb	(that) I come	seed	
+دیݨا		dena|deyna	5	verb	to give	seed	also written دینا
+دیندا		denda|dainda	5	verb	gives (m)	seed	
+دیندی		dendi|daindi	4	verb	gives (f)	seed	
+دیندے		dende|dainde	4	verb	give (m pl)	seed	
+دتا	دِتّا	ditta|dita	5	verb	gave, given (m)	seed	
+دتی	دِتّی	ditti|diti	5	verb	gave, given (f)	seed	
+دتے	دِتّے	ditte|dittay	4	verb	gave, given (m pl)	seed	
+دتیاں	دِتّیاں	dittian|dittiyan	3	verb	gave, given (f pl)	seed	
+دیو		deo|dio	3	verb	give (polite or plural)	seed	
+لیݨا		lena|laina	5	verb	to take	seed	also written لینا
+لے		le|lay	5	verb	take (stem)	seed	shared with Urdu
+لیندا		lainda|lenda	4	verb	takes (m)	seed	
+لیندی		laindi|lendi	4	verb	takes (f)	seed	
+لیندے		lainde|lende	4	verb	take (m pl)	seed	
+لیا		liya|lia	5	verb	took, taken (m)	seed	shared with Urdu
+لئے		laye|lae|liye	4	verb	took, taken (m pl) | for (in Urdu)	seed	Punjabi "for" is usually لئی
+آکھݨا		aakhna|akhna	4	verb	to say	seed	also written آکھنا
+آکھ		aakh|akh	4	verb	say (stem)	seed	
+آکھدا		aakhda|akhda	4	verb	says (m)	seed	
+آکھدی		aakhdi|akhdi	3	verb	says (f)	seed	
+آکھدے		aakhde|akhde	3	verb	say (m pl)	seed	
+آکھیا		aakhya|akhya|akheya	4	verb	said (m)	seed	
+کہݨا		kehna|kahna	4	verb	to say	seed	also written کہنا
+کہہ		keh|kah	4	verb	say (stem)	seed	shared with Urdu
+کہندا		kehnda|kenda	4	verb	says (m)	seed	
+کہندی		kehndi|kendi	4	verb	says (f)	seed	
+کہندے		kehnde|kenday	4	verb	say (m pl)	seed	
+ویکھݨا		vekhna|wekhna	5	verb	to see, to look	seed	also written ویکھنا
+ویکھ		vekh|wekh	5	verb	see, look (stem)	seed	
+ویکھدا		vekhda|wekhda	4	verb	sees, looks (m)	seed	
+ویکھدی		vekhdi|wekhdi	4	verb	sees, looks (f)	seed	
+ویکھدے		vekhde|wekhde	4	verb	see, look (m pl)	seed	
+ویکھیا		vekhya|wekhya|vekheya	4	verb	saw, seen (m)	seed	
+ویکھی		vekhi|wekhi	3	verb	saw, seen (f)	seed	
+ویکھے		vekhe|wekhe	3	verb	saw, seen (m pl)	seed	
+سݨنا	سُݨنا	sunna|suna	4	verb	to hear, to listen	seed	also written سننا
+سݨ	سُݨ	sun|sunn	5	verb	hear, listen (stem)	seed	also written سن
+سݨدا	سُݨدا	sunda	4	verb	hears, listens (m)	seed	
+سݨدی	سُݨدی	sundi	3	verb	hears, listens (f)	seed	
+سݨدے	سُݨدے	sunde	3	verb	hear, listen (m pl)	seed	
+سݨیا	سُݨیا	sunya|suneya	4	verb	heard (m)	seed	also written سنیا
+بولݨا		bolna	4	verb	to speak	seed	also written بولنا
+بول		bol	5	verb	speak (stem) | words (of a song)	seed	shared with Urdu
+بولدا		bolda	4	verb	speaks (m)	seed	
+بولدی		boldi	4	verb	speaks (f)	seed	
+بولدے		bolde|bolday	4	verb	speak (m pl)	seed	
+بولیا		bolya|boleya	4	verb	spoke (m)	seed	
+لکھݨا	لِکھݨا	likhna	5	verb	to write	seed	also written لکھنا
+لکھدا	لِکھدا	likhda	4	verb	writes (m)	seed	
+لکھدی	لِکھدی	likhdi	4	verb	writes (f)	seed	
+لکھدے	لِکھدے	likhde|likhday	4	verb	write (m pl)	seed	
+لکھیا	لِکھیا	likhya|likheya	4	verb	wrote, written (m)	seed	
+لکھی	لِکھی	likhi	4	verb	wrote, written (f)	seed	
+لکھے	لِکھے	likhe|likhay	3	verb	wrote, written (m pl)	seed	
+پڑھنا	پَڑھنا	parhna|padhna	5	verb	to read, to study	seed	shared spelling with Urdu
+پڑھ	پَڑھ	parh	5	verb	read, study (stem)	seed	shared with Urdu
+پڑھدا	پَڑھدا	parhda	4	verb	reads, studies (m)	seed	
+پڑھدی	پَڑھدی	parhdi	4	verb	reads, studies (f)	seed	
+پڑھدے	پَڑھدے	parhde|parhday	4	verb	read, study (m pl)	seed	
+پڑھیا	پَڑھیا	parhya|parheya	4	verb	read (past, m) | educated	seed	
+پڑھی	پَڑھی	parhi	3	verb	read (past, f)	seed	shared with Urdu
+سمجھݨا	سَمجھݨا	samajhna|samjhna	4	verb	to understand	seed	also written سمجھنا
+سمجھ	سَمجھ	samajh|samjh	5	noun-f	understanding | understand (stem)	seed	shared with Urdu
+سمجھدا	سَمجھدا	samajhda|samjhda	4	verb	understands, thinks (m)	seed	
+سمجھدی	سَمجھدی	samajhdi|samjhdi	3	verb	understands, thinks (f)	seed	
+سمجھدے	سَمجھدے	samajhde|samjhde	3	verb	understand, think (m pl)	seed	
+سمجھیا	سَمجھیا	samjhya|samjheya	3	verb	understood (m)	seed	
+جاݨنا		jaanna|janna	4	verb	to know	seed	also written جاننا
+جاݨدا		jaanda|janda	4	verb	knows (m)	seed	also written جاندا, which also means "goes"
+جاݨدی		jaandi|jandi	3	verb	knows (f)	seed	
+جاݨدے		jaande|jande	3	verb	know (m pl)	seed	
+رہݨا		rehna|rahna	5	verb	to stay, to live	seed	also written رہنا
+رہ		reh|rah	5	verb	stay (stem)	seed	shared with Urdu
+رہندا		rehnda|rainda	5	verb	lives, stays (m)	seed	
+رہندی		rehndi|raindi	4	verb	lives, stays (f)	seed	
+رہندے		rehnde|rainde	4	verb	live, stay (m pl)	seed	
+رہیا		reha|rehya|riha	5	verb	stayed (m) | -ing, as in جا رہیا اے "is going"	seed	
+رہی		rahi|rehi	5	verb	stayed (f) | -ing (f)	seed	shared with Urdu
+رہے		rahe|rahay|rehe	5	verb	stayed (m pl) | -ing (m pl)	seed	shared with Urdu
+رہیاں		rahian|rehiyan	3	verb	stayed (f pl) | -ing (f pl)	seed	
+ملݨا	مِلݨا	milna	4	verb	to meet, to get, to be found	seed	also written ملنا
+مل	مِل	mil|mull	4	verb	meet, get (stem) | price (مُلّ) | mill	seed	two readings; other reading: مُلّ
+ملدا	مِلدا	milda	4	verb	meets, is found (m)	seed	
+ملدی	مِلدی	mildi	4	verb	meets, is found (f)	seed	
+ملدے	مِلدے	milde|milday	4	verb	meet, are found (m pl)	seed	
+ملیا	مِلیا	milya|mileya	4	verb	met, got, was found (m)	seed	
+چلݨا	چَلݨا	chalna	4	verb	to move, to walk, to run (of a machine)	seed	also written چلنا
+چل	چَل	chal	5	verb	move, go (stem)	seed	shared with Urdu
+چلدا	چَلدا	chalda	4	verb	moves, runs (m)	seed	
+چلدی	چَلدی	chaldi	3	verb	moves, runs (f)	seed	
+چلدے	چَلدے	chalde	3	verb	move, run (m pl)	seed	
+چلیا	چَلیا	chalya|chaleya	4	verb	went, moved (m)	seed	
+بیٹھݨا		baithna	4	verb	to sit	seed	also written بیٹھنا
+بیٹھ		baith	4	verb	sit (stem)	seed	shared with Urdu
+بیٹھا		baitha	4	verb	sat, seated (m)	seed	
+بیٹھی		baithi	3	verb	sat, seated (f)	seed	
+اٹھݨا	اُٹھݨا	uthna|utthna	4	verb	to rise, to get up	seed	also written اٹھنا
+اٹھیا	اُٹھیا	uthya|uttheya	3	verb	rose, got up (m)	seed	
+کھاݨا		khana|khaana	5	verb	to eat | food	seed	also written کھانا
+کھا		kha|khaa	5	verb	eat (stem)	seed	shared with Urdu
+کھاندا		khanda|khaanda	4	verb	eats (m)	seed	
+کھاندی		khandi	3	verb	eats (f)	seed	
+کھاندے		khande	3	verb	eat (m pl)	seed	
+کھادا		khada|khaadha	4	verb	ate, eaten (m)	seed	
+پیݨا		peena|pina	4	verb	to drink	seed	also written پینا
+پی		pee|pi	4	verb	drink (stem)	seed	shared with Urdu
+پیندا		peenda|pinda	4	verb	drinks (m)	seed	
+پیندی		peendi	3	verb	drinks (f)	seed	
+پیندے		peende	3	verb	drink (m pl)	seed	
+پیتا		peeta|pita	3	verb	drank (m)	seed	
+سوݨا		sauna|sona	3	verb	to sleep	seed	also written سونا, which also means "gold"
+سوندا		saunda|sonda	3	verb	sleeps (m)	seed	
+ستا	سُتّا	sutta|suta	3	verb	asleep, slept (m)	seed	
+سکھݨا	سِکھݨا	sikhna	4	verb	to learn	seed	also written سکھنا
+سکھ	سِکھ	sikh|sukh	4	verb	learn (stem) | Sikh | comfort (سُکھ)	seed	three readings; other reading: سُکھ
+سکھدا	سِکھدا	sikhda	3	verb	learns (m)	seed	
+سکھیا	سِکھیا	sikhya|sikheya	3	noun-f	education, teaching | learned (m, past of سکھݨا)	seed	two readings
+سکھایا	سِکھایا	sikhaya	3	verb	taught (m)	seed	
+سوچݨا		sochna	4	verb	to think	seed	also written سوچنا
+سوچ		soch	4	noun-f	thought, way of thinking | think (stem)	seed	shared with Urdu
+سوچدا		sochda	4	verb	thinks (m)	seed	
+سوچدی		sochdi	3	verb	thinks (f)	seed	
+سوچدے		sochde	3	verb	think (m pl)	seed	
+سوچیا		sochya|socheya	3	verb	thought (m)	seed	
+پچھݨا	پُچھݨا	puchhna|puchna	4	verb	to ask	seed	also written پچھنا
+پچھ	پُچھ	puchh|puch	4	verb	ask (stem)	seed	
+پچھدا	پُچھدا	puchhda|puchda	3	verb	asks (m)	seed	
+پچھیا	پُچھیا	puchhya|puchheya	4	verb	asked (m)	seed	
+دسݨا	دَسݨا	dassna|disna	4	verb	to tell | to be seen, to appear (دِسݨا)	seed	two readings; other reading: دِسݨا
+دسدا	دَسدا	dassda|disda	4	verb	tells (m) | appears, is seen (دِسدا)	seed	two readings; other reading: دِسدا
+دسیا	دَسیا	dassya|dasseya	4	verb	told (m)	seed	
+رکھݨا	رَکھݨا	rakhna	4	verb	to keep, to put	seed	also written رکھنا
+رکھ	رَکھ	rakh|rukh	4	verb	keep, put (stem) | tree (رُکھ)	seed	two readings; other reading: رُکھ
+رکھدا	رَکھدا	rakhda	4	verb	keeps (m)	seed	
+رکھدی	رَکھدی	rakhdi	3	verb	keeps (f)	seed	
+رکھیا	رَکھیا	rakhya|rakheya	4	verb	kept, put (m)	seed	
+لبھݨا	لَبھݨا	labhna	4	verb	to find, to search	seed	also written لبھنا
+لبھ	لَبھ	labh	4	verb	find, search (stem)	seed	
+لبھدا	لَبھدا	labhda	3	verb	finds, is found (m)	seed	
+لبھیا	لَبھیا	labhya|labheya	3	verb	found (m)	seed	
+بݨنا	بَݨنا	banna|bana	4	verb	to become, to be made	seed	also written بننا
+بݨ	بَݨ	ban	4	verb	become (stem)	seed	also written بن
+بݨدا	بَݨدا	banda	3	verb	becomes, is made (m)	seed	also written بندا, which also means "person"
+بݨیا	بَݨیا	banya|baneya	4	verb	became, was made (m)	seed	
+بݨایا	بَݨایا	banaya	4	verb	made (m)	seed	also written بنایا
+بݨائی	بَݨائی	banai	3	verb	made (f)	seed	also written بنائی
+لگݨا	لَگݨا	lagna	4	verb	to seem, to be attached, to begin	seed	also written لگنا
+لگ	لَگ	lag	4	verb	seem, attach (stem)	seed	shared with Urdu
+لگدا	لَگدا	lagda	5	verb	seems (m)	seed	as in مینوں لگدا اے
+لگدی	لَگدی	lagdi	4	verb	seems (f)	seed	
+لگدے	لَگدے	lagde|lagday	4	verb	seem (m pl)	seed	
+جاپݨا		japna|jaapna	3	verb	to seem	seed	also written جاپنا
+جاپدا		japda|jaapda	3	verb	seems (m)	seed	
+چاہیدا		chahida|chaheeda	5	verb	should, is needed (m)	seed	
+چاہیدی		chahidi|chaheedi	4	verb	should, is needed (f)	seed	
+چاہیدے		chahide|chaheede	4	verb	should, are needed (m pl)	seed	
+چاہندا		chahnda|chaunda	4	verb	wants (m)	seed	also written چاہوندا
+چاہندی		chahndi|chaundi	3	verb	wants (f)	seed	
+چاہندے		chahnde|chaunde	3	verb	want (m pl)	seed	
+سکݨا	سَکݨا	sakna	4	verb	to be able	seed	also written سکنا
+سکدا	سَکدا	sakda	5	verb	can (m)	seed	
+سکدی	سَکدی	sakdi	4	verb	can (f)	seed	
+سکدے	سَکدے	sakde|sakday	4	verb	can (m pl)	seed	
+سکیا	سَکیا	sakya|sakeya	3	verb	could (m)	seed	
+پیا		piya|peya	4	verb	fell, lay (m) | had to, began (with a verb)	seed	as in جاݨا پیا
+پئے		pae|paye	3	verb	fell, lay (m pl)	seed	
+کھیڈݨا		khedna	3	verb	to play	seed	also written کھیڈنا
+کھیڈ		khed	4	noun-f	game, sport | play (stem)	seed	
+کھیڈدا		khedda|kheddaa	3	verb	plays (m)	seed	
+بھیجݨا		bhejna	3	verb	to send	seed	also written بھیجنا
+بھیج		bhej	3	verb	send (stem)	seed	shared with Urdu
+بھیجیا		bhejya|bhejeya	3	verb	sent (m)	seed	
+مارنا		maarna|marna	4	verb	to hit, to kill	seed	
+مار		maar|mar	4	verb	hit (stem)	seed	
+ماریا		marya|maareya	4	verb	hit, killed (m)	seed	
+ٹرنا	ٹُرنا	turna	4	verb	to walk, to set off	seed	written with ٹ in Pakistani Punjabi
+ٹر	ٹُر	tur	4	verb	walk (stem)	seed	
+ٹردا	ٹُردا	turda	3	verb	walks (m)	seed	
+ٹریا	ٹُریا	turya|tureya	3	verb	walked, set off (m)	seed	
+پھڑنا	پھَڑنا	pharna	4	verb	to catch, to hold	seed	
+پھڑ	پھَڑ	phar	4	verb	catch, hold (stem)	seed	
+پھڑیا	پھَڑیا	pharya|phareya	3	verb	caught (m)	seed	
+چھڈݨا	چھَڈݨا	chhadna|chadna	4	verb	to leave, to let go	seed	also written چھڈنا
+چھڈ	چھَڈ	chhad|chad	4	verb	leave (stem)	seed	
+چھڈیا	چھَڈیا	chhadya|chadeya	3	verb	left (m)	seed	
+کھولݨا		kholna	3	verb	to open	seed	also written کھولنا
+کھول		khol	3	verb	open (stem)	seed	shared with Urdu
+کڈھݨا	کَڈھݨا	kadhna	3	verb	to take out	seed	also written کڈھنا
+کڈھ	کَڈھ	kadh	3	verb	take out (stem)	seed	
+کڈھیا	کَڈھیا	kadhya|kadheya	3	verb	took out (m)	seed	
+پا		pa|paa	4	verb	put, wear (stem)	seed	
+پایا		paya	4	verb	put, found (m)	seed	
+مڑنا	مُڑنا	murna	3	verb	to turn, to return	seed	
+مڑ	مُڑ	mur	4	adv	again (spoken) | turn (stem)	seed	
+مڑیا	مُڑیا	murya|mureya	3	verb	turned, returned (m)	seed	
+ورتݨا	وَرتݨا	vartna|wartna	3	verb	to use	seed	also written ورتنا
+ورت	وَرت	vart|wart	3	verb	use (stem)	seed	
+ورتدا	وَرتدا	vartda|wartda	3	verb	uses (m)	seed	
+ورتیا	وَرتیا	vartya|warteya	3	verb	used (m)	seed	
+ورتوں	وَرتوں	vartoon|wartoon	3	noun-f	use, usage	seed	
+جتݨا	جِتݨا	jitna	3	verb	to win	seed	also written جتنا, which also means "as much as" in Urdu
+جتیا	جِتیا	jitya|jitteya	3	verb	won (m)	seed	
+ہارنا		haarna|harna	3	verb	to lose (a contest)	seed	
+ہاریا		harya|haareya	3	verb	lost (m)	seed	
+ونڈݨا	وَنڈݨا	vandna|wandna	3	verb	to divide, to share	seed	also written ونڈنا
+ونڈ	وَنڈ	vand|wand	3	noun-f	division, distribution | divide (stem)	seed	
+گݨنا	گِݨنا	ginna	3	verb	to count	seed	also written گننا
+گݨتی	گِݨتی	ginti	3	noun-f	count, number	seed	also written گنتی
+جوڑنا		jorna	3	verb	to join, to add	seed	shared with Urdu
+جوڑ		jor	3	noun-m	joint, link | join (stem)	seed	shared with Urdu
+توڑنا		torna	3	verb	to break	seed	shared with Urdu
+بھرنا	بھَرنا	bharna	3	verb	to fill	seed	shared with Urdu
+بھریا	بھَریا	bharya|bhareya	3	adj	full, filled (m)	seed	
+چݨنا	چُݨنا	chunna|chuna	3	verb	to choose	seed	also written چننا
+چݨیا	چُݨیا	chunya|chuneya	3	verb	chose, chosen (m)	seed	
+چھاپݨا		chhapna|chapna	3	verb	to print, to publish	seed	also written چھاپنا
+چھاپیا		chhapya|chhapeya	3	verb	printed, published (m)	seed	
+وکھایا	وِکھایا	vikhaya|wikhaya	3	verb	showed (m)	seed	
+جمݨا	جَمݨا	jamna	3	verb	to be born	seed	also written جمنا
+جمیا	جَمّیا	jammya|jameya	3	verb	was born (m)	seed	
+مرنا	مَرنا	marna	3	verb	to die	seed	shared with Urdu
+مویا		moya|moeya	3	verb	died, dead (m)	seed	
+وسݨا	وَسݨا	vasna|wasna	3	verb	to live, to settle | to rain	seed	also written وسنا
+وسدا	وَسدا	vasda|wasda	3	verb	lives, is settled (m) | rains	seed	
+نسݨا	نَسݨا	nassna|nasna	3	verb	to run away	seed	also written نسنا
+بھجݨا	بھَجݨا	bhajna	3	verb	to run	seed	also written بھجنا
+اڈیکݨا	اُڈیکݨا	udeekna|udikna	3	verb	to wait	seed	also written اڈیکنا
+اڈیک	اُڈیک	udeek|udik	3	noun-f	waiting	seed	
+سانبھݨا		sambhna|saambhna	2	verb	to keep safe, to preserve	seed	also written سانبھنا
+لنگھݨا	لَنگھݨا	langhna	3	verb	to pass, to cross	seed	also written لنگھنا
+لنگھیا	لَنگھیا	langhya|langheya	3	verb	passed, crossed (m)	seed	
+اپڑنا	اَپڑنا	aparna|apparna	3	verb	to reach, to arrive	seed	
+اپڑیا	اَپڑیا	aparya|appareya	3	verb	reached (m)	seed	
+پہنچݨا		pahunchna|pohanchna	3	verb	to reach	seed	also written پہنچنا
+وچارنا	وِچارنا	vicharna|wicharna	2	verb	to consider, to think over	seed	
+منیا	مَنّیا	manya|manneya	3	verb	accepted, agreed (m)	seed	
+پرکھݨا	پَرکھݨا	parakhna|parkhna	2	verb	to test, to examine	seed	also written پرکھنا
+پرکھ	پَرکھ	parakh|parkh	3	noun-f	test, evaluation | test (stem)	seed	
+بچݨا	بَچݨا	bachna	3	verb	to be saved, to avoid	seed	also written بچنا
+مکݨا	مُکݨا	mukna	3	verb	to end, to run out	seed	also written مکنا
+مکیا	مُکیا	mukya|mukeya	3	verb	ended, ran out (m)	seed	
+منگݨا	مَنگݨا	mangna	3	verb	to ask for	seed	also written منگنا
+منگیا	مَنگیا	mangya|mangeya	3	verb	asked for (m)	seed	
+ویچݨا		vechna|wechna	3	verb	to sell	seed	also written ویچنا
+خریدنا		kharidna|khareedna	3	verb	to buy	seed	shared with Urdu
+لایا		laya	3	verb	applied, put on, attached (m)	seed	
+ہسݨا	ہَسݨا	hasna	3	verb	to laugh	seed	also written ہسنا
+روݨا		rona	3	verb	to cry	seed	also written رونا
+نچݨا	نَچݨا	nachna	3	verb	to dance	seed	also written نچنا
+کھلوݨا	کھَلوݨا	khalona	3	verb	to stand	seed	also written کھلونا
+کھلوتا	کھَلوتا	khalota	3	verb	standing, stood (m)	seed	
+ڈگݨا	ڈِگݨا	digna	3	verb	to fall	seed	also written ڈگنا
+ڈگیا	ڈِگّیا	diggya|digeya	3	verb	fell (m)	seed	
+بدلݨا	بَدلݨا	badalna|badlna	3	verb	to change	seed	also written بدلنا
+ودھݨا	وَدھݨا	vadhna|wadhna	3	verb	to grow, to increase	seed	also written ودھنا
+ودھیا	وَدھیا	vadhya|wadhiya	3	adj	excellent, fine | grew (m)	seed	two readings
+گھٹݨا	گھَٹݨا	ghatna	3	verb	to decrease	seed	also written گھٹنا, which also means "knee" in Urdu
+ٹٹݨا	ٹُٹݨا	tutna	3	verb	to break (by itself)	seed	also written ٹٹنا
+ٹٹیا	ٹُٹّیا	tuttya|tuteya	3	verb	broke, broken (m)	seed	
+سٹݨا	سُٹݨا	sutna	3	verb	to throw	seed	also written سٹنا
+چکݨا	چُکݨا	chukna	3	verb	to lift	seed	also written چکنا
+گواچݨا		gwachna|guachna	3	verb	to be lost	seed	also written گواچنا
+گواچیا		gwachya|guacheya	3	verb	lost (m)	seed	
+پچھاݨ		pachhan|pachhaan	3	noun-f	identity, recognition	seed	also written پچھان; Urdu پہچان
+گل	گَلّ	gal|gall	5	noun-f	talk, matter, thing said	seed	
+گلاں	گَلّاں	gallan|galan	4	noun-f	talks, matters (plural)	seed	
+بات		baat|bat	4	noun-f	talk, matter	seed	shared with Urdu; Punjabi often pairs it: گل بات
+کم	کَمّ	kam|kamm	5	noun-m	work, job, task	seed	
+کماں	کَمّاں	kamman|kaman	3	noun-m	works, tasks (plural, before a postposition)	seed	
+گھر	گھَر	ghar	5	noun-m	house, home	seed	shared with Urdu
+گھراں	گھَراں	gharan	3	noun-m	houses, homes (plural, before a postposition)	seed	
+گھروں	گھَروں	gharon	3	noun-m	from home	seed	shared with Urdu
+بندہ	بَندہ	banda	5	noun-m	person, man	seed	also written بندا
+بندے	بَندے	bande|banday	5	noun-m	people, persons (plural)	seed	
+بندیاں	بَندیاں	bandian|bandiyan	3	noun-m	people (plural, before a postposition)	seed	
+لوک		lok	5	noun-m	people	seed	
+لوکاں		lokan|lokaan	4	noun-m	people (before a postposition)	seed	
+کڑی	کُڑی	kuri|kudi	4	noun-f	girl, young woman	seed	
+کڑیاں	کُڑیاں	kurian|kuriyan	3	noun-f	girls	seed	
+منڈا	مُنڈا	munda	4	noun-m	boy, young man	seed	
+منڈے	مُنڈے	munde|munday	4	noun-m	boys	seed	
+منڈیاں	مُنڈیاں	mundian|mundiyan	3	noun-m	boys (before a postposition)	seed	
+بچہ	بَچّہ	bachcha|bacha	4	noun-m	child	seed	also written بچا
+بچے	بَچّے	bachche|bache|bachay	4	noun-m	children	seed	
+بال		baal|bal	4	noun-m	child | hair	seed	two readings
+ماں		maan|maa	4	noun-f	mother	seed	shared with Urdu
+پیو		pio|peo	4	noun-m	father	seed	
+ابا	اَبّا	abba|aba	4	noun-m	father, dad	seed	
+امی	اَمّی	ammi|ami	4	noun-f	mother, mom	seed	
+ماپے		maape|mape	3	noun-m	parents	seed	
+بھرا	بھَرا	bhara|bhra	4	noun-m	brother	seed	
+بھیݨ		bhain|bhen	4	noun-f	sister	seed	also written بھین
+پتر	پُتّر	puttar|putar	4	noun-m	son	seed	
+دھی		dhee|dhi	4	noun-f	daughter	seed	
+دھیاں		dheean|dhiyan	3	noun-f	daughters	seed	
+ووہٹی		vohti|wohti	3	noun-f	wife, bride	seed	
+خاوند		khawand	3	noun-m	husband	seed	
+ویر		veer|weer	3	noun-m	brother (as a term of address)	seed	
+چاچا		chacha	3	noun-m	father's younger brother	seed	
+ماما		mama|maama	3	noun-m	mother's brother	seed	
+ماسی		maasi|masi	3	noun-f	mother's sister	seed	
+پھپھی		phuphi|phupphi	3	noun-f	father's sister	seed	
+نانا		nana|naana	3	noun-m	mother's father	seed	
+نانی		nani|naani	3	noun-f	mother's mother	seed	
+دادا		dada|daada	3	noun-m	father's father	seed	
+دادی		dadi|daadi	3	noun-f	father's mother	seed	
+ٹبر	ٹَبّر	tabbar|tabar	3	noun-m	family, household	seed	
+خاندان		khandan|khaandaan	3	noun-m	family, clan	seed	shared with Urdu
+یار		yaar|yar	4	noun-m	friend	seed	
+دوست		dost	4	noun-m	friend	seed	shared with Urdu
+سجݨ	سَجّݨ	sajjan|sajan	3	noun-m	beloved friend, dear one	seed	also written سجن
+ویری		vairi|wairi	2	noun-m	enemy	seed	
+گوانڈھی		guandhi|gwandhi	3	noun-m	neighbor	seed	
+زنانی		zanani|zanaani	3	noun-f	woman	seed	
+عورت		aurat	3	noun-f	woman	seed	shared with Urdu
+مرد		mard	3	noun-m	man	seed	shared with Urdu
+بزرگ		buzurg	3	noun-m	elder	seed	shared with Urdu
+جوان		jawan|javan	3	noun-m	young man | soldier	seed	
+بڈھا	بُڈھا	buddha|budha	3	noun-m	old man	seed	
+پنڈ	پِنڈ	pind	4	noun-m	village	seed	
+پنڈاں	پِنڈاں	pindan	3	noun-m	villages (before a postposition)	seed	
+پنڈوں	پِنڈوں	pindon	2	noun-m	from the village	seed	
+شہر	شَہر	shehar|shahar	5	noun-m	city, town	seed	shared with Urdu
+شہراں	شَہراں	sheharan	3	noun-m	cities (before a postposition)	seed	
+شہروں	شَہروں	shehron	2	noun-m	from the city	seed	shared with Urdu
+دیس		des|dais	4	noun-m	country, homeland	seed	
+ملک	مُلک	mulk	4	noun-m	country	seed	shared with Urdu
+وطن		watan|vatan	3	noun-m	homeland	seed	
+تھاں		thaan|than	4	noun-f	place	seed	
+جگہ		jagah|jaga	4	noun-f	place	seed	shared with Urdu
+سڑک	سَڑک	sarak|sadak	3	noun-f	road	seed	shared with Urdu
+سڑکاں	سَڑکاں	sarkan	2	noun-f	roads	seed	
+راہ		raah|rah	4	noun-m	way, path	seed	
+رستہ		rasta	4	noun-m	way, road	seed	
+بازار		bazar|bazaar	3	noun-m	market	seed	also written بزار
+ہٹی	ہَٹّی	hatti|hati	3	noun-f	shop	seed	
+دکان		dukan|dukaan	3	noun-f	shop	seed	shared with Urdu
+پیسہ		paisa|pesa	4	noun-m	money, paisa	seed	shared with Urdu
+پیسے		paise|paisay	4	noun-m	money	seed	shared with Urdu
+روپیہ		rupiya|rupaya	3	noun-m	rupee	seed	shared with Urdu
+روپے		rupay|rupae	3	noun-m	rupees	seed	
+نوکری		naukri|nokri	3	noun-f	job, employment	seed	shared with Urdu
+ویلا		vela|wela	4	noun-m	time, moment	seed	
+ویلے		vele|wele|welay	4	noun-m	times | at the time of	seed	
+سماں		saman|samaan	3	noun-m	time	seed	
+گھنٹہ		ghanta	3	noun-m	hour	seed	shared with Urdu
+گھنٹے		ghante|ghantay	3	noun-m	hours	seed	
+منٹ		minat|minute	3	noun-m	minute	seed	shared with Urdu
+رات		raat|rat	5	noun-f	night	seed	shared with Urdu
+راتاں		raatan	3	noun-f	nights	seed	
+سویر		saver|sawer	3	noun-f	morning	seed	
+شام		shaam|sham	4	noun-f	evening	seed	shared with Urdu
+دوپہر		dopahar|dupehar	3	noun-f	noon, afternoon	seed	shared with Urdu
+مہینا		mahina|maheena	4	noun-m	month	seed	also written مہینہ
+مہینہ		mahina|maheena	4	noun-m	month	seed	also written مہینا
+مہینے		mahine|mahinay	4	noun-m	months	seed	
+مہینیاں		mahinian|maheeniyan	2	noun-m	months (before a postposition)	seed	
+سال		saal|sal	5	noun-m	year	seed	shared with Urdu
+سالاں		saalan|salan	3	noun-m	years (before a postposition)	seed	
+ورھا	وَرھا	varha|warha	3	noun-m	year	seed	also written ورہا
+ورھے	وَرھے	varhe|warhe	3	noun-m	years	seed	
+ورھیاں	وَرھیاں	varhian|warhiyan	2	noun-m	years (before a postposition)	seed	
+دناں	دِناں	dinan|dinaan	3	noun-m	days (before a postposition)	seed	
+صدی		sadi	3	noun-f	century	seed	shared with Urdu
+پل	پَل	pal	3	noun-m	moment	seed	
+گھڑی	گھَڑی	ghari	3	noun-f	moment | watch, clock	seed	
+عمر		umar|umr	4	noun-f	age, lifetime	seed	shared with Urdu
+زبان		zuban|zaban	4	noun-f	language | tongue	seed	shared with Urdu
+زباناں		zubanan|zabanan	3	noun-f	languages	seed	
+بولی		boli	4	noun-f	language, dialect, speech	seed	
+بولیاں		bolian|boliyan	3	noun-f	languages, dialects | folk verses	seed	
+لفظ		lafz	4	noun-m	word	seed	shared with Urdu
+لفظاں		lafzan	3	noun-m	words (before a postposition)	seed	
+اکھر	اَکھّر	akkhar|akhar	3	noun-m	letter (of the alphabet)	seed	
+حرف		harf	3	noun-m	letter (of the alphabet)	seed	shared with Urdu
+سوال		sawal|swal	4	noun-m	question	seed	shared with Urdu
+سوالاں		sawalan|swalan	3	noun-m	questions (before a postposition)	seed	
+جواب		jawab|jawaab	4	noun-m	answer	seed	shared with Urdu
+مسئلہ		masla|masala	4	noun-m	problem, issue	seed	shared with Urdu
+مسئلے		masle|maslay	3	noun-m	problems, issues	seed	
+حل		hal	4	noun-m	solution	seed	shared with Urdu
+شے		shai|shay	3	noun-f	thing	seed	
+چیز		cheez|chiz	4	noun-f	thing	seed	shared with Urdu
+چیزاں		cheezan|chizan	3	noun-f	things	seed	
+کتاب	کِتاب	kitab|kitaab	5	noun-f	book	seed	shared with Urdu
+کتاباں	کِتاباں	kitaban|kitaaban	4	noun-f	books	seed	
+قلم	قَلَم	qalam|kalam	3	noun-f	pen	seed	shared with Urdu
+کاغذ		kaghaz|kagaz	3	noun-m	paper	seed	shared with Urdu
+صفحہ		safha|safa	4	noun-m	page	seed	shared with Urdu
+صفحے		safhe|safay	3	noun-m	pages	seed	
+سطر		satar|satr	3	noun-f	line (of text)	seed	
+لکیر		lakeer|lakir	3	noun-f	line	seed	
+پاݨی		pani|paani	5	noun-m	water	seed	also written پانی
+روٹی		roti	4	noun-f	bread, meal	seed	shared with Urdu
+ددھ	دُدّھ	duddh|dudh	4	noun-m	milk	seed	
+چاہ		chah|chaa	4	noun-f	tea | desire	seed	
+لسی	لَسّی	lassi	3	noun-f	lassi (yogurt drink)	seed	
+دال		daal|dal	3	noun-f	lentils	seed	
+سبزی		sabzi	3	noun-f	vegetable	seed	shared with Urdu
+گوشت		gosht	3	noun-m	meat	seed	shared with Urdu
+آنڈا		aanda|anda	3	noun-m	egg	seed	
+مکھن	مَکّھن	makkhan|makhan	3	noun-m	butter	seed	
+لوݨ		loon|lun	3	noun-m	salt	seed	also written لون
+کھنڈ		khand	3	noun-f	sugar	seed	
+ساگ		saag|sag	3	noun-m	cooked greens (saag)	seed	
+اکھ	اَکھّ	akkh|akh	4	noun-f	eye	seed	
+اکھاں	اَکھّاں	akkhan|akhan	4	noun-f	eyes	seed	
+کن	کَنّ	kann|kan	4	noun-m	ear	seed	
+نک	نَکّ	nakk|nak	3	noun-m	nose	seed	
+منہ	مُنہ	munh|muh	4	noun-m	mouth, face	seed	also written مونہہ
+ہتھ	ہَتھّ	hath|hatth	5	noun-m	hand	seed	
+ہتھاں	ہَتھّاں	hathan|hatthan	3	noun-m	hands (before a postposition)	seed	
+پیر		pair|per	4	noun-m	foot | saint | Monday	seed	three readings
+سر	سِر	sir	4	noun-m	head	seed	shared with Urdu
+دل		dil	5	noun-m	heart	seed	shared with Urdu
+لت	لَتّ	latt|lat	3	noun-f	leg	seed	
+ڈھڈ	ڈھِڈّ	dhidd|dhid	3	noun-m	belly, stomach	seed	
+دند		dand	3	noun-m	tooth	seed	
+وال		vaal|wal	3	noun-m	hair	seed	
+بانہہ		baanh|banh	3	noun-f	arm	seed	
+موڈھا		modha	3	noun-m	shoulder	seed	
+گوڈا		goda	3	noun-m	knee	seed	
+لہو		lahu|lahoo	3	noun-m	blood	seed	
+ہڈی	ہَڈّی	haddi|hadi	3	noun-f	bone	seed	
+پنڈا	پِنڈا	pinda	3	noun-m	body	seed	
+سورج		suraj|sooraj	3	noun-m	sun	seed	shared with Urdu
+چن	چَنّ	chann|chan	3	noun-m	moon	seed	
+تارا		tara|taara	3	noun-m	star	seed	
+بدل	بَدّل	baddal|badal	3	noun-m	cloud | change, exchange (بدل)	seed	two readings; other reading: بَدَل
+مینہ		meenh|meeh	3	noun-m	rain	seed	
+ہنیری		haneri|hanairi	2	noun-f	storm	seed	
+ہنیرا		hanera|hanaira	3	noun-m	darkness	seed	
+چانݨ		chanan|chaanan	3	noun-m	light	seed	also written چانن
+دھپ	دُھپّ	dhupp|dhup	3	noun-f	sunshine	seed	
+ہوا		hawa	4	noun-f	air, wind	seed	shared with Urdu
+اسمان	اَسمان	asman|asmaan	3	noun-m	sky	seed	Urdu writes آسمان
+دھرتی		dharti	3	noun-f	earth, land	seed	
+زمین		zameen|zamin	4	noun-f	land, ground	seed	shared with Urdu
+پہاڑ		pahar|pahaar	3	noun-m	mountain	seed	shared with Urdu
+دریا		darya|dariya	3	noun-m	river	seed	shared with Urdu
+نہر		nehar|nahar	3	noun-f	canal	seed	shared with Urdu
+سمندر		samandar	3	noun-m	sea	seed	shared with Urdu
+اگ	اَگّ	agg|ag	3	noun-f	fire	seed	
+مٹی	مِٹّی	mitti	3	noun-f	soil, earth, dust	seed	shared with Urdu
+پتھر		patthar|pathar	3	noun-m	stone	seed	
+گرمی		garmi	4	noun-f	heat, summer	seed	shared with Urdu
+سردی		sardi	3	noun-f	cold, winter	seed	shared with Urdu
+سیال		siaal|syal	2	noun-m	winter	seed	
+پالا		paala|pala	2	noun-m	cold, frost	seed	
+بہار		bahar|bahaar	3	noun-f	spring	seed	shared with Urdu
+پھل	پھُلّ	phull|phal	4	noun-m	flower (پھُل) | fruit (پھَل)	seed	two readings; other reading: پھَل
+رکھاں	رُکھّاں	rukkhan|rukhan	2	noun-m	trees (before a postposition)	seed	
+کھیت		khet	3	noun-m	field	seed	shared with Urdu
+فصل		fasal|fasl	3	noun-f	crop, harvest	seed	
+کݨک	کَݨک	kanak	3	noun-f	wheat	seed	also written کنک
+ڈنگر		dangar	3	noun-m	cattle	seed	
+گاں		gaan|gan	3	noun-f	cow	seed	
+مجھ	مَجھّ	majh|majjh	3	noun-f	buffalo	seed	same spelling as Urdu مجھ "me"
+کتا	کُتّا	kutta|kuta	3	noun-m	dog	seed	shared with Urdu
+بلی	بِلّی	billi|bili	3	noun-f	cat	seed	
+گھوڑا		ghora|ghoda	3	noun-m	horse	seed	shared with Urdu
+ککڑ	کُکّڑ	kukkar|kukar	3	noun-m	rooster	seed	
+ککڑی	کُکّڑی	kukkri|kukri	3	noun-f	hen	seed	
+چڑی	چِڑی	chiri|chidi	3	noun-f	sparrow, small bird	seed	
+کاں		kaan|kan	2	noun-m	crow	seed	
+بکری	بَکری	bakri	3	noun-f	goat	seed	
+شیر		sher	3	noun-m	lion	seed	
+ویہڑا		vehra|wehra	3	noun-m	courtyard	seed	
+بوہا		booha|buha	3	noun-m	door	seed	
+باری		baari|bari	3	noun-f	window | turn	seed	two readings
+کندھ		kandh	3	noun-f	wall	seed	
+چھت		chhat|chat	3	noun-f	roof	seed	
+کمرہ	کَمرہ	kamra	3	noun-m	room	seed	shared with Urdu
+منجی	مَنجی	manji	3	noun-f	cot, string bed	seed	
+کرسی	کُرسی	kursi	3	noun-f	chair	seed	shared with Urdu
+چلھا	چُلھا	chulha	2	noun-m	stove	seed	
+بھانڈے		bhaande|bhande	3	noun-m	pots, utensils	seed	
+کپڑا		kapra|kapda	3	noun-m	cloth	seed	shared with Urdu
+کپڑے		kapre|kapde|kapray	4	noun-m	clothes	seed	shared with Urdu
+جتی	جُتّی	jutti|juti	3	noun-f	shoe	seed	
+چادر		chadar|chaadar	3	noun-f	sheet, shawl	seed	
+قمیض		qameez|kameez	3	noun-f	shirt	seed	
+شلوار		shalwar|salwar	3	noun-f	shalwar (loose trousers)	seed	
+پگ	پَگّ	pagg|pag	3	noun-f	turban	seed	
+چنی	چُنّی	chunni|chuni	3	noun-f	light scarf, dupatta	seed	
+گڈی	گَڈّی	gaddi|gadi	4	noun-f	car, vehicle | kite (گُڈّی)	seed	
+ریل		rail|rel	3	noun-f	train	seed	shared with Urdu
+جہاز		jahaz|jahaaz	3	noun-m	ship, aircraft	seed	shared with Urdu
+سفر		safar	3	noun-m	journey	seed	shared with Urdu
+خط		khat	3	noun-m	letter (mail)	seed	
+چٹھی	چِٹّھی	chitthi|chithi	3	noun-f	letter (mail)	seed	
+خبر		khabar	4	noun-f	news	seed	shared with Urdu
+خبراں		khabran	3	noun-f	news items	seed	
+سنیہا		saneha|sunaiha	3	noun-m	message	seed	
+گیت		geet|git	3	noun-m	song	seed	
+ڈھول		dhol	3	noun-m	drum	seed	
+میلہ		mela	3	noun-m	fair, festival	seed	
+ویاہ		viah|vyah|wiah	3	noun-m	wedding	seed	
+عید		eid|id	3	noun-f	Eid	seed	shared with Urdu
+نماز		namaz|namaaz	4	noun-f	prayer (salat)	seed	shared with Urdu
+روزہ		roza	3	noun-m	fast (sawm)	seed	shared with Urdu
+مسجد		masjid	3	noun-f	mosque	seed	shared with Urdu
+دعا		dua|duaa	4	noun-f	prayer, supplication	seed	shared with Urdu
+رب		rab|rabb	4	noun-m	God, the Lord	seed	
+خدا		khuda	3	noun-m	God	seed	shared with Urdu
+پیار		pyar|pyaar|piyar	4	noun-m	love	seed	
+عشق		ishq	3	noun-m	love, passion	seed	
+محبت		mohabbat|muhabbat	3	noun-f	love	seed	shared with Urdu
+خوشی		khushi	4	noun-f	happiness, joy	seed	shared with Urdu
+دکھ	دُکھّ	dukh|dukkh	4	noun-m	sorrow, pain	seed	shared with Urdu
+غم		gham|gum	3	noun-m	grief	seed	shared with Urdu
+ڈر		dar|darr	3	noun-m	fear	seed	shared with Urdu
+غصہ		ghussa|gussa	3	noun-m	anger	seed	shared with Urdu
+سچ	سَچّ	sach|sachch	4	noun-m	truth	seed	
+جھوٹ		jhoot|jhooth	3	noun-m	lie	seed	
+حق		haq	4	noun-m	right, truth	seed	shared with Urdu
+عزت		izzat	3	noun-f	honor, respect	seed	shared with Urdu
+شرم		sharam|sharm	3	noun-f	shame, modesty	seed	shared with Urdu
+زندگی		zindagi	4	noun-f	life	seed	shared with Urdu
+حیاتی		hayati	3	noun-f	life	seed	
+موت		maut|mout	3	noun-f	death	seed	shared with Urdu
+دنیا		dunya|duniya	4	noun-f	world	seed	shared with Urdu
+جہان		jahan|jahaan	3	noun-m	world	seed	
+قسمت		qismat|kismat	3	noun-f	fate, luck	seed	
+آزادی		azadi|aazadi	3	noun-f	freedom	seed	shared with Urdu
+انصاف		insaf|insaaf	3	noun-m	justice	seed	
+امن		aman|amn	3	noun-m	peace	seed	shared with Urdu
+جنگ		jang	3	noun-f	war	seed	shared with Urdu
+لڑائی		larai|ladai	3	noun-f	fight, quarrel	seed	
+صلح		sulah|sulh	2	noun-f	reconciliation, peace	seed	
+بھکھ	بھُکھّ	bhukh|bhukkh	3	noun-f	hunger	seed	
+نیند		neend|nind	3	noun-f	sleep	seed	
+سواد		swad|suaad	3	noun-m	taste, enjoyment	seed	
+رنگ		rang	4	noun-m	color	seed	shared with Urdu
+آواز		awaz|aawaz	4	noun-f	voice, sound	seed	shared with Urdu
+چنگا	چَنگا	changa	5	adj	good (m)	seed	
+چنگی	چَنگی	changi	5	adj	good (f)	seed	
+چنگے	چَنگے	change|changay	5	adj	good (m pl)	seed	
+چنگیاں	چَنگیاں	changian|changiyan	3	adj	good (f pl)	seed	
+ماڑا		maara|mara	4	adj	bad, weak, poor (m)	seed	
+ماڑی		maari|mari	4	adj	bad, weak, poor (f)	seed	
+ماڑے		maare|maray	3	adj	bad, weak, poor (m pl)	seed	
+وڈا	وَڈّا	vadda|wadda|wada	5	adj	big, great, elder (m)	seed	
+وڈی	وَڈّی	vaddi|waddi|wadi	5	adj	big, great, elder (f)	seed	
+وڈے	وَڈّے	vadde|wadde|wadday	5	adj	big, great, elder (m pl)	seed	
+وڈیاں	وَڈّیاں	vaddian|waddiyan	3	adj	big, great (f pl)	seed	
+نکا	نِکّا	nikka|nika	4	adj	small, little, younger (m)	seed	
+نکی	نِکّی	nikki|niki	4	adj	small, little, younger (f)	seed	
+نکے	نِکّے	nikke|nikkay	4	adj	small, little (m pl)	seed	
+چھوٹا		chhota|chota	4	adj	small, younger (m)	seed	shared with Urdu
+چھوٹی		chhoti|choti	4	adj	small, younger (f)	seed	shared with Urdu
+چھوٹے		chhote|chotay	4	adj	small, younger (m pl)	seed	shared with Urdu
+لما	لَمّا	lamma|lama	3	adj	long, tall (m)	seed	also written لمبا
+لمی	لَمّی	lammi|lami	3	adj	long, tall (f)	seed	also written لمبی
+لمے	لَمّے	lamme|lammay	3	adj	long, tall (m pl)	seed	also written لمبے
+اچا	اُچّا	uchcha|ucha	3	adj	high, tall, loud (m)	seed	
+اچی	اُچّی	uchchi|uchi	3	adj	high, tall, loud (f)	seed	
+اچے	اُچّے	uchche|uchay	3	adj	high, tall (m pl)	seed	
+نیواں		neevan|nivan	3	adj	low (m)	seed	
+نواں	نَواں	navan|nawan	4	adj	new (m)	seed	
+نویں	نَویں	naveen|nawen|navin	4	adj	new (f, or m pl)	seed	
+نویاں	نَویاں	navian|nawiyan	3	adj	new (f pl)	seed	
+پرانا		purana|puraana	4	adj	old (things) (m)	seed	shared with Urdu
+پرانی		purani	4	adj	old (things) (f)	seed	shared with Urdu
+پرانے		purane|puranay	4	adj	old (things) (m pl)	seed	shared with Urdu
+سوہݨا		sohna	4	adj	beautiful, handsome (m)	seed	also written سوہنا
+سوہݨی		sohni	4	adj	beautiful (f)	seed	also written سوہنی
+سوہݨے		sohne|sohnay	3	adj	beautiful (m pl)	seed	also written سوہنے
+گرم		garam|garm	4	adj	hot, warm	seed	shared with Urdu
+ٹھنڈا		thanda	4	adj	cold, cool (m)	seed	shared with Urdu
+ٹھنڈی		thandi	4	adj	cold, cool (f)	seed	shared with Urdu
+ٹھنڈے		thande|thanday	3	adj	cold, cool (m pl)	seed	shared with Urdu
+تتا	تَتّا	tatta|tata	3	adj	hot (m)	seed	
+تتی	تَتّی	tatti|tati	2	adj	hot (f)	seed	
+سوکھا		saukha|sokha	4	adj	easy, comfortable (m)	seed	
+سوکھی		saukhi|sokhi	3	adj	easy, comfortable (f)	seed	
+سوکھے		saukhe|sokhe	3	adj	easy, comfortable (m pl)	seed	
+اوکھا		aukha|okha	4	adj	difficult, hard (m)	seed	
+اوکھی		aukhi|okhi	3	adj	difficult, hard (f)	seed	
+اوکھے		aukhe|okhay	3	adj	difficult, hard (m pl)	seed	
+صحیح		sahih|sahi	4	adj	correct, right	seed	shared with Urdu
+غلط		ghalat|galat	4	adj	wrong, incorrect	seed	shared with Urdu
+پورا		poora|pura	4	adj	full, complete (m)	seed	shared with Urdu
+پوری		poori|puri	4	adj	full, complete (f)	seed	shared with Urdu
+پورے		poore|puray	4	adj	full, complete (m pl)	seed	shared with Urdu
+خالی		khali|khaali	3	adj	empty	seed	shared with Urdu
+کالا		kaala|kala	3	adj	black (m)	seed	shared with Urdu
+کالی		kaali|kali	3	adj	black (f)	seed	shared with Urdu
+چٹا	چِٹّا	chitta|chita	3	adj	white (m)	seed	
+چٹی	چِٹّی	chitti|chiti	3	adj	white (f)	seed	
+لال		laal|lal	3	adj	red	seed	shared with Urdu
+ہرا	ہَرا	hara	3	adj	green (m)	seed	shared with Urdu
+پیلا		peela|pila	3	adj	yellow (m)	seed	shared with Urdu
+نیلا		neela|nila	3	adj	blue (m)	seed	shared with Urdu
+گوڑھا		goorha|gurha	2	adj	deep, dark (of a color) (m)	seed	
+اگلا	اَگلا	agla	4	adj	next, following (m)	seed	shared with Urdu
+اگلی	اَگلی	agli	4	adj	next, following (f)	seed	shared with Urdu
+اگلے	اَگلے	agle|aglay	4	adj	next, following (m pl)	seed	shared with Urdu
+پچھلا	پِچھلا	pichhla|pichla	4	adj	previous, last (m)	seed	shared with Urdu
+پچھلی	پِچھلی	pichhli|pichli	4	adj	previous, last (f)	seed	shared with Urdu
+پچھلے	پِچھلے	pichhle|pichlay	4	adj	previous, last (m pl)	seed	shared with Urdu
+وکھرا	وَکھرا	vakhra|wakhra	4	adj	different, separate (m)	seed	
+وکھری	وَکھری	vakhri|wakhri	4	adj	different, separate (f)	seed	
+وکھرے	وَکھرے	vakhre|wakhray	4	adj	different, separate (m pl)	seed	
+اصلی		asli	3	adj	real, genuine	seed	shared with Urdu
+سچا	سَچّا	sachcha|sacha	3	adj	true, honest (m)	seed	shared with Urdu
+سچی	سَچّی	sachchi|sachi	3	adj	true, honest (f) | truly	seed	shared with Urdu
+جھوٹا		jhoota|jhuta	3	adj	false, liar (m)	seed	shared with Urdu
+پکا	پَکّا	pakka|paka	3	adj	firm, ripe, cooked, permanent (m)	seed	
+کچا	کَچّا	kachcha|kacha	3	adj	raw, unripe, temporary (m)	seed	
+سستا		sasta	3	adj	cheap (m)	seed	
+مہنگا		mehnga|mahinga	3	adj	expensive (m)	seed	
+امیر		ameer|amir	3	adj	rich	seed	shared with Urdu
+غریب		ghareeb|garib	3	adj	poor	seed	shared with Urdu
+ضروری		zaroori|zaruri	4	adj	necessary, important	seed	shared with Urdu
+اہم		aham|ahem	4	adj	important	seed	shared with Urdu
+مشکل		mushkil	4	adj	difficult | difficulty	seed	shared with Urdu
+آسان		asaan|aasan	4	adj	easy	seed	shared with Urdu
+ممکن		mumkin	3	adj	possible	seed	shared with Urdu
+ناممکن		namumkin	2	adj	impossible	seed	shared with Urdu
+مکمل		mukammal	4	adj	complete	seed	shared with Urdu
+زیادہ		zyada|ziada	5	adj	more, much	seed	shared with Urdu
+تھوڑا		thora|thorha	4	adj	little, a little (m)	seed	shared with Urdu
+تھوڑی		thori|thorhi	4	adj	little, a little (f)	seed	shared with Urdu
+تھوڑے		thore|thoray	4	adj	few, a few (m pl)	seed	
+سارا		saara|sara	5	adj	all, whole (m)	seed	shared with Urdu
+ساری		saari|sari	5	adj	all, whole (f)	seed	shared with Urdu
+سارے		saare|sare|saray	5	adj	all (m pl)	seed	shared with Urdu
+ساریاں		saarian|sariyan	3	adj	all (f pl)	seed	
+بڑا		bara|bada	4	adj	big, very (m)	seed	shared with Urdu; for "big" Punjabi usually says وڈا
+بڑی		bari|badi	4	adj	big, very (f)	seed	shared with Urdu; for "big" Punjabi usually says وڈا
+بڑے		bare|baday	4	adj	big, very (m pl)	seed	shared with Urdu; for "big" Punjabi usually says وڈا
+کمزور		kamzor	3	adj	weak	seed	shared with Urdu
+بیمار		bimar|beemar	3	adj	ill, sick	seed	shared with Urdu
+راضی		raazi|razi	3	adj	well, content, agreed	seed	
+خوش		khush	4	adj	happy	seed	shared with Urdu
+اداس		udaas|udas	3	adj	sad	seed	shared with Urdu
+سیاݨا		siana|syana	3	adj	wise, sensible (m)	seed	also written سیانا
+جھلا	جھَلّا	jhalla|jhala	2	adj	crazy, foolish (m)	seed	
+کملا	کَملا	kamla	2	adj	foolish, simple-minded (m)	seed	
+بھولا		bhola	3	adj	innocent, naive (m)	seed	
+مٹھا	مِٹّھا	mittha|mitha	3	adj	sweet (m)	seed	
+کوڑا		kaura|kora	2	adj	bitter (m)	seed	
+کھٹا	کھَٹّا	khatta|khata	3	adj	sour (m)	seed	
+سکا	سُکّا	sukka|suka	3	adj	dry (m)	seed	
+گلا	گِلّا	gilla|gala	3	adj	wet (m) | throat (گَلا)	seed	two readings; other reading: گَلا
+بھارا		bhaara|bhara	3	adj	heavy (m)	seed	
+ہولا		haula|hola	2	adj	light (in weight) (m)	seed	
+موٹا		mota	3	adj	fat, thick (m)	seed	
+پتلا	پَتلا	patla	3	adj	thin (m)	seed	
+ڈونگھا		doonga|dunga	2	adj	deep (m)	seed	
+چوڑا		chaura|chora	2	adj	wide (m)	seed	
+سدھا	سِدّھا	siddha|sidha	3	adj	straight, simple, direct (m)	seed	
+پٹھا	پُٹّھا	puttha|putha	2	adj	reversed, upside down (m)	seed	same spelling as Urdu پٹھا "muscle"
+ٹیڈھا		tedha|teda	2	adj	crooked (m)	seed	
+صاف		saaf|saf	4	adj	clean, clear	seed	shared with Urdu
+گندا		ganda	3	adj	dirty (m)	seed	
+دور		door|daur|dur	4	adj	far | era, period (دَور)	seed	two readings
+مختلف		mukhtalif	4	adj	different, various	seed	shared with Urdu
+اصل		asal|asl	4	adj	real, original | origin	seed	shared with Urdu
+بنیادی		bunyadi	4	adj	basic, fundamental	seed	shared with Urdu
+مناسب		munasib	3	adj	appropriate, suitable	seed	shared with Urdu
+قومی		qaumi|qomi	3	adj	national	seed	shared with Urdu
+سرکاری		sarkari	3	adj	governmental, official	seed	shared with Urdu
+سماجی		samaji|samaaji	3	adj	social	seed	shared with Urdu
+سیاسی		siyasi	3	adj	political	seed	shared with Urdu
+معاشی		maashi|ma'ashi	3	adj	economic	seed	shared with Urdu
+تعلیمی		taleemi	3	adj	educational	seed	shared with Urdu
+تحقیقی		tehqeeqi|tahqiqi	3	adj	research, investigative	seed	shared with Urdu
+علمی		ilmi	3	adj	academic, scholarly	seed	shared with Urdu
+ادبی		adabi	3	adj	literary	seed	shared with Urdu
+لسانی		lisani	2	adj	linguistic	seed	shared with Urdu
+مقامی		maqami|muqami	3	adj	local	seed	shared with Urdu
+عالمی		aalmi|almi	3	adj	global, international	seed	shared with Urdu
+دیسی		desi	3	adj	local, native, homemade	seed	
+شہری		shehri|shahri	3	adj	urban | citizen	seed	shared with Urdu
+پینڈو		paindu|pendu	3	adj	rural, villager	seed	
+پنجابی		punjabi|panjabi	5	adj	Punjabi (language, person)	seed	shared with Urdu
+پاکستانی		pakistani	4	adj	Pakistani	seed	
+اردو		urdu	4	noun-f	Urdu (language)	seed	shared with Urdu
+انگریزی		angrezi	4	noun-f	English (language)	seed	shared with Urdu
+سرائیکی		saraiki	3	noun-f	Saraiki (language)	seed	
+پشتو		pashto|pushto	3	noun-f	Pashto (language)	seed	shared with Urdu
+سندھی		sindhi	3	noun-f	Sindhi (language)	seed	shared with Urdu
+بلوچی		balochi	3	noun-f	Balochi (language)	seed	shared with Urdu
+ہندکو		hindko	2	noun-f	Hindko (language)	seed	
+پوٹھوہاری		pothohari|pothwari	2	noun-f	Pothohari (language)	seed	
+عربی		arabi	3	noun-f	Arabic (language)	seed	shared with Urdu
+فارسی		farsi|faarsi	3	noun-f	Persian (language)	seed	shared with Urdu
+ہندی		hindi	3	noun-f	Hindi (language)	seed	
+گرمکھی		gurmukhi	3	noun-f	Gurmukhi (script)	seed	
+شاہمکھی		shahmukhi	3	noun-f	Shahmukhi (the Perso-Arabic script for Punjabi)	seed	also written شاہ مکھی
+سکول		school|sakool	4	noun-m	school	seed	shared with Urdu
+کالج		college|kalij	4	noun-m	college	seed	shared with Urdu
+یونیورسٹی		university|yoonivarsiti	4	noun-f	university	seed	shared with Urdu
+جامعہ		jamia|jaamia	3	noun-f	university	seed	formal; shared with Urdu
+ادارہ		idara|idaara	4	noun-m	institution, organization	seed	shared with Urdu
+شعبہ		shoba|shuba	4	noun-m	department, field	seed	shared with Urdu
+جماعت		jamaat|jamat	3	noun-f	class, grade | group	seed	shared with Urdu
+استاد		ustad|ustaad	4	noun-m	teacher	seed	shared with Urdu
+شاگرد		shagird|shaagird	3	noun-m	student, pupil	seed	
+طالب		talib|taalib	3	noun-m	student (in طالب علم), seeker	seed	shared with Urdu
+علم		ilm	4	noun-m	knowledge	seed	shared with Urdu
+پڑھائی	پَڑھائی	parhai	4	noun-f	studies, education	seed	
+لکھائی	لِکھائی	likhai	3	noun-f	writing, handwriting	seed	
+لکھت	لِکھت	likhat	3	noun-f	writing, written text	seed	
+لکھاری	لِکھاری	likhari|likhaari	3	noun-m	writer, author	seed	
+مصنف		musannif	3	noun-m	author	seed	shared with Urdu
+کھوج		khoj	3	noun-f	research, search	seed	
+کھوجی		khoji	2	noun-m	researcher, seeker	seed	
+تحقیق		tehqeeq|tahqiq	5	noun-f	research	seed	shared with Urdu
+محقق		muhaqqiq	3	noun-m	researcher	seed	shared with Urdu
+مطالعہ		mutalia|mutaala	4	noun-m	study, reading	seed	shared with Urdu
+نتیجہ		nateeja|natija	5	noun-m	result, conclusion	seed	also written نتیجا
+نتیجے		nateeje|natijay	4	noun-m	results	seed	
+نتیجیاں		nateejian|natijiyan	2	noun-m	results (before a postposition)	seed	
+نتائج		nataij|nataaij	3	noun-m	results (formal plural)	seed	shared with Urdu
+طریقہ		tareeqa|tariqa	5	noun-m	method, way	seed	also written طریقا
+طریقے		tareeqe|tariqay	4	noun-m	methods, ways	seed	
+طریقیاں		tareeqian|tariqiyan	2	noun-m	methods (before a postposition)	seed	
+ڈھنگ		dhang	3	noun-m	way, manner, method	seed	
+ڈیٹا		data|deta	4	noun-m	data	seed	shared with Urdu
+اعداد		adaad|aedad	3	noun-m	figures, numbers (as in اعداد و شمار)	seed	shared with Urdu
+شمار		shumar|shumaar	3	noun-m	count, reckoning	seed	shared with Urdu
+جدول		jadwal|jadval	4	noun-m	table	seed	shared with Urdu
+شکل		shakal|shakl	4	noun-f	figure, shape, form	seed	shared with Urdu
+تصویر		tasveer|tasvir	4	noun-f	picture, image	seed	shared with Urdu
+نقشہ		naqsha|naksha	3	noun-m	map, chart, plan	seed	shared with Urdu
+گراف		graph|giraf	3	noun-m	graph	seed	shared with Urdu
+خانہ		khana|khaana	3	noun-m	cell (of a table), box, compartment	seed	
+قطار		qatar|qataar	3	noun-f	row, line	seed	
+کالم		column|kaalam	3	noun-m	column	seed	
+باب		baab|bab	4	noun-m	chapter	seed	shared with Urdu
+حصہ		hissa	5	noun-m	part, section, share	seed	shared with Urdu
+حصے		hisse|hissay	4	noun-m	parts, sections	seed	
+تجزیہ		tajzia|tajziya	4	noun-m	analysis	seed	shared with Urdu
+تجربہ		tajurba|tajruba	4	noun-m	experiment, experience	seed	shared with Urdu
+تجربے		tajurbe|tajrubay	3	noun-m	experiments, experiences	seed	
+مشاہدہ		mushahida	3	noun-m	observation	seed	shared with Urdu
+نظریہ		nazria|nazariya	4	noun-m	theory, viewpoint	seed	shared with Urdu
+اصول		usool|usul	4	noun-m	principle, rule	seed	
+مقصد		maqsad	4	noun-m	aim, purpose	seed	shared with Urdu
+مقاصد		maqasid	3	noun-m	aims, objectives	seed	
+مفروضہ		mafrooza|mafruza	3	noun-m	hypothesis, assumption	seed	shared with Urdu
+نمونہ		namoona|namuna	4	noun-m	sample, example, model	seed	shared with Urdu
+نمونے		namoone|namunay	3	noun-m	samples	seed	
+سوالنامہ		sawalnama	3	noun-m	questionnaire	seed	shared with Urdu
+سروے		survey|sarve	4	noun-m	survey	seed	shared with Urdu
+انٹرویو		interview|intarvyu	3	noun-m	interview	seed	shared with Urdu
+رپورٹ		report|riport	4	noun-f	report	seed	shared with Urdu
+مقالہ		maqala|maqaala	4	noun-m	thesis, research paper	seed	shared with Urdu
+مضمون		mazmoon|mazmun	4	noun-m	article, essay | subject	seed	shared with Urdu
+موضوع		mauzoo|mozu	4	noun-m	topic, subject	seed	shared with Urdu
+عنوان		unwan|unwaan	3	noun-m	title, heading	seed	
+حوالہ		hawala|hawaala	4	noun-m	reference, citation	seed	shared with Urdu
+حوالے		hawale|hawalay	4	noun-m	references | in relation to	seed	
+کتابیات		kitabiyat	2	noun-f	bibliography	seed	
+خلاصہ		khulasa|khulaasa	4	noun-m	summary, abstract	seed	shared with Urdu
+تعارف		taaruf|taruf	4	noun-m	introduction	seed	shared with Urdu
+دیباچہ		dibacha|deebacha	2	noun-m	preface	seed	
+مقدمہ		muqaddama	3	noun-m	preface, introduction | lawsuit	seed	
+سفارشات		sifarishat	3	noun-f	recommendations	seed	shared with Urdu
+حدود		hudood|hudud	3	noun-f	limits, boundaries	seed	
+دائرہ		daira|daaira	3	noun-m	scope, circle	seed	
+جائزہ		jaiza|jaaiza	4	noun-m	review, survey, assessment	seed	shared with Urdu
+تنقید		tanqeed|tanqid	3	noun-f	criticism, critique	seed	
+تبصرہ		tabsira|tabsara	3	noun-m	comment, review	seed	shared with Urdu
+دلیل		daleel|dalil	3	noun-f	argument, evidence	seed	
+ثبوت		saboot|sabut	3	noun-m	proof, evidence	seed	
+دعوی	دعویٰ	daawa|dawa	3	noun-m	claim	seed	
+حقیقت		haqeeqat|haqiqat	4	noun-f	reality, fact	seed	shared with Urdu
+واقعہ		waqia|waqea	3	noun-m	event, incident	seed	shared with Urdu
+عمل		amal	4	noun-m	process, action	seed	shared with Urdu
+نظام		nizam|nizaam	4	noun-m	system	seed	shared with Urdu
+ڈھانچہ		dhancha|dhaancha	3	noun-m	structure, framework	seed	shared with Urdu
+ماڈل		model|maadal	3	noun-m	model	seed	shared with Urdu
+پیمانہ		paimana|pemana	3	noun-m	scale, measure	seed	shared with Urdu
+معیار		miyar|meyaar	3	noun-m	standard, quality	seed	shared with Urdu
+درجہ		darja	3	noun-m	degree, grade, level	seed	shared with Urdu
+سطح		satah|sath	3	noun-f	level, surface	seed	shared with Urdu
+شرح		sharah|sharh	3	noun-f	rate | commentary	seed	shared with Urdu
+تعداد		tadaad|tadad	4	noun-f	number, count	seed	shared with Urdu
+مقدار		miqdar|miqdaar	3	noun-f	quantity, amount	seed	shared with Urdu
+تناسب		tanasub	3	noun-m	proportion, ratio	seed	shared with Urdu
+تقسیم		taqseem|taqsim	3	noun-f	distribution, division | Partition (1947)	seed	shared with Urdu
+حساب		hisab|hisaab	3	noun-m	calculation, account	seed	shared with Urdu
+پیمائش		paimaish	3	noun-f	measurement	seed	shared with Urdu
+اوسط		ausat|osat	3	noun-f	average	seed	
+اثر		asar	4	noun-m	effect, influence	seed	shared with Urdu
+اثرات		asraat|asrat	3	noun-m	effects	seed	
+تبدیلی		tabdeeli|tabdili	4	noun-f	change	seed	shared with Urdu
+تبدیلیاں		tabdeelian|tabdiliyan	3	noun-f	changes	seed	
+ترقی		taraqqi|taraqi	4	noun-f	development, progress	seed	shared with Urdu
+فرق		farq	4	noun-m	difference	seed	shared with Urdu
+تعلق		taalluq|taluq	4	noun-m	relation, connection	seed	shared with Urdu
+رشتہ		rishta	3	noun-m	relation, relationship	seed	shared with Urdu
+وجہ		wajah|waja	5	noun-f	reason, cause	seed	shared with Urdu
+سبب		sabab	3	noun-m	cause	seed	shared with Urdu
+معلومات		maloomat|malumat	4	noun-f	information	seed	shared with Urdu
+سائنس		science|sains	4	noun-f	science	seed	shared with Urdu
+ادب		adab	4	noun-m	literature | respect, manners	seed	shared with Urdu
+شاعری		shairi|shaeri	4	noun-f	poetry	seed	shared with Urdu
+شاعر		shair|shaer	4	noun-m	poet	seed	shared with Urdu
+شعر		sher	3	noun-m	couplet, verse	seed	shared with Urdu
+کہاݨی		kahani|kahaani	4	noun-f	story	seed	also written کہانی
+کہاݨیاں		kahanian|kahaniyan	3	noun-f	stories	seed	also written کہانیاں
+قصہ		qissa|kissa	3	noun-m	tale, story	seed	
+ناول		novel|naval	3	noun-m	novel	seed	shared with Urdu
+تاریخ		tareekh|tarikh	5	noun-f	history | date	seed	shared with Urdu
+سماج		samaj|samaaj	3	noun-m	society	seed	
+معاشرہ		muashra|maashra	4	noun-m	society	seed	shared with Urdu
+رہتل		rehtal|rahtal	2	noun-f	culture, civilization	seed	used in Pakistani Punjabi writing
+ثقافت		saqafat	3	noun-f	culture	seed	shared with Urdu
+تعلیم		taleem|talim	5	noun-f	education	seed	shared with Urdu
+صحت		sehat|sihat	4	noun-f	health	seed	shared with Urdu
+بیماری		bimari|beemari	4	noun-f	illness, disease	seed	shared with Urdu
+دوائی		dawai|dvai	3	noun-f	medicine	seed	
+ہسپتال		hospital|haspataal	3	noun-m	hospital	seed	shared with Urdu
+ڈاکٹر		doctor|daktar	4	noun-m	doctor	seed	shared with Urdu
+علاج		ilaj|ilaaj	4	noun-m	treatment, cure	seed	shared with Urdu
+حکومت		hakoomat|hukumat	4	noun-f	government	seed	shared with Urdu
+سرکار		sarkar|sarkaar	4	noun-f	government	seed	
+قانون		qanoon|kanoon	4	noun-m	law	seed	shared with Urdu
+عدالت		adalat|adaalat	3	noun-f	court	seed	shared with Urdu
+سیاست		siyasat	3	noun-f	politics	seed	shared with Urdu
+معیشت		maeeshat|maishat	3	noun-f	economy	seed	shared with Urdu
+صوبہ		suba|sooba	4	noun-m	province	seed	shared with Urdu
+ضلع		zila|zilla	4	noun-m	district	seed	shared with Urdu
+تحصیل		tehsil|tahseel	3	noun-f	tehsil (sub-district)	seed	
+کمپیوٹر		computer|kampyutar	4	noun-m	computer	seed	shared with Urdu
+انٹرنیٹ		internet	4	noun-m	internet	seed	shared with Urdu
+فائل		file|fail	3	noun-f	file	seed	shared with Urdu
+موبائل		mobile|mobail	3	noun-m	mobile phone	seed	shared with Urdu
+فون		phone|fon	4	noun-m	phone	seed	
+پروگرام		program|programme	3	noun-m	program	seed	shared with Urdu
+خیال		khayal|khyal	4	noun-m	idea, thought, care	seed	shared with Urdu
+وچار	وِچار	vichar|wichar	3	noun-m	thought, view	seed	
+رائے		raye|rai	4	noun-f	opinion	seed	shared with Urdu
+مثال		misal|misaal	4	noun-f	example	seed	shared with Urdu
+مثالاں		misalan|misaalan	3	noun-f	examples	seed	
+نمبر		number|nambar	4	noun-m	number, marks	seed	shared with Urdu
+امتحان		imtihan|imtehaan	4	noun-m	examination	seed	shared with Urdu
+ڈگری		degree|digri	3	noun-f	degree	seed	shared with Urdu
+داخلہ		dakhla|daakhla	3	noun-m	admission, entry	seed	shared with Urdu
+نصاب		nisab|nisaab	3	noun-m	syllabus, curriculum	seed	shared with Urdu
+سبق		sabaq|sabak	3	noun-m	lesson	seed	
+کانفرنس		conference|kanfrans	3	noun-f	conference	seed	shared with Urdu
+جریدہ		jareeda|jarida	3	noun-m	journal	seed	shared with Urdu
+رسالہ		risala|risaala	3	noun-m	magazine	seed	shared with Urdu
+اشاعت		ishaat|ishaa'at	3	noun-f	publication	seed	shared with Urdu
+ترجمہ		tarjuma|tarjama	4	noun-m	translation	seed	shared with Urdu
+ترجمے		tarjume|tarjamay	3	noun-m	translations	seed	
+مقابلہ		muqabla|muqaabla	3	noun-m	competition, comparison	seed	shared with Urdu
+کوشش		koshish	4	noun-f	effort, attempt	seed	shared with Urdu
+محنت		mehnat|mihnat	4	noun-f	hard work	seed	shared with Urdu
+کامیابی		kamyabi|kaamyaabi	4	noun-f	success	seed	shared with Urdu
+ناکامی		nakami|naakaami	3	noun-f	failure	seed	shared with Urdu
+مدد		madad	4	noun-f	help	seed	shared with Urdu
+لوڑ		lor|lorr	4	noun-f	need	seed	
+ضرورت		zaroorat|zarurat	4	noun-f	need, necessity	seed	shared with Urdu
+فائدہ		faida|faaida	4	noun-m	benefit, advantage	seed	shared with Urdu
+نقصان		nuqsan|nuksaan	4	noun-m	loss, harm	seed	shared with Urdu
+استعمال		istemal|istimaal	4	noun-m	use	seed	shared with Urdu; Punjabi also says ورتوں
+لحاظ		lihaz|lihaaz	3	noun-m	regard, respect (as in ایس لحاظ نال)	seed	
+طور		taur|tor	4	noun-m	manner, way (as in خاص طور تے)	seed	
+سلسلہ		silsila	3	noun-m	series, connection	seed	
+نسبت		nisbat	3	noun-f	relation, ratio	seed	
+ثابت		sabit|saabit	3	adj	proven	seed	shared with Urdu
+واضح		wazeh|wazay	3	adj	clear, evident	seed	shared with Urdu
+ظاہر		zahir|zaahir	3	adj	apparent, evident	seed	
+شامل		shamil|shaamil	4	adj	included	seed	shared with Urdu
+حاصل		hasil|haasil	4	adj	obtained, achieved	seed	shared with Urdu
+پیش		pesh	4	adj	presented (as in پیش کرنا)	seed	shared with Urdu
+شروع		shuru|shuroo	5	noun-m	beginning, start	seed	shared with Urdu
+ختم		khatam|khatm	4	adj	finished, ended	seed	shared with Urdu
+سلام		salam|salaam	4	noun-m	greeting, peace	seed	shared with Urdu
+شکریہ		shukriya|shukria	4	noun-m	thank you	seed	shared with Urdu
+مہربانی		meharbani|mehrbani	4	noun-f	kindness | please	seed	
+خیر		khair|kher	4	noun-f	well-being, goodness	seed	shared with Urdu
+اللہ		allah	5	name	Allah, God	seed	
+پاکستان		pakistan	5	name	Pakistan	seed	
+ہندوستان		hindustan|hindostan	3	name	India	seed	
+بھارت		bharat	3	name	India	seed	
+چین		cheen|chin	3	name	China	seed	
+افغانستان		afghanistan	3	name	Afghanistan	seed	
+ایران		iran	3	name	Iran	seed	
+بنگلہ		bangla	2	name	Bangla (as in بنگلہ دیش, Bangladesh)	seed	
+امریکہ		amreeka|america	3	name	America, the USA	seed	
+برطانیہ		bartania|bartaniya	3	name	Britain	seed	
+انگلینڈ		england|inglaind	3	name	England	seed	
+کینیڈا		canada|kaneda	3	name	Canada	seed	
+آسٹریلیا		australia	2	name	Australia	seed	
+ترکی		turkey|turki	3	name	Turkey	seed	
+سعودی		saudi	3	name	Saudi (as in سعودی عرب)	seed	
+عرب		arab	3	name	Arab, Arabia	seed	
+عراق		iraq|iraaq	2	name	Iraq	seed	
+مصر		misr|egypt	2	name	Egypt	seed	
+جاپان		japan|jaapan	2	name	Japan	seed	
+روس		roos|rus	2	name	Russia	seed	
+جرمنی		germany|jarmani	2	name	Germany	seed	
+فرانس		france|faraans	2	name	France	seed	
+نیپال		nepal	2	name	Nepal	seed	
+ملائیشیا		malaysia	2	name	Malaysia	seed	
+قطر		qatar	2	name	Qatar	seed	
+دبئی		dubai	2	name	Dubai	seed	
+کویت		kuwait	2	name	Kuwait	seed	
+پنجاب		punjab|panjab	5	name	Punjab	seed	
+سندھ		sindh	4	name	Sindh | the Indus river	seed	
+بلوچستان		balochistan|baluchistan	3	name	Balochistan	seed	
+خیبر		khyber|khaibar	3	name	Khyber (as in خیبر پختونخوا)	seed	
+پختونخوا		pakhtunkhwa	3	name	Pakhtunkhwa (as in خیبر پختونخوا)	seed	
+گلگت		gilgit	2	name	Gilgit	seed	
+بلتستان		baltistan	2	name	Baltistan	seed	
+کشمیر		kashmir	3	name	Kashmir	seed	
+آزاد		azad|aazad	3	adj	free | Azad (as in آزاد کشمیر)	seed	shared with Urdu
+لاہور		lahore|lahor	5	name	Lahore	seed	
+کراچی		karachi	4	name	Karachi	seed	
+اسلام		islam	4	name	Islam | Islam- (as in اسلام آباد)	seed	
+آباد		abad|aabad	3	adj	inhabited | -abad (in city names: اسلام آباد، فیصل آباد)	seed	shared with Urdu
+راولپنڈی		rawalpindi	3	name	Rawalpindi	seed	
+پنڈی		pindi	3	name	Pindi (Rawalpindi)	seed	
+فیصل		faisal	3	name	Faisal (as in فیصل آباد)	seed	
+ملتان		multan	3	name	Multan	seed	
+گوجرانوالہ		gujranwala	3	name	Gujranwala	seed	
+سیالکوٹ		sialkot	3	name	Sialkot	seed	
+گجرات		gujrat|gujraat	3	name	Gujrat	seed	
+سرگودھا		sargodha	3	name	Sargodha	seed	
+بہاولپور		bahawalpur	3	name	Bahawalpur	seed	
+پشاور		peshawar	3	name	Peshawar	seed	
+کوئٹہ		quetta|koita	3	name	Quetta	seed	
+حیدرآباد		hyderabad|haidarabad	2	name	Hyderabad	seed	
+ساہیوال		sahiwal	3	name	Sahiwal	seed	
+شیخوپورہ		sheikhupura	3	name	Sheikhupura	seed	
+قصور		kasur|qasur	3	name	Kasur | fault (قصور)	seed	two readings
+جہلم		jhelum|jehlum	3	name	Jhelum (city and river)	seed	
+اوکاڑہ		okara	2	name	Okara	seed	
+جھنگ		jhang	2	name	Jhang	seed	
+اٹک		attock|atak	2	name	Attock	seed	
+چکوال		chakwal	2	name	Chakwal	seed	
+میانوالی		mianwali	2	name	Mianwali	seed	
+نارووال		narowal	2	name	Narowal	seed	
+ننکانہ		nankana	2	name	Nankana (as in ننکانہ صاحب)	seed	
+صاحب		sahib|saab	4	noun-m	sir, Mr, Sahib	seed	
+مری		murree|mari	2	name	Murree	seed	
+امرتسر		amritsar	2	name	Amritsar	seed	
+جالندھر		jalandhar	2	name	Jalandhar	seed	
+لدھیانہ		ludhiana	2	name	Ludhiana	seed	
+پٹیالہ		patiala	2	name	Patiala	seed	
+دلی		dilli|delhi	3	name	Delhi	seed	
+راوی		ravi|raavi	3	name	the Ravi river	seed	
+چناب		chenab|chanab	3	name	the Chenab river	seed	
+ستلج		sutlej|satluj	2	name	the Sutlej river	seed	
+بیاس		beas|bias	2	name	the Beas river	seed	
+پوٹھوہار		pothohar	2	name	Pothohar (plateau region)	seed	
+ماجھا		majha|maajha	2	name	Majha (central Punjab region)	seed	
+دوآبہ		doaba	2	name	Doaba (region between rivers)	seed	
+کے		ke|kay	5	part	having done (joins two actions: کر کے, جا کے)	seed	same spelling as Urdu کے "of"
+جاݨ		jaan|jan	4	verb	going (verbal noun, as in جاݨ لئی)	seed	also written جان, which also means "life"
+آوݨ		aun|aavan	3	verb	coming (verbal noun, as in آوݨ لئی)	seed	also written آون
+ہوݨ		hon|hovan	4	verb	being (verbal noun, as in ہوݨ کرکے)	seed	also written ہون
+دیݨ		den|dain	3	verb	giving (verbal noun)	seed	also written دین
+لیݨ		lain|len	3	verb	taking (verbal noun)	seed	also written لین
+ویکھݨ		vekhan|wekhan	4	verb	seeing (verbal noun, as in ویکھݨ لئی)	seed	also written ویکھن
+لکھݨ	لِکھݨ	likhan	4	verb	writing (verbal noun)	seed	also written لکھن
+پڑھن	پَڑھن	parhan	4	verb	reading, studying (verbal noun)	seed	
+سمجھݨ	سَمجھݨ	samjhan	3	verb	understanding (verbal noun)	seed	also written سمجھن
+بولݨ		bolan	3	verb	speaking (verbal noun)	seed	also written بولن
+آؤ		aao|ao	4	verb	come (polite or plural)	seed	shared with Urdu
+جاؤ		jao|jaao	4	verb	go (polite or plural)	seed	
+دسو	دَسّو	dasso|daso	4	verb	tell (polite or plural)	seed	
+ویکھو		vekho|wekho	4	verb	see, look (polite or plural)	seed	
+سݨو	سُݨو	suno	4	verb	listen (polite or plural)	seed	also written سنو
+بیٹھو		baitho	3	verb	sit (polite or plural)	seed	shared with Urdu
+لکھو	لِکھو	likho	3	verb	write (polite or plural)	seed	shared with Urdu
+پڑھو	پَڑھو	parho	3	verb	read (polite or plural)	seed	shared with Urdu
+رکھو	رَکھو	rakho	3	verb	keep, put (polite or plural)	seed	shared with Urdu
+پچھو	پُچھو	puchho|pucho	3	verb	ask (polite or plural)	seed	
+چلو	چَلو	chalo	4	verb	let's go, all right | move (polite or plural)	seed	shared with Urdu
+دیوے		deve|dewe|devay	3	verb	(that) he or she give	seed	
+دیواں		devan|dewan	2	verb	(that) I give	seed	
+سݨی	سُݨی	suni	3	verb	heard (f)	seed	also written سنی
+پچھی	پُچھی	puchhi	2	verb	asked (f)	seed	
+ملی	مِلی	mili	4	verb	met, got, was found (f)	seed	shared with Urdu
+ملے	مِلے	mile|milay	4	verb	met, got, were found (m pl)	seed	shared with Urdu
+چلی	چَلی	chali	3	verb	went, moved (f)	seed	shared with Urdu
+ماری		maari|mari	3	verb	hit, killed (f)	seed	
+رکھی	رَکھی	rakhi	3	verb	kept, put (f)	seed	shared with Urdu
+رکھے	رَکھے	rakhe|rakhay	3	verb	kept, put (m pl)	seed	shared with Urdu
+دسی	دَسّی	dassi|dasi	3	verb	told (f)	seed	
+دسے	دَسّے	dasse|dassay	2	verb	told (m pl)	seed	
+کھادی		khadi	2	verb	ate, eaten (f)	seed	
+پیتی		peeti|piti	2	verb	drank (f)	seed	
+لبھی	لَبھی	labhi	3	verb	found (f)	seed	
+بݨی	بَݨی	bani	3	verb	became, was made (f)	seed	also written بنی
+سکی	سَکی	saki	3	verb	could (f)	seed	
+ٹری	ٹُری	turi	2	verb	walked, set off (f)	seed	
+چھڈی	چھَڈّی	chhaddi|chadi	3	verb	left (f)	seed	
+لبھدی	لَبھدی	labhdi	2	verb	finds, is found (f)	seed	
+ٹردی	ٹُردی	turdi	2	verb	walks (f)	seed	
+ورتدی	وَرتدی	vartdi|wartdi	2	verb	uses (f)	seed	
+ورتدے	وَرتدے	vartde|wartde	2	verb	use (m pl)	seed	
+رکھدے	رَکھدے	rakhde	3	verb	keep (m pl)	seed	
+دسدی	دَسّدی	dassdi	3	verb	tells (f)	seed	
+دسدے	دَسّدے	dassde	3	verb	tell (m pl)	seed	
+پچھدی	پُچھدی	puchhdi	2	verb	asks (f)	seed	
+پچھدے	پُچھدے	puchhde	2	verb	ask (m pl)	seed	
+لگا	لَگا	laga	4	verb	felt, started, was attached (m)	seed	shared with Urdu
+لگی	لَگی	lagi	4	verb	felt, started, was attached (f)	seed	shared with Urdu
+لگے	لَگے	lage|lagay	4	verb	felt, started (m pl)	seed	shared with Urdu
+کمایا		kamaya	3	verb	earned (m)	seed	
+پڑھایا	پَڑھایا	parhaya	3	verb	taught (m)	seed	
+سمجھایا	سَمجھایا	samjhaya	3	verb	explained (m)	seed	
+بلایا	بُلایا	bulaya	3	verb	called, invited (m)	seed	
+سدݨا	سَدّݨا	saddna|sadna	2	verb	to call, to invite	seed	also written سدنا
+سدیا	سَدّیا	saddya|saddeya	2	verb	called, invited (m)	seed	
+رکݨا	رُکݨا	rukna	3	verb	to stop (by itself)	seed	also written رکنا
+رکیا	رُکیا	rukya|rukeya	3	verb	stopped (m)	seed	
+روکݨا		rokna	3	verb	to stop (someone or something)	seed	also written روکنا
+بھلݨا	بھُلّݨا	bhullna|bhulna	3	verb	to forget	seed	also written بھلنا
+بھلیا	بھُلّیا	bhullya|bhuleya	3	verb	forgot, forgotten (m)	seed	
+بھل	بھُلّ	bhull|bhul	3	noun-f	mistake, oversight | forget (stem)	seed	
+سہݨا	سَہݨا	sehna|sahna	2	verb	to bear, to endure	seed	also written سہنا
+ڈٹھا	ڈِٹّھا	ditha|dittha	2	verb	saw, seen (m)	seed	literary
+کمائی		kamai	3	noun-f	earnings, income	seed	
+اوہنے		ohne|onne	4	pron	he, she (doer, in the past tense)	seed	as in اوہنے آکھیا
+ایہنے		ehne|ihne	3	pron	this one, he, she (doer, in the past tense)	seed	
+میتھوں		maithon|methon	3	pron	from me, by me	seed	
+تیتھوں		taithon|tethon	2	pron	from you (singular)	seed	
+ساتھوں		saathon|sathon	3	pron	from us, by us	seed	
+جیہدا		jehda|jihda	3	pron	whose (relative, m)	seed	
+کیہدا		kehda|kihda	3	pron	whose? (m)	seed	
+جیویں		jiven|jiwen|jive	4	conj	as, just as, like	seed	
+ایویں		iven|aiwen	3	adv	like this, in this way	seed	
+ہیٹھاں		hethan|hethaan	3	postp	below, beneath	seed	
+سانجھا		saanjha|sanjha	3	adj	shared, common, joint (m)	seed	
+سانجھ		saanjh|sanjh	3	noun-f	partnership, bond	seed	
+اوئے		oye|oe	3	part	hey (calling, informal)	seed	
+اچھا		achha|acha	4	adj	good, fine | all right	seed	shared with Urdu
+شاباش		shabash|shabaash	3	part	well done	seed	
+مبارک		mubarak|mubaarak	3	adj	blessed | congratulations	seed	
+معاف		maaf|muaf	3	adj	forgiven	seed	
+معافی		maafi|muafi	3	noun-f	apology, pardon	seed	
+بہتر		behtar|bahtar	4	adj	better	seed	shared with Urdu
+بہترین		behtareen|behtarin	4	adj	best, excellent	seed	shared with Urdu
+روزانہ		rozana	3	adv	daily	seed	shared with Urdu
+سالانہ		salana|saalana	3	adj	annual	seed	shared with Urdu
+اخیر	اَخِیر	akheer|akhir	3	noun-m	end	seed	
+ہزاراں		hazaran|hazaaraan	3	num	thousands	seed	
+لکھاں	لَکھاں	lakhan	3	num	lakhs (hundreds of thousands)	seed	
+کروڑاں		karoran	2	num	crores (tens of millions)	seed	
+سینکڑے		sainkre|sainkray	2	num	hundreds	seed	
+سجا	سَجّا	sajja|saja	3	adj	right (side) (m)	seed	
+کھبا	کھَبّا	khabba|khaba	3	adj	left (side) (m)	seed	
+چڑھدا	چَڑھدا	charhda	3	adj	eastern | rising (m)	seed	as in چڑھدا پنجاب "East Punjab"
+لہندا		lehnda|lahnda	3	adj	western | setting, going down (m)	seed	as in لہندا پنجاب "West Punjab"
+شمال		shumal|shimaal	3	noun-m	north	seed	
+جنوب		junoob|janub	3	noun-m	south	seed	
+مشرق		mashriq	3	noun-m	east	seed	
+مغرب		maghrib	3	noun-m	west | sunset prayer	seed	
+طلبہ		talaba	3	noun-m	students (formal plural)	seed	shared with Urdu
+اساتذہ		asatiza|asaatiza	3	noun-m	teachers (formal plural)	seed	shared with Urdu
+ماہر		mahir|maahir	3	noun-m	expert	seed	shared with Urdu
+ماہرین		mahireen|maahirin	3	noun-m	experts	seed	
+آبادی		abadi|aabaadi	4	noun-f	population	seed	shared with Urdu
+علاقہ		ilaqa|ilaaqa	4	noun-m	area, region	seed	shared with Urdu
+علاقے		ilaqe|ilaqay	4	noun-m	areas, regions	seed	
+ملکاں	مُلکاں	mulkan	3	noun-m	countries (before a postposition)	seed	
+دیہات		dehat|dihaat	3	noun-m	villages, countryside	seed	
+زراعت		zaraat|ziraat	3	noun-f	agriculture	seed	shared with Urdu
+کھیتی		kheti	3	noun-f	farming, crop	seed	
+کسان		kisan|kisaan	3	noun-m	farmer	seed	shared with Urdu
+مزدور		mazdoor|mazdur	3	noun-m	laborer	seed	shared with Urdu
+روزگار		rozgar|rozgaar	3	noun-m	employment, livelihood	seed	
+آمدن		aamdan|amdan	3	noun-f	income	seed	
+خرچہ		kharcha|kharch	3	noun-m	expense	seed	
+قیمت		qeemat|qimat	4	noun-f	price, value	seed	shared with Urdu
+منڈی		mandi	3	noun-f	market (wholesale)	seed	
+کاروبار		karobar|kaarobaar	3	noun-m	business	seed	shared with Urdu
+صنعت		sanat|sanaat	3	noun-f	industry	seed	shared with Urdu
+پیداوار		paidawar|pedawar	3	noun-f	production, yield	seed	
+وسائل		wasail|vasaail	3	noun-m	resources	seed	
+ماحول		mahol|maahaul	4	noun-m	environment, atmosphere	seed	shared with Urdu
+آلودگی		aloodgi|aludgi	3	noun-f	pollution	seed	shared with Urdu
+موسم		mausam|mosam	4	noun-m	weather, season	seed	shared with Urdu
+سیلاب		sailab|selaab	3	noun-m	flood	seed	shared with Urdu
+ہڑھ	ہَڑھ	harh	2	noun-m	flood	seed	
+بارش		barish|baarish	3	noun-f	rain	seed	shared with Urdu
+جنگل		jangal	3	noun-m	forest	seed	shared with Urdu
+جانور		janwar|jaanwar	3	noun-m	animal	seed	shared with Urdu
+پنچھی		panchhi|panchi	3	noun-m	bird	seed	
+عوام		awam|awaam	4	noun-m	the public, people	seed	shared with Urdu
+لوکائی		lokai	2	noun-f	people, humankind	seed	
+برادری		biradari|baradari	3	noun-f	community, clan	seed	
+مذہب		mazhab	3	noun-m	religion	seed	shared with Urdu
+دین		deen|din	3	noun-m	faith, religion	seed	
+رسم		rasam|rasm	3	noun-f	custom, ritual	seed	
+رواج		rivaj|riwaaj	3	noun-m	custom, tradition	seed	
+روایت		riwayat|rivayat	3	noun-f	tradition, narration	seed	shared with Urdu
+زبانی		zabani|zubaani	3	adj	oral, spoken	seed	
+لکھتی	لِکھتی	likhti	3	adj	written	seed	
+لہجہ		lehja|lahja	3	noun-m	accent, tone	seed	
+محاورہ		muhawra|mahavra	3	noun-m	idiom	seed	
+اکھاݨ	اَکھاݨ	akhaan|akhan	3	noun-m	proverb	seed	also written اکھان
+بجھارت	بُجھارت	bujharat|bujhaarat	2	noun-f	riddle	seed	
+مریض		mareez|mariz	3	noun-m	patient	seed	shared with Urdu
+دوا		dawa|dava	3	noun-f	medicine	seed	shared with Urdu
+چوݨ		chon|chone	3	noun-f	election	seed	also written چون
+ووٹ		vote|wot	3	noun-m	vote	seed	
+جمہوریت		jamhooriyat|jamhuriat	3	noun-f	democracy	seed	
+پارٹی		party|parti	3	noun-f	party	seed	
+اسمبلی		assembly|asembli	3	noun-f	assembly	seed	
+وزیر		wazir|vazeer	3	noun-m	minister	seed	shared with Urdu
+وزیراعظم		wazir-e-azam|wazireazam	3	noun-m	prime minister	seed	
+صدر		sadar|sadr	3	noun-m	president	seed	shared with Urdu
+فوج		fauj|foj	3	noun-f	army	seed	shared with Urdu
+پولیس		police|polees	3	noun-f	police	seed	shared with Urdu
+ریڈیو		radio|reidio	2	noun-m	radio	seed	
+ویڈیو		video	3	noun-f	video	seed	
+سمے	سَمے	same|samay	3	noun-m	at the time (of)	seed	
+بچت	بَچت	bachat	3	noun-f	savings	seed	
+قرضہ		qarza|karza	3	noun-m	loan, debt	seed	
+ٹیکس		tax|taiks	3	noun-m	tax	seed	shared with Urdu
+بینک		bank|baink	3	noun-m	bank	seed	shared with Urdu
+دفتر		daftar|daftur	4	noun-m	office	seed	shared with Urdu
+کمیٹی		committee|kamaiti	3	noun-f	committee	seed	
+میٹنگ		meeting|meting	3	noun-f	meeting	seed	
+رپورٹاں		reportan	2	noun-f	reports	seed	
+خیالاں		khayalan|khyalan	2	noun-m	ideas, thoughts (before a postposition)	seed	
+حال		haal|hal	4	noun-m	condition, state	seed	shared with Urdu
+حالات		halat|haalaat	4	noun-m	circumstances, conditions	seed	shared with Urdu
+صورت		surat|soorat	3	noun-f	situation, form, face	seed	shared with Urdu
+صورتحال		surat-e-haal|suratehal	3	noun-f	situation	seed	
+نکتہ		nukta|nuqta	3	noun-m	point (in an argument)	seed	
+نقطہ		nuqta|nukta	3	noun-m	dot, point	seed	shared with Urdu
+پہلو		pehlu|pahlu	3	noun-m	aspect, side	seed	shared with Urdu
+کردار		kirdar|kirdaar	4	noun-m	role, character	seed	shared with Urdu
+حیثیت		haisiyat|hesiyat	3	noun-f	status, position	seed	
+مقام		maqam|muqaam	3	noun-m	place, rank	seed	shared with Urdu
+ذمہ		zimma|zimmah	3	noun-m	responsibility (in ذمہ داری)	seed	shared with Urdu
+فیصلہ		faisla|fesla	4	noun-m	decision	seed	shared with Urdu
+فیصلے		faisle|faislay	3	noun-m	decisions	seed	
+حکم		hukam|hukm	3	noun-m	order, command	seed	
+منصوبہ		mansooba|mansuba	3	noun-m	plan, project	seed	shared with Urdu
+پالیسی		policy|palisi	3	noun-f	policy	seed	shared with Urdu
+قدم		qadam|kadam	3	noun-m	step	seed	
+مرحلہ		marhala	3	noun-m	stage, phase	seed	shared with Urdu
+مرحلے		marhale|marhalay	3	noun-m	stages, phases	seed	
+زمانہ		zamana|zamaana	3	noun-m	era, time	seed	shared with Urdu
+بحث		behas|bahs	3	noun-f	discussion, debate	seed	shared with Urdu
+گفتگو		guftagu|guftgu	3	noun-f	conversation	seed	shared with Urdu
+شک		shak|shakk	3	noun-m	doubt	seed	
+یقین		yaqeen|yakin	4	noun-m	certainty, belief	seed	
+اندازہ		andaza|andaaza	3	noun-m	estimate, guess	seed	shared with Urdu
+امکان		imkan|imkaan	3	noun-m	possibility	seed	
+خطرہ		khatra|khatara	3	noun-m	danger, risk	seed	shared with Urdu
+معاملہ		maamla|mamla	3	noun-m	matter, affair	seed	shared with Urdu
+معاملے		maamle|mamlay	3	noun-m	matters, affairs	seed	
+ٹکڑا		tukra|tukda	3	noun-m	piece	seed	
+ٹوٹا		tota	2	noun-m	piece, bit	seed	
+دھیان		dhian|dhyan	3	noun-m	attention, care	seed	
+چیتا		cheta|chaita	3	noun-m	memory, remembrance | cheetah	seed	
+یاد		yaad|yad	4	noun-f	memory, remembrance	seed	shared with Urdu
+غلطی		ghalti|galti	4	noun-f	mistake	seed	shared with Urdu
+سچائی	سَچّائی	sachai|sachchai	3	noun-f	truth	seed	
+جھگڑا		jhagra|jhagda	3	noun-m	quarrel	seed	
+رولا		raula|rola	3	noun-m	noise, uproar	seed	
+دیہاڑی		dihari|dehari	3	noun-f	daily wage, a day's work	seed	
+ہوشیار		hoshiar|hushiyar	3	adj	clever, alert	seed	
+لائق		laiq|laaiq	3	adj	capable, able	seed	shared with Urdu
+نالائق		nalaiq	2	adj	incapable, lazy (at studies)	seed	
+سست		sust	3	adj	lazy, slow	seed	shared with Urdu
+تیز		tez	4	adj	fast, sharp	seed	shared with Urdu
+تازہ		taza|taaza	3	adj	fresh	seed	
+سادہ		sada|saada	3	adj	simple, plain	seed	
+پیارا		pyara|piyara	4	adj	dear, lovely (m)	seed	
+پیاری		pyari|piyari	4	adj	dear, lovely (f)	seed	
+پیارے		pyare|piyaray	4	adj	dear, lovely (m pl)	seed	
+کھلا	کھُلّا	khulla|khula	3	adj	open, wide, loose (m)	seed	
+بند		band	4	adj	closed	seed	shared with Urdu
+تیار		tayyar|tiyar	4	adj	ready	seed	shared with Urdu
+مشہور		mashhoor|mashur	3	adj	famous	seed	shared with Urdu
+مقبول		maqbool|makbul	3	adj	popular	seed	
+کامیاب		kamyab|kaamyaab	3	adj	successful	seed	shared with Urdu
+ناکام		nakam|naakaam	3	adj	unsuccessful	seed	shared with Urdu
+مخصوص		makhsoos|makhsus	3	adj	specific, particular	seed	shared with Urdu
+مجموعی		majmooi|majmui	3	adj	overall, total	seed	shared with Urdu
+انفرادی		infiradi	2	adj	individual	seed	shared with Urdu
+اجتماعی		ijtimai	2	adj	collective	seed	shared with Urdu
+منفی		manfi	3	adj	negative	seed	shared with Urdu
+مثبت		musbat	3	adj	positive	seed	shared with Urdu
+اعلی	اعلیٰ	aala|ala	3	adj	high, superior	seed	shared with Urdu
+عمومی		umoomi|umumi	3	adj	general	seed	
+معمولی		mamooli|mamuli	3	adj	ordinary, minor	seed	shared with Urdu
+ذاتی		zati|zaati	3	adj	personal	seed	shared with Urdu
+قدرتی		qudrati|kudrati	3	adj	natural	seed	
+انسانی		insani|insaani	3	adj	human	seed	
+تاریخی		tareekhi|tarikhi	3	adj	historical	seed	shared with Urdu
+ثقافتی		saqafti	3	adj	cultural	seed	shared with Urdu
+مذہبی		mazhabi	3	adj	religious	seed	shared with Urdu
+دیہی		dehi	2	adj	rural	seed	shared with Urdu
+معاشرتی		muashrati|maashrati	3	adj	social	seed	
+عملی		amli	3	adj	practical	seed	shared with Urdu
+نظریاتی		nazriati|nazariyati	2	adj	theoretical, ideological	seed	
+تجرباتی		tajrubati|tajurbati	2	adj	experimental	seed	
+شماریاتی		shumariati	2	adj	statistical	seed	shared with Urdu
+معیاری		miyari|meyaari	3	adj	standard, of good quality	seed	shared with Urdu
+بھابی		bhabi|bhaabi	3	noun-f	brother's wife	seed	
+جوائی		jawai|jwai	3	noun-m	son-in-law	seed	
+پوتا		pota	3	noun-m	son's son	seed	
+پوتی		poti	3	noun-f	son's daughter	seed	
+جیبھ		jeebh|jibh	3	noun-f	tongue	seed	
+متھا	مَتّھا	mattha|matha	3	noun-m	forehead	seed	
+آٹا		aata|ata	3	noun-m	flour	seed	
+گھیو		gheo|ghio	3	noun-m	ghee, clarified butter	seed	
+انب	اَنب	amb|anb	3	noun-m	mango	seed	
+سیب		seb|saib	3	noun-m	apple	seed	
+کیلا		kela|kaila	3	noun-m	banana	seed	
+مالٹا		malta|maalta	3	noun-m	orange (citrus)	seed	
+گنا	گَنّا	ganna|gana	3	noun-m	sugarcane	seed	
+کپاہ	کَپاہ	kapah|kapaah	3	noun-f	cotton (crop)	seed	
+چول		chaul|chol	3	noun-m	rice	seed	Urdu writes چاول
+مکی	مَکّی	makki|maki	3	noun-f	maize, corn	seed	Urdu writes مکئی; مکی also means "of Mecca"
+پکھا	پَکّھا	pakkha|pakha	3	noun-m	fan	seed	
+بتی	بَتّی	batti|bati	3	noun-f	light, lamp, wick	seed	
+بجلی		bijli	4	noun-f	electricity	seed	shared with Urdu
+پھلاں	پھُلّاں	phullan|phalan	2	noun-m	flowers | fruits (before a postposition)	seed	two readings; other reading: پھَلاں
+مضبوط		mazboot|mazbut	3	adj	strong, firm	seed	shared with Urdu
+نزدیک		nazdeek|nazdik	3	adv	near	seed	shared with Urdu; Punjabi also says نیڑے
+ذہن		zehan|zehn	3	noun-m	mind	seed	
+ذکر		zikar|zikr	3	noun-m	mention | remembrance of God	seed	shared with Urdu
+ذات		zaat|zat	3	noun-f	self, person | caste	seed	shared with Urdu
+اضافہ		izafa|izaafa	4	noun-m	increase, addition	seed	shared with Urdu
+نظر		nazar	4	noun-f	sight, view, glance	seed	shared with Urdu
+خواہش		khwahish|khahish	3	noun-f	wish, desire	seed	
