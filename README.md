@@ -43,7 +43,7 @@ that language.
   change `seed` to `checked` for the words you are sure of.
 - **Add words, misspellings and style tips.** [CONTRIBUTING.md](CONTRIBUTING.md) explains it step by step, with every click.
 - **Review regularly.** Language work needs patient native speakers. If you would like to review words now and then,
-  [send a message](https://tally.so/r/7XbpbP).
+  [send a message](https://tally.so/r/Yj4Yr0?from=packs-readme).
 
 Developers will find the file format in [docs/FORMAT.md](docs/FORMAT.md).
 
@@ -55,7 +55,7 @@ the aarab, and think about how people really type it. That takes time, and time 
 If these packs help you, please consider supporting them. Donations go mainly to **paying native-speaker reviewers**
 and to **buying time** for the next parts of the roadmap: larger word lists, grammar checks, aarab tools and Roman typing.
 
-**[Send a message to support or sponsor a language](https://tally.so/r/7XbpbP)**. It is a short form: say how you
+**[Send a message to support or sponsor a language](https://tally.so/r/Yj4Yr0?from=packs-readme)**. It is a short form: say how you
 would like to help, and you will get a reply. You can support the work in general, or sponsor one language or one
 roadmap part.
 

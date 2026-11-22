@@ -4,7 +4,7 @@ Where the language packs are going. The work is split into 20 parts of about the
 about one part with each Markooj update. Parts may move when native-speaker review takes longer than expected;
 careful beats fast.
 
-Want a part sooner? [Send a message](https://tally.so/r/7XbpbP) to sponsor it, or help as a reviewer.
+Want a part sooner? [Send a message](https://tally.so/r/Yj4Yr0?from=packs-roadmap) to sponsor it, or help as a reviewer.
 
 | # | Part | Status |
 |---|---|---|
