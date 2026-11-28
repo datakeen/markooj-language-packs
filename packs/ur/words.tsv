@@ -27,9 +27,9 @@ word	aarab	roman	freq	pos	meaning	status	note
 میرا		mera	5	pron	my (m sg)	seed	
 میری		meri	5	pron	my (f)	seed	
 میرے		mere|meray	5	pron	my (m pl, oblique)	seed	
-ہمارا		hamara	5	pron	our (m sg)	seed	
-ہماری		hamari	5	pron	our (f)	seed	
-ہمارے		hamare|hamaray	5	pron	our (m pl, oblique)	seed	
+ہمارا	ہَمارا	hamara	5	pron	our (m sg)	seed	
+ہماری	ہَماری	hamari	5	pron	our (f)	seed	
+ہمارے	ہَمارے	hamare|hamaray	5	pron	our (m pl, oblique)	seed	
 تمہارا		tumhara	4	pron	your (m sg)	seed	also written تمھارا
 تمہاری		tumhari	4	pron	your (f)	seed	also written تمھاری
 تمہارے		tumhare|tumharay	4	pron	your (m pl, oblique)	seed	also written تمھارے
@@ -39,22 +39,22 @@ word	aarab	roman	freq	pos	meaning	status	note
 تیرا		tera	3	pron	your (intimate, m sg)	seed	
 تیری		teri	3	pron	your (intimate, f)	seed	
 تیرے		tere|teray	3	pron	your (intimate, m pl, oblique)	seed	
-اپنا		apna	5	pron|verb	one's own (m sg); adopt (stem: with کر، سکنا، چکنا)	seed	
-اپنی		apni	5	pron	one's own (f)	seed	
-اپنے		apne|apnay	5	pron	one's own (m pl, oblique)	seed	
+اپنا	اَپنا	apna	5	pron|verb	one's own (m sg); adopt (stem: with کر، سکنا، چکنا)	seed	
+اپنی	اَپنی	apni	5	pron	one's own (f)	seed	
+اپنے	اَپنے	apne|apnay	5	pron	one's own (m pl, oblique)	seed	
 آپس		aapas|apas	3	pron	one another (آپس میں)	seed	
-خود		khud	5	pron	self, oneself	seed	
+خود	خُود	khud	5	pron	self, oneself	seed	
 کون		kaun|kon	5	pron	who	seed	
 کس		kis	5	pron	whom, which (oblique)	seed	
 کسے		kise|kisay	3	pron	whom, to whom	seed	
 کیا		kya|kia|kiya	5	pron|verb	what; question word; did (past of کرنا, m sg)	seed	
-کچھ		kuch|kuchh	5	pron	some, something	seed	
+کچھ	کُچھ	kuch|kuchh	5	pron	some, something	seed	
 کوئی		koi	5	pron	someone, any	seed	
-کسی		kisi	5	pron	someone, any (oblique)	seed	
-سب		sab	5	pron	all, everyone	seed	
-ہر		har	5	pron	every, each	seed	
+کسی	کِسی	kisi	5	pron	someone, any (oblique)	seed	
+سب	سَب	sab	5	pron	all, everyone	seed	
+ہر	ہَر	har	5	pron	every, each	seed	
 جو		jo	5	pron	who, which, that (relative)	seed	
-جس		jis	5	pron	whom, which (relative, oblique)	seed	
+جس	جِس	jis	5	pron	whom, which (relative, oblique)	seed	
 جن		jin	4	pron	whom, which (relative, oblique plural); jinn	seed	
 جنہوں		jinhon	3	pron	who (relative, with نے)	seed	also written جنھوں
 جنہیں		jinhen	3	pron	whom, to whom (relative plural)	seed	also written جنھیں
@@ -95,7 +95,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 نے		ne|nay	5	postp	ergative marker (with past transitive verbs)	seed	
 پر		par|per|pe	5	postp	on, at; but (conj)	seed	
 پہ		pe|peh	3	postp	on (informal form of پر)	seed	
-تک		tak	5	postp	until, up to	seed	
+تک	تَک	tak	5	postp	until, up to	seed	
 لیے		liye|liay|lie	5	postp|verb	for (کے لیے); took (past, m pl)	seed	also written لئے
 لئے		liye|liay|lie	4	postp|verb	for (کے لئے); took (past, m pl)	seed	variant spelling of لیے
 ساتھ		sath|saath	5	postp	with, together	seed	
@@ -137,7 +137,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 برعکس		baraks|bar aks	3	postp	contrary to, unlike	seed	
 اور		aur|or	5	conj	and	seed	
 یا		ya	5	conj	or	seed	
-لیکن		lekin	5	conj	but	seed	
+لیکن	لیکِن	lekin	5	conj	but	seed	
 مگر	مَگَر	magar	4	conj	but	seed	
 بلکہ		balke|balkay|balki	4	conj	but rather	seed	
 کہ		ke|keh|kay|ki|kah	5	conj	that (conjunction)	seed	the stem of کہنا (say) is written کہہ
@@ -145,7 +145,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 چونکہ		chunke|chunki	3	conj	since, because	seed	also written چوں کہ
 اگر	اَگَر	agar	5	conj	if	seed	
 اگرچہ		agarche|agarcha	3	conj	although	seed	
-جب		jab	5	conj	when	seed	
+جب	جَب	jab	5	conj	when	seed	
 تب		tab	3	conj	then	seed	
 جبکہ		jabke|jabki	4	conj	whereas, while	seed	also written جب کہ
 تاکہ		taake|taki|takay	4	conj	so that	seed	also written تا کہ
@@ -163,8 +163,8 @@ word	aarab	roman	freq	pos	meaning	status	note
 پس		pas	2	conj	so, therefore	seed	
 و		o|wa	4	conj	and (in pairs: اعداد و شمار، تحقیق و ترقی)	seed	
 جوں		jun|joon	2	conj	as (جوں ہی = as soon as)	seed	
-نہیں		nahi|nahin|nai|nahee|nahein	5	part	no, not	seed	
-نہ		na	5	part	not, nor	seed	
+نہیں	نَہیں	nahi|nahin|nai|nahee|nahein	5	part	no, not	seed	
+نہ	نَہ	na	5	part	not, nor	seed	
 مت		mat	4	part	don't (with commands)	seed	
 بھی		bhi|bhee	5	part	also, too, even	seed	
 ہی		hi	5	part	only, just (emphatic)	seed	
@@ -187,15 +187,15 @@ word	aarab	roman	freq	pos	meaning	status	note
 واہ		wah|waah	3	part	bravo (interjection); Wah (town)	seed	
 یہاں		yahan|yahaan|yehan	5	adv	here	seed	
 وہاں		wahan|wahaan|vahan	5	adv	there	seed	
-کہاں		kahan|kahaan	5	adv	where	seed	
+کہاں	کَہاں	kahan|kahaan	5	adv	where	seed	
 جہاں		jahan|jahaan	4	adv	where (relative)	seed	
 ادھر		idhar|udhar	4	adv	here, this way / there, that way	seed	اِدھر = here, اُدھر = there
 کدھر		kidhar	3	adv	where, which way	seed	
 جدھر		jidhar	2	adv	wherever	seed	
-اب		ab	5	adv	now	seed	
-ابھی		abhi	5	adv	right now, just now, still	seed	
-کب		kab	5	adv	when	seed	
-کبھی		kabhi	5	adv	sometimes, ever	seed	
+اب	اَب	ab	5	adv	now	seed	
+ابھی	اَبھی	abhi	5	adv	right now, just now, still	seed	
+کب	کَب	kab	5	adv	when	seed	
+کبھی	کَبھی	kabhi	5	adv	sometimes, ever	seed	
 ہمیشہ	ہَمیشہ	hamesha	5	adv	always	seed	
 اکثر	اَکْثَر	aksar	4	adv	often, mostly	seed	
 عموما	عُموماً	umuman|umooman	3	adv	usually, generally	seed	standard spelling with tanween: عموماً
@@ -216,7 +216,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 جلدی		jaldi	4	adv	quickly; hurry	seed	
 جلد	جَلْد	jald	4	adv	soon	seed	جِلد (jild) = skin; volume of a book
 آہستہ		aahista|ahista|ahsta	3	adv	slowly	seed	
-بہت		bohat|bahut|bohot|boht|bhot	5	adv	very, many, a lot	seed	
+بہت	بَہُت	bohat|bahut|bohot|boht|bhot	5	adv	very, many, a lot	seed	
 زیادہ	زِیادہ	zyada|ziada|ziyada|zayada	5	adv	more, much	seed	
 کم	کَم	kam	5	adv	less, few, little	seed	
 کافی		kafi|kaafi	4	adv	enough, quite; coffee	seed	
@@ -229,7 +229,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 یوں		yun|yoon|yunh	3	adv	thus, like this	seed	
 کیوں		kyun|kyon|kiun|kiyon	5	adv	why	seed	
 کیونکر		kyunkar	2	adv	how, why	seed	
-پھر		phir|fir	5	adv	then, again	seed	
+پھر	پِھر	phir|fir	5	adv	then, again	seed	
 دوبارہ		dobara|dobaara	4	adv	again	seed	
 اچانک		achanak	3	adv	suddenly	seed	
 آخرکار		aakhirkar|akhirkar	2	adv	finally, at last	seed	
@@ -320,9 +320,9 @@ word	aarab	roman	freq	pos	meaning	status	note
 لیجیے		lijiye|lijie	3	verb	please take (polite imperative)	seed	also written لیجئے
 لیجئے		lijiye|lijie	2	verb	please take (polite imperative)	seed	variant spelling of لیجیے
 کہہ		keh|kah	4	verb	say (stem: کہہ کر، کہہ سکتے)	seed	the stem of کہنا is written کہہ
-رہا		raha|reha	5	verb	-ing (progressive helper, m sg: کر رہا ہے); stay, live, remain (past, m sg)	seed	
-رہی		rahi|rehi	5	verb	-ing (progressive helper, f: کر رہی ہے); stay, live, remain (past, f sg)	seed	
-رہے		rahe|rehe|rahay|rehay	5	verb	-ing (progressive helper, m pl: کر رہے ہیں); stay, live, remain (past m pl; subjunctive sg)	seed	
+رہا	رَہا	raha|reha	5	verb	-ing (progressive helper, m sg: کر رہا ہے); stay, live, remain (past, m sg)	seed	
+رہی	رَہی	rahi|rehi	5	verb	-ing (progressive helper, f: کر رہی ہے); stay, live, remain (past, f sg)	seed	
+رہے	رَہے	rahe|rehe|rahay|rehay	5	verb	-ing (progressive helper, m pl: کر رہے ہیں); stay, live, remain (past m pl; subjunctive sg)	seed	
 گیا		gaya|gya	5	verb	went (past of جانا, m sg); passive helper (کیا گیا)	seed	
 گئی		gai|gayi|gaee	5	verb	went (past of جانا, f); passive helper (کی گئی)	seed	
 گئے		gaye|gae|gay	5	verb	went (past of جانا, m pl); passive helper (کیے گئے)	seed	
@@ -369,11 +369,11 @@ word	aarab	roman	freq	pos	meaning	status	note
 کھو		kho	3	verb	lose (stem)	seed	
 چھونا		chhoona|chhuna	2	verb	to touch	seed	
 چھوا		chhua	2	verb	touched (past, m sg)	seed	
-کرنا		karna	5	verb	to do	seed	
-کرنے		karne|karnay	5	verb	do (oblique infinitive: do-ing)	seed	
-کرتا		karta	5	verb	do (habitual, m sg)	seed	
-کرتی		karti	5	verb	do (habitual, f)	seed	
-کرتے		karte|kartay	5	verb	do (habitual, m pl)	seed	
+کرنا	کَرنا	karna	5	verb	to do	seed	
+کرنے	کَرنے	karne|karnay	5	verb	do (oblique infinitive: do-ing)	seed	
+کرتا	کَرتا	karta	5	verb	do (habitual, m sg)	seed	
+کرتی	کَرتی	karti	5	verb	do (habitual, f)	seed	
+کرتے	کَرتے	karte|kartay	5	verb	do (habitual, m pl)	seed	
 کرے		kare|karay	5	verb	do (subjunctive sg)	seed	the past m pl of کرنا is کیے
 کریں		karen|karain|karein	4	verb	do (subjunctive/polite pl)	seed	the past f pl of کرنا is کیں
 کروں		karun|karoon	3	verb	do (subjunctive, I)	seed	
@@ -415,7 +415,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 پڑھیں		parhen|parhain|parhein|padhen|padhain|padhein	3	verb	read, study (subjunctive/polite pl; past f pl)	seed	
 پڑھو		parho|padho	3	verb	read, study (imperative, tum)	seed	
 پڑھ		parh|padh	3	verb	read, study (stem: with کر، سکنا، چکنا)	seed	
-سمجھنا		samajhna|samjhna	5	verb	to understand	seed	
+سمجھنا	سَمَجھنا	samajhna|samjhna	5	verb	to understand	seed	
 سمجھنے		samajhne|samajhnay|samjhne|samjhnay	5	verb	understand (oblique infinitive: understand-ing)	seed	
 سمجھتا		samajhta|samjhta	5	verb	understand (habitual, m sg)	seed	
 سمجھتی		samajhti|samjhti	5	verb	understand (habitual, f)	seed	
@@ -464,7 +464,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 ملو		milo	4	verb	meet, get, be found (imperative, tum)	seed	
 ملیے		miliye|milie	3	verb	meet, get, be found (polite imperative)	seed	
 مل		mil	4	verb	meet, get, be found (stem: with کر، سکنا، چکنا)	seed	
-رکھنا		rakhna	5	verb	to keep, put	seed	
+رکھنا	رَکھنا	rakhna	5	verb	to keep, put	seed	
 رکھنے		rakhne|rakhnay	5	verb	keep, put (oblique infinitive: keep, put-ing)	seed	
 رکھتا		rakhta	5	verb	keep, put (habitual, m sg)	seed	
 رکھتی		rakhti	5	verb	keep, put (habitual, f)	seed	
@@ -478,7 +478,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 رکھیے		rakhiye|rakhie	3	verb	keep, put (polite imperative)	seed	
 رکھ		rakh	4	verb	keep, put (stem: with کر، سکنا، چکنا)	seed	
 رکھنی		rakhni	3	verb	to keep, put (f infinitive)	seed	
-لگنا		lagna	5	verb	to seem, be attached, begin	seed	
+لگنا	لَگنا	lagna	5	verb	to seem, be attached, begin	seed	
 لگنے		lagne|lagnay	5	verb	seem, be attached, begin (oblique infinitive: seem, be attached, begin-ing)	seed	
 لگتا		lagta	5	verb	seem, be attached, begin (habitual, m sg)	seed	
 لگتی		lagti	5	verb	seem, be attached, begin (habitual, f)	seed	
@@ -490,7 +490,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 لگوں		lagun|lagoon	3	verb	seem, be attached, begin (subjunctive, I)	seed	
 لگو		lago	4	verb	seem, be attached, begin (imperative, tum)	seed	
 لگ		lag	4	verb	seem, be attached, begin (stem: with کر، سکنا، چکنا)	seed	
-چلنا		chalna	5	verb	to walk, go, move	seed	
+چلنا	چَلنا	chalna	5	verb	to walk, go, move	seed	
 چلنے		chalne|chalnay	5	verb	walk, go, move (oblique infinitive: walk, go, move-ing)	seed	
 چلتا		chalta	5	verb	walk, go, move (habitual, m sg)	seed	
 چلتی		chalti	5	verb	walk, go, move (habitual, f)	seed	
@@ -568,7 +568,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 مانیں		maanen|maanain|maanein|manen|manain|manein	3	verb	accept, agree (subjunctive/polite pl; past f pl)	seed	
 مانو		maano|mano	3	verb	accept, agree (imperative, tum)	seed	
 مان		maan|man	3	verb	accept, agree (stem: with کر، سکنا، چکنا)	seed	
-بننا		banna	5	verb	to become, be made	seed	
+بننا	بَننا	banna	5	verb	to become, be made	seed	
 بننے		banne|bannay	5	verb	become, be made (oblique infinitive: become, be made-ing)	seed	
 بنتا		banta	5	verb	become, be made (habitual, m sg)	seed	
 بنتی		banti	5	verb	become, be made (habitual, f)	seed	
@@ -580,7 +580,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 بنوں		banun|banoon	3	verb	become, be made (subjunctive, I)	seed	
 بنو		bano	4	verb	become, be made (imperative, tum)	seed	
 بن		ban	4	verb	become, be made (stem: with کر، سکنا، چکنا)	seed	
-رہنا		rehna|rahna	5	verb	to stay, live, remain	seed	
+رہنا	رَہنا	rehna|rahna	5	verb	to stay, live, remain	seed	
 رہنے		rehne|rehnay|rahne|rahnay	5	verb	stay, live, remain (oblique infinitive: stay, live, remain-ing)	seed	
 رہتا		rehta|rahta	5	verb	stay, live, remain (habitual, m sg)	seed	
 رہتی		rehti|rahti	5	verb	stay, live, remain (habitual, f)	seed	
@@ -590,12 +590,12 @@ word	aarab	roman	freq	pos	meaning	status	note
 رہو		reho|raho	4	verb	stay, live, remain (imperative, tum)	seed	
 رہیے		rehiye|rehie|rahiye|rahie	3	verb	stay, live, remain (polite imperative)	seed	
 رہ		reh|rah	4	verb	stay, live, remain (stem: with کر، سکنا، چکنا)	seed	
-کہنا		kehna|kahna	5	verb	to say	seed	
+کہنا	کَہنا	kehna|kahna	5	verb	to say	seed	
 کہنے		kehne|kehnay|kahne|kahnay	5	verb	say (oblique infinitive: say-ing)	seed	
 کہتا		kehta|kahta	5	verb	say (habitual, m sg)	seed	
 کہتی		kehti|kahti	5	verb	say (habitual, f)	seed	
 کہتے		kehte|kehtay|kahte|kahtay	5	verb	say (habitual, m pl)	seed	
-کہا		keha|kaha	5	verb	say (past, m sg)	seed	
+کہا	کَہا	keha|kaha	5	verb	say (past, m sg)	seed	
 کہی		kehi|kahi	4	verb	say (past, f sg)	seed	
 کہے		kehe|kehay|kahe|kahay	5	verb	say (past m pl; subjunctive sg)	seed	
 کہوں		kehun|kehoon|kahun|kahoon	3	verb	say (subjunctive, I)	seed	
@@ -999,18 +999,18 @@ word	aarab	roman	freq	pos	meaning	status	note
 پڑے		pare|paray|pade|paday	4	verb	have to, fall, lie (past m pl; subjunctive sg)	seed	
 پڑیں		paren|parain|parein|paden|padain|padein	3	verb	have to, fall, lie (subjunctive/polite pl; past f pl)	seed	
 پڑ		par|pad	3	verb	have to, fall, lie (stem: with کر، سکنا، چکنا)	seed	
-سکنا		sakna	5	verb	to be able to, can	seed	
+سکنا	سَکنا	sakna	5	verb	to be able to, can	seed	
 سکنے		sakne|saknay	5	verb	be able to, can (oblique infinitive: be able to, can-ing)	seed	
-سکتا		sakta	5	verb	be able to, can (habitual, m sg)	seed	
-سکتی		sakti	5	verb	be able to, can (habitual, f)	seed	
-سکتے		sakte|saktay	5	verb	be able to, can (habitual, m pl)	seed	
+سکتا	سَکتا	sakta	5	verb	be able to, can (habitual, m sg)	seed	
+سکتی	سَکتی	sakti	5	verb	be able to, can (habitual, f)	seed	
+سکتے	سَکتے	sakte|saktay	5	verb	be able to, can (habitual, m pl)	seed	
 سکا		saka	5	verb	be able to, can (past, m sg)	seed	
 سکی		saki	4	verb	be able to, can (past, f sg)	seed	
 سکے		sake|sakay	5	verb	be able to, can (past m pl; subjunctive sg)	seed	
 سکیں		saken|sakain|sakein	4	verb	be able to, can (subjunctive/polite pl; past f pl)	seed	
 سکوں		sakun|sakoon	3	verb	be able to, can (subjunctive, I)	seed	
 سکو		sako	4	verb	be able to, can (imperative, tum)	seed	
-بتانا		batana	5	verb	to tell	seed	
+بتانا	بَتانا	batana	5	verb	to tell	seed	
 بتانے		batane|batanay	5	verb	tell (oblique infinitive: tell-ing)	seed	
 بتاتا		batata	5	verb	tell (habitual, m sg)	seed	
 بتاتی		batati	5	verb	tell (habitual, f)	seed	
@@ -1024,7 +1024,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 بتائیے		bataiye|bataie	3	verb	tell (polite imperative)	seed	
 بتا		bata	4	verb	tell (stem: with کر، سکنا، چکنا)	seed	
 بتانی		batani	3	verb	to tell (f infinitive)	seed	
-بنانا		banana	5	verb	to make	seed	
+بنانا	بَنانا	banana	5	verb	to make	seed	
 بنانے		banane|bananay	5	verb	make (oblique infinitive: make-ing)	seed	
 بناتا		banata	5	verb	make (habitual, m sg)	seed	
 بناتی		banati	5	verb	make (habitual, f)	seed	
@@ -1513,7 +1513,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 عورت	عَورَت	aurat|orat	5	noun-f	woman	seed	
 عورتیں		auraten	4	noun-f	woman (plural)	seed	
 عورتوں		auraton	4	noun-f	woman (oblique plural)	seed	
-لڑکی		larki|ladki	5	noun-f	girl	seed	
+لڑکی	لَڑکی	larki|ladki	5	noun-f	girl	seed	
 لڑکیاں		larkiyan|ladkiyan	4	noun-f	girl (plural)	seed	
 لڑکیوں		larkiyon	4	noun-f	girl (oblique plural)	seed	
 بچی	بَچّی	bachi|bachchi	4	noun-f	girl, child (f)	seed	
@@ -1745,7 +1745,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 دوست		dost	5	noun-m	friend	seed	
 دوستوں		doston	4	noun-m	friend (oblique plural)	seed	
 خاندان	خانْدان	khandan|khaandan	4	noun-m	family	seed	
-گھر		ghar	5	noun-m	house, home	seed	
+گھر	گَھر	ghar	5	noun-m	house, home	seed	
 گھروں		gharon	4	noun-m	house, home (oblique plural)	seed	
 باپ		baap|bap	4	noun-m	father	seed	
 والد	والِد	walid|valid	4	noun-m	father (formal)	seed	
@@ -1987,19 +1987,19 @@ word	aarab	roman	freq	pos	meaning	status	note
 ماحول	ماحَول	mahol|maahaul	4	noun-m	environment, atmosphere	seed	
 پل	پُل	pul	3	noun-m	bridge	seed	پَل (pal) = moment
 بجٹ		budget|bajat	3	noun-m	budget	seed	
-اللہ		allah	5	noun-m	Allah, God	seed	
+اللہ	اللّٰہ	allah	5	noun-m	Allah, God	seed	
 حافظ	حافِظ	hafiz	3	noun-m	protector (خدا حافظ = goodbye); one who knows the Quran by heart	seed	
 سلام	سَلام	salam|salaam	4	noun-m	greeting, peace	seed	
 السلام	اَلسَّلام	assalam|as salam	4	noun-m	peace (السلام علیکم = hello)	seed	
 اعتماد	اِعْتِماد	etimad|aitmad	3	noun-m	confidence, trust	seed	
 خیر	خَیر	khair|kher	3	noun-m	good, well-being	seed	
-اچھا		achha|acha|accha	5	adj	good (m sg)	seed	
+اچھا	اَچّھا	achha|acha|accha	5	adj	good (m sg)	seed	
 اچھی		achhi|achi	4	adj	good (f)	seed	
 اچھے		achhe|ache	4	adj	good (m pl/oblique)	seed	
 برا	بُرا	bura	4	adj	bad (m sg)	seed	
 بری		buri	3	adj	bad (f)	seed	
 برے		bure	3	adj	bad (m pl/oblique)	seed	
-بڑا		bara|bada	5	adj	big, great (m sg)	seed	
+بڑا	بَڑا	bara|bada	5	adj	big, great (m sg)	seed	
 بڑی		bari|badi	4	adj	big, great (f)	seed	
 بڑے		bare|bade	4	adj	big, great (m pl/oblique)	seed	
 چھوٹا		chhota|chota	5	adj	small (m sg)	seed	
@@ -2062,7 +2062,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 اگلا		agla	4	adj	next (m sg)	seed	
 اگلی		agli	3	adj	next (f)	seed	
 اگلے		agle	3	adj	next (m pl/oblique)	seed	
-پہلا		pehla|pahla	5	adj	first (m sg)	seed	
+پہلا	پَہلا	pehla|pahla	5	adj	first (m sg)	seed	
 پہلی		pehli|pahli	4	adj	first (f)	seed	
 دوسرا		doosra|dusra	5	adj	second, other (m sg)	seed	
 دوسری		doosri|dusri	4	adj	second, other (f)	seed	
@@ -2156,7 +2156,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 آئندہ		aainda|ainda	4	adj	next, future	seed	
 گزشتہ	گُزَشْتہ	guzashta	4	adj	last, past	seed	
 ابتدائی		ibtidai	4	adj	initial, primary	seed	
-بنیادی		buniyadi|bunyadi	5	adj	basic, fundamental	seed	
+بنیادی	بُنیادی	buniyadi|bunyadi	5	adj	basic, fundamental	seed	
 اصل	اَصْل	asal|asl	4	adj	original, real	seed	
 اصلی	اَصْلی	asli	3	adj	real, genuine	seed	
 حقیقی	حَقِیقی	haqeeqi|haqiqi	4	adj	real, actual	seed	
@@ -2286,7 +2286,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 سات		saat|sat	4	num	seven	seed	
 آٹھ		aath|ath	4	num	eight	seed	
 نو		nau|no	4	num	nine	seed	نَو (nau) = nine; also "new" in compounds (نوجوان)
-دس		das	5	num	ten	seed	
+دس	دَس	das	5	num	ten	seed	
 گیارہ		gyarah|gyara|giyara	3	num	eleven	seed	
 بارہ		barah|bara|baara	3	num	twelve	seed	
 تیرہ		terah|tera	3	num	thirteen	seed	
@@ -2395,7 +2395,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 عراق	عِراق	iraq	3	name	Iraq	seed	
 فلسطین	فِلَسْطِین	falasteen|filistin	3	name	Palestine	seed	
 ازبکستان		uzbekistan	2	name	Uzbekistan	seed	
-پنجاب		punjab|panjab	5	name	Punjab	seed	
+پنجاب	پَنجاب	punjab|panjab	5	name	Punjab	seed	
 سندھ		sindh|sind	4	name	Sindh; the Indus river	seed	
 بلوچستان		balochistan|baluchistan	4	name	Balochistan	seed	
 خیبر		khyber|khaibar	4	name	Khyber (خیبر پختونخوا)	seed	

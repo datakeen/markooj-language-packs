@@ -4,7 +4,7 @@
   "nativeName": "پنجابی",
   "region": "Pakistan (Shahmukhi script, Lahore standard)",
   "dir": "rtl",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "font": {
     "family": "Noto Nastaliq Urdu",
     "bundled": true,

@@ -101,6 +101,13 @@ Unknown fields give a note and are ignored.
 Marks in the `word` column give a note (they belong in `aarab`). The same `word` + `aarab` twice is an error; the
 same word with different aarab is two readings and is fine.
 
+How Markooj reads `aarab` (from 1.2.0, `app.aarab` in Markooj): Home → Aarab → From Word List builds a map from `word`
+to the set of its non-empty `aarab` values in `lexicon.json` (only values that equal `word` once zabar, zer, pesh,
+tanween, shadd, jazm, khari zabar, khari zer and ulta pesh are removed). A word in a document without marks gets the
+aarab only when the set has exactly one value; with two or more it is left alone and handed to the reading chooser
+(roadmap part 4). Words from outside word lists (the CLE list in Urdu) take part with their marked form, but a
+`words.tsv` row wins over them.
+
 ### rules.tsv
 
 | Column | Rule |

@@ -103,6 +103,23 @@ Kinds of words for `pos`: `noun-m` (masculine noun), `noun-f` (feminine noun), `
 A word with two readings (for example Arabic عِلْم "knowledge" and عَلَم "flag", both written علم) gets two rows,
 each with its own aarab.
 
+#### How Markooj uses the aarab column
+
+Since Markooj 1.2.0, **Home → Aarab → From Word List** adds aarab to a document from this column. It adds them only to
+words that have **exactly one** reading in the list, so:
+
+- **Fill in `aarab` only when you are sure.** What you write here goes into people's documents with one click.
+- **Every reading gets its own row.** If a word can be read two ways, write both rows, each with its aarab. Markooj then
+  leaves that word as the writer typed it (choosing between readings comes in roadmap part 4). One row with aarab for a
+  word that has two readings would put the wrong marks on the other reading. Urdu اس (اِس "this" and اُس "that") and
+  کل (کَل "tomorrow" and کُل "all") are examples.
+- **Empty is fine.** A word with an empty `aarab` is left as typed. Most everyday words need no marks at all.
+- **Mark the letters that help reading**, as a good dictionary does: usually zabar, zer, pesh, shadd and jazm, khari zabar
+  where it is written (اللّٰہ), tanween where the word has it (فوراً). Do not add a mark that the word never takes.
+- **Order of marks.** Put shadd before the vowel mark on the same letter (ّ then َ). Markooj reads either order, and the
+  checks normalize the text, but one order keeps the list tidy.
+- The madda of آ and the hamza of ۂ or ئ are part of the letter, not aarab: write them in `word` too.
+
 ### Marking a word as checked
 
 Change `seed` to `checked` only when:

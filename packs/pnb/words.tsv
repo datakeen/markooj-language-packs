@@ -50,7 +50,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 کوئی		koi	5	pron	someone, anyone, some	seed	shared with Urdu
 کسے	کِسے	kise|kisay	4	pron	someone, anyone (before a postposition)	seed	
 کجھ	کُجھ	kujh|kuj|kuch	5	pron	some, something, a little	seed	
-سب		sab	5	pron	all, everyone	seed	shared with Urdu
+سب	سَب	sab	5	pron	all, everyone	seed	shared with Urdu
 سبھ		sabh	3	pron	all, everyone	seed	older and literary form of سب
 جو		jo	5	pron	who, which, that (relative)	seed	shared with Urdu
 جس	جِس	jis	4	pron	whom, which (relative, before a postposition)	seed	shared with Urdu
@@ -297,7 +297,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 دسواں		daswan|dasvan	2	num	tenth (m)	seed	shared with Urdu
 فیصد		fisad|feesad	4	num	percent	seed	shared with Urdu
 کئی		kai|kayi	4	adj	several, many	seed	shared with Urdu
-دن		din	5	noun-m	day	seed	shared with Urdu
+دن	دِن	din	5	noun-m	day	seed	shared with Urdu
 سوموار		somwar|somvaar	3	noun-m	Monday	seed	Pakistani usage; پیر is also said
 منگل		mangal	3	noun-m	Tuesday	seed	shared with Urdu
 بدھ	بُدھ	budh|buddh	3	noun-m	Wednesday	seed	shared with Urdu
@@ -803,7 +803,7 @@ word	aarab	roman	freq	pos	meaning	status	note
 ہتھاں	ہَتھّاں	hathan|hatthan	3	noun-m	hands (before a postposition)	seed	
 پیر		pair|per	4	noun-m	foot | saint | Monday	seed	three readings
 سر	سِر	sir	4	noun-m	head	seed	shared with Urdu
-دل		dil	5	noun-m	heart	seed	shared with Urdu
+دل	دِل	dil	5	noun-m	heart	seed	shared with Urdu
 لت	لَتّ	latt|lat	3	noun-f	leg	seed	
 ڈھڈ	ڈھِڈّ	dhidd|dhid	3	noun-m	belly, stomach	seed	
 دند		dand	3	noun-m	tooth	seed	
